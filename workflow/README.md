@@ -36,3 +36,9 @@ Once drafting begins, propose a specific edit to the strategy with policy ID, so
 Present the author with the question, recommendation, best alternative, consequences of delay and evidence most likely to reverse the choice. Record a decision only after a real answer. Include decision ID, author, date, alternatives, reason, scope, evidence versions, affected text and reopening trigger. Keep professional and statutory approvals separate.
 
 Link each accepted interpretation to its exact text and source hashes. On a change to either, flag dependent scenarios, maps and paragraphs for review. Preserve the old version and rerun affected checks before reusing the result. End each session with the changed passage, evidence status, tests, open judgement and next unblocked task. Continue useful independent work during review.
+
+## Delegation and review record
+
+Apply the [project model strategy](../AGENTS.md#model-selection-for-this-project) when assigning work. Separate extraction from interpretation. Send the source list, one question, acceptance test, owned files, project constraints and the user's applicable authorisation. Keep evidence and unrelated private context out of other projects.
+
+For each delegated task, record the question, author or reviewer role, selected model and effort, evidence version, result and limitations in the case handover. For a fallback or escalation record the reason and actual setting, or mark the setting unverified. For a material dispute give the independent reviewer the sources and competing readings. Require a reproducible test or an explicit unresolved gap. The human author retains the policy choice.
