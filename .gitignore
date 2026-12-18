@@ -1,0 +1,4 @@
+# Local originals, restricted extracts and generated working files
+/cases/*/sources/
+/cases/*/restricted/
+/cases/*/runs/

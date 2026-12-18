@@ -1,0 +1,52 @@
+# Route to an independent West of England draft SDS
+
+**This review ends at scope.** The eventual deliverable is a single independent draft Spatial Development Strategy to 2060 with a key diagram, policies, evidence, delivery programme and monitoring. The author wants competing regional futures tested before preference. Full research takes priority. No engagement draft is scheduled.
+
+Read the [corrected brief](SDS_Repository_Development_Prompt.md) for the full commission. Use the [Wayfinder map](https://github.com/awjreynolds/weca-sds/issues/1) for live decisions, owners and dependencies. The stages below describe work and acceptance tests. They carry no start dates or authority to implement.
+
+## 0. Scope review, current
+
+The [red-team findings](research/REVIEW.md), [four-council scope](SCOPE.md), [proposed futures](FUTURES.md), [work order](workflow/README.md) and [reuse assessment](TOOLING.md) define the research questions. The [worked handover](cases/west-of-england/CASE.md) shows the standard of evidence expected. The three preliminary checks cover legal context, funding and local tools. Full research remains open.
+
+## 1. Establish the baseline across four councils
+
+**First research package.** Follow [Establish comparable evidence across four councils](https://github.com/awjreynolds/weca-sds/issues/8). A coordinator owns common definitions. Council researchers inventory the same six topic groups, starting with the 12 samples in the scope. Record plan versions, legal status, source dates, access, rights, gaps, work volume and review effort. Compare Bristol's two plan cycles first, then trace unmet need across the council boundary.
+
+In parallel, the planning lead updates the [legal register](research/legal-basis.md), governance, devolution and timetable. The finance and transport researchers trace decisions from the committee archive and [funding evidence](research/funding-and-powers.md). The appraisal lead compares the London Plan, NPF4, Future Wales, Places for Everyone and the JSP examination. Record transfer limits and measured outcomes. Crosswalk WECA's six aims to the proposed IIA questions, nature recovery, equality and health evidence. Scope separate habitats and specialist work.
+
+**Exit test.** Produce a dated research summary, source and coverage registers, powers and funding history, precedent matrix, proposed indicators and a workload range. Distinguish need, commitments and remaining capacity by period. Record each discrepancy with an owner and test. Unresolved totals block their use in numerical comparison. Unrelated work continues.
+
+## 2. Agree the comparison and identify missing tools
+
+Two decisions follow the common inventory.
+
+- The author and appraisal lead [choose futures](https://github.com/awjreynolds/weca-sds/issues/5) and [set the rules for preference](https://github.com/awjreynolds/weca-sds/issues/6). Sketch the broad geography, strongest competing explanation, affected groups, alternatives excluded and failure tests. Agree reference dates, demand ranges, budget limits and how to judge uncertainty before seeing scores.
+- The infrastructure lead [selects a real cross-boundary test](https://github.com/awjreynolds/weca-sds/issues/7). Trace the provider evidence, loads, funding and shared identity on paper first. The author and technical lead [decide which gaps justify new tooling](https://github.com/awjreynolds/weca-sds/issues/9). Specify inputs, exports, rights, owners and tests. Prefer existing capability or an upstream fix.
+
+**Exit test.** A reviewer follows one claim from source to decision, reconciles a transferred commitment and detects one double-counted asset. Record what existing tools handle, what remains manual, where specialist work is essential and the cost of each proposed improvement. This is the decision point before implementation.
+
+## 3. Prove the method on a bounded case, only after a build decision
+
+Use one shared dependency, one non-transport constraint and one funded intervention. Check a reference and two changes. Require source review, a failed-input example, a sensitivity reversing an outcome, repeatable calculations and an independent challenge. If only fictional data support a test, limit conclusions to the method. A real pilot requires compatible provider evidence.
+
+**Exit test.** A second reader reproduces the numbers, traces missing or contradictory inputs and explains which conclusions stop at the evidence boundary. Resolve shared IDs and residual demand before wider use. A model run alone never clears a place for growth.
+
+## 4. Appraise the regional futures
+
+Run each credible alternative and the changing reference at equal detail across all four authorities. Report distribution, revenue and capital needs, staffing, environment, accessibility, health and equality by period and group. Test unmet demand, infrastructure delay, lost funding, climate stress and displacement. Document dissent, exclusions and unresolved assessment risks.
+
+**Exit test.** The author records a preference and reasons against the strongest rival, or returns the alternatives for revision. Rerun any hybrid under the same rules. A disputed or legally unresolved issue capable of reversing the choice keeps the affected recommendation open.
+
+## 5. Write and challenge the draft SDS
+
+The human author and strategy editor turn the selected pattern into a coherent document. Publish nothing externally as part of this roadmap.
+
+| Draft component | Acceptance test |
+| --- | --- |
+| Status, vision, regional needs and outcomes | The reader sees the four-council scope, dates, limits, measurable objectives and how participation affected choices. |
+| Alternatives and spatial strategy | Explain selection and rejection. A legible key diagram with legend shows broad growth, regeneration, infrastructure, environmental networks and policy areas. No site allocations. |
+| Distribution and policies | Reconcile homes, affordable provision, pitches, plots, jobs and employment land by authority and period. Give each policy operative text, area, justification, evidence, delivery actor and mechanism. |
+| Appraisal and delivery | Report effects, mitigation, outstanding professional work, shared infrastructure, investment, revenue, timing, risk and fallback actions. Separate current powers from conditional reforms. |
+| Monitoring and evidence annex | Link indicators to sources, baselines, annual reporting owners, thresholds, corrective action and review dates. Include methods, decisions and reproducible calculations. |
+
+**Finish when** an independent reader traces each major spatial choice to sources and a competing option, reconciles the diagram with policy and delivery tables and identifies what would change the recommendation. Resolve material contradictions or narrow the claims. The author reviews one complete draft bundle. A viewer, research report, pilot or engagement response cannot complete this stage.

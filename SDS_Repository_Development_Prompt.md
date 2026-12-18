@@ -1,20 +1,24 @@
-# Copyable prompt: develop an evidence-led West of England SDS
+# West of England Spatial Development Strategy to 2060
 
-You are working with Adam Reynolds to create `west-of-england-sds`.
+Development brief for Adam Reynolds and research agents in [weca-sds](https://github.com/awjreynolds/weca-sds). Scoping review dated 18 December 2026.
 
-## Objective
+## Commission and current limits
 
-Develop an independent, evidence-led draft Spatial Development Strategy for the West of England to 2060. Build the tools needed to produce and maintain that strategy, its strategic maps, alternatives appraisal, policy framework, infrastructure programme and monitoring system.
+The eventual product is a readable, independent draft Spatial Development Strategy (SDS) for all four councils. Show where growth should go, how places would change, which alternatives lost and why, who would deliver each policy, how to pay for services and when to change course. Include the key diagram, distribution tables, appraisal, infrastructure programme and monitoring framework. Keep technical tools, a viewer and engagement material subordinate to the draft.
 
-The main product is a usable draft SDS with a traceable evidence base. A consultation response, interactive evidence viewer and technical tools are supporting outputs. Do not stop at a repository skeleton, a dashboard or a generic policy essay. Equally, do not label unsupported text or synthetic model results as a completed regional strategy.
+**Current work stops at scope and planning.** Use the [roadmap](ROADMAP.md) and [Wayfinder map](https://github.com/awjreynolds/weca-sds/issues/1). The remaining sections describe future work. Leave implementation, policy drafting, preference and submission decisions for later stages. Prioritise the full research programme. Leave the engagement export unscheduled.
 
-Build custom WECA tooling in this dedicated repository. Local Plan sequencing is the user-approved foundation for infrastructure dependencies and phasing. Do not reopen that selection or replace it with a generic planning platform. User approval here is a project design decision, not statutory endorsement.
+Compare [several bold regional futures](FUTURES.md) before choosing a spatial pattern. Start from the lives of households, employers and communities across the region. Treat Local Plans as evidence and delivery mechanisms. Starting with a list of available sites would exclude choices outside today's pipeline.
 
-Use `West_of_England_SDS_Research_and_Repository_Brief.md` as an initial research handoff if available. It records a first-pass review dated 17 December 2026 and explicitly identifies outstanding research. Revalidate changing facts at the start of work. If the file is absent, use the source list below and reconstruct the research register.
+Use the [proposed human and agent workflow](workflow/README.md). Agents prepare evidence, calculations, counterarguments and draft changes. The human author owns interpretation decisions, priorities, trade-offs and the preferred strategy. Record professional advice separately. No party here acts for WECA.
+
+Keep Local Plan sequencing as the approved infrastructure and phasing foundation. Its council workflow needs additional regional checks. Apply the [reuse assessment](TOOLING.md) before proposing software. Favour a shared upstream improvement where more than one project benefits. Require a demonstrated unmet planning need before building a regional tool.
+
+The original research handoff file was absent at review. Start from the [red-team review](research/REVIEW.md), [four-council scope](SCOPE.md) and sources below. Revalidate changing facts and preserve the evidence date of each finding.
 
 ## Scope
 
-Cover B&NES, Bristol, North Somerset and South Gloucestershire. Verify the current formal planning geography separately from changes in combined-authority membership. Examine relevant cross-boundary relationships.
+Cover Bath and North East Somerset (B&NES), Bristol, North Somerset and South Gloucestershire from the first inventory. Verify the current formal planning geography separately from changes in combined-authority membership. Examine relevant cross-boundary relationships.
 
 Maintain the distinction between a strategic framework and Local Plan site allocation. The SDS should address broad growth locations, settlement roles, strategic housing and employment distribution, infrastructure, environmental networks, delivery and monitoring. Site-level evidence can inform strategic capacity but must not be presented as an allocation by this independent SDS.
 
@@ -30,23 +34,22 @@ Work through design first. Produce concrete research findings, architecture deci
 
 Use official primary sources. For every precedent distinguish policy intention, adoption/examination status, implementation evidence and measured outcomes. Treat Scottish, Welsh and Northern Irish practice as potential methods, not English legal requirements. Do not call a policy proven best practice solely because it was adopted.
 
-## First milestone: research and specification
+## Research and specification milestone
 
 Create:
 
-1. A dated requirements register. Read current SDS legislation, commencement regulations, substantive regulations, national policy and guidance. Separate enacted/in-force requirements, adopted policy, consultation proposals, non-statutory guidance and our recommendations. Record transitional issues and unresolved interpretation. Do not assume pre-reform SDS procedures or London’s statutory arrangements apply unchanged.
-2. A WECA evidence audit. Read the current SDS overview, draft aims and topic papers, IIA scoping report, governance decisions and published evidence. Record what has actually been read, inaccessible material and missing data. The earlier draft figures of at least 234,000 homes and 192,000–264,000 jobs need source and baseline verification before use.
+1. A dated requirements register. Begin with the [legal review](research/legal-basis.md), including the commencement of section 58 and SI 2026/1162 on 26 November 2026, NPPF PM1 and PM14, HO1 and HO2, and transitional provisions. Read current SDS legislation, commencement regulations, substantive regulations, national policy and guidance. Separate enacted/in-force requirements, adopted policy, consultation proposals, non-statutory guidance and our recommendations. Record transitional issues and unresolved interpretation. Do not assume pre-reform SDS procedures or London’s statutory arrangements apply unchanged.
+2. A WECA evidence audit. Read the current SDS overview, draft aims and topic papers, IIA scoping report, governance decisions and published evidence. Record what has actually been read, inaccessible material and missing data. [WECA’s December draft aims, page 5](https://www.westofengland-ca.gov.uk/wp-content/uploads/2026/12/2026.11.30-FINAL-Aims-and-Objectives.pdf#page=5) give at least 234,000 new homes and 192,000 to 264,000 new jobs by 2060. The [worked example](cases/west-of-england/CASE.md) identifies outstanding definitions and supporting evidence. No annualisation, application as requirements or apportionment until reconciled.
 3. A UK precedent matrix. Start with London Plan 2021, Scotland NPF4, Future Wales, Greater Manchester Places for Everyone and the 2019 West of England JSP examination. Compare alternatives, infrastructure phasing, accessibility, housing, environment, participation, monitoring and delivery evidence. Expand the sample where this fills a clear gap.
 4. A proposed outcome framework with metrics, baselines, target status, responsible organisations and review triggers. Maintain a crosswalk to WECA’s published objectives and IIA questions.
 5. A data inventory across all four councils and relevant providers. Document geographic and temporal mismatches, access restrictions and duplication risks.
 6. An architecture decision record, data schemas, acceptance criteria and a staged backlog. Prefer a modest, inspectable local pipeline over unnecessary services.
 
-Publish a concise research summary identifying what is established, what we recommend, what remains uncertain and how each finding changes the design.
-
+Prepare a concise internal research summary identifying what is established, what we recommend, what remains uncertain and how each finding changes the design.
 
 ## National devolution and WECA vision: mandatory research workstreams
 
-Include these workstreams in the first research milestone. They inform the SDS's delivery model, institutional responsibilities and scenario assumptions. This prompt specifies the deep dive; it does not claim that the committee archive has already been reviewed.
+Include these workstreams in the first research milestone. They inform the SDS's delivery model, institutional responsibilities and scenario assumptions. The [funding review](research/funding-and-powers.md) covers selected decisions. The full archive review is outstanding.
 
 ### National ten-year plan and devolution
 
@@ -69,7 +72,7 @@ Starting sources:
 
 Research the current regional Growth Strategy/Local Growth Plan, Transport Vision, emerging or adopted Transport Strategy, JLTP4 and any successor, Bus Plan and bus governance decisions, rail and mass-transit programmes, active travel, rural connectivity, freight and streets/public-realm programmes. Establish each document's status and whether it supplements or supersedes earlier policy. Include consultation material, implementation plans and published monitoring, not only launch announcements.
 
-Initial source identification: WECA published a Transport Vision announcement on 11 February 2026. The mayoral decision dated 5 February approved publication of the Vision. The announcement describes subsequent Transport Strategy development. Check what has happened since. Approval to publish a vision must not be converted into scheme, funding or construction approval.
+Initial source identification: WECA published a Transport Vision announcement on 11 February 2026. The original brief attributes publication approval to the 5 February mayoral decision. Retrieve decision 1236 and verify the wording before relying on this attribution. The announcement describes subsequent Transport Strategy development. Check what has happened since. Approval to publish a vision must not be converted into scheme, funding or construction approval.
 
 Build an announcement-to-decision register. For each material promise capture exact source/page, speaker/body, announcement date, geography, intended outcome, numerical target and baseline, timescale, cost/funding claim, formal decision reference, current status and dependencies. Trace announcements to adopted policy, business cases, budget decisions and delivery evidence. Record contradictions, changed scope, slipped dates and superseded promises. Separate illustrations of possible routes from safeguarded alignments and selected schemes.
 
@@ -80,7 +83,7 @@ Starting sources:
 - Transport Vision and linked document: https://www.westofengland-ca.gov.uk/about-us/our-strategy/transport-vision/
 - Launch announcement: https://www.westofengland-ca.gov.uk/news/a-transport-network-you-can-trust-the-wests-new-transport-vision/
 - Publication decision: https://westofengland-ca.moderngov.co.uk/ieDecisionDetails.aspx?ID=1236
-- Regional strategy and related documents: https://www.westofengland-ca.gov.uk/about-us/our-strategy/
+- Regional strategy and related documents: https://www.westofengland-ca.gov.uk/about-us/our-strategy/west-of-england-growth-plan/
 
 ### Transport Committee and connected decision-making: systematic deep dive
 
@@ -92,49 +95,51 @@ Trace strategic choices and programme changes across meetings: alternatives cons
 
 Maintain a coverage manifest listing every meeting and document, retrieval status, review status and relevance decision. Distinguish searched-but-not-found, unpublished, exempt and inaccessible evidence. Do not infer that no decision exists from a search failure. Document material gaps and targeted information requests without sending them. Use official records as primary evidence and news/social announcements as leads.
 
-Required outputs: a policy hierarchy and supersession map; announcement-to-decision register; committee coverage manifest; sourced decision chronology; powers/funding register; unresolved contradictions and evidence gaps; and an SDS implications matrix. Each implication must link to a scenario, spatial assumption, funding entry, infrastructure dependency, policy requirement or monitoring measure. Integrate these into the repository evidence catalogue and change tracking. Summarise the findings before choosing scenarios or coding transport assumptions.
+Produce a policy hierarchy and supersession map, announcement-to-decision register, committee coverage manifest, sourced decision chronology, powers/funding register, unresolved contradictions and evidence gaps, and an SDS implications matrix. Each implication must link to a scenario, spatial assumption, funding entry, infrastructure dependency, policy requirement or monitoring measure. Integrate these into the repository evidence catalogue and change tracking. Sketch hypotheses early. Record review coverage, material gaps and decisions before relying on transport assumptions. Keep the full archive workstream open until all entries have a disposition. An unrelated inaccessible appendix should not stop housing or nature research.
 
 ## Existing toolchains: researched integration requirements
 
-This prompt incorporates a source/documentation audit on 17 December 2026. The tools were inspected, not executed or benchmarked. Recheck current revisions before implementation, then pin the accepted revisions and data snapshots. Do not mistake a README claim for a successful local integration test.
+The original brief reports a documentation audit on 17 December 2026. The [local contract review](research/local-contracts.md) tested sequencing and inspected SATN source and KRN data on 18 December. Distinguish tested behaviour from inherited descriptions. Check revisions, source licences and snapshot identity before use. Preserve local changes.
 
-### Approved foundation and the user's existing tools
+### Approved foundation and existing tools
 
-| Repository | Verified capability and integration contract | Required treatment |
+Include the [transport study and shared source register](https://github.com/awjreynolds/tcr) and [bus and closure tools](https://github.com/awjreynolds/weca-bus-network) in the reuse review. Check their cut-off dates and scope in the [tooling assessment](TOOLING.md). The table below includes untested research leads, particularly Bristol WPL.
+
+| Repository | Candidate interface and evidence limits | Required treatment |
 |---|---|---|
 | https://github.com/awjreynolds/local-plan-sequencing | Python case workflow, DfT polygon sampling, shared-asset capacity and dated occupation scenarios. `scripts/sequence_plan.py` consumes reviewed `plan.json` and writes `result.json`, `evidence.json`, dependency, phase, capacity and action CSVs. | Approved infrastructure/phasing foundation. Invoke the existing CLI through an adapter. Preserve input validation, unknowns, evidence IDs and separate priority decisions. Extend regional coverage without replacing its core. |
-| https://github.com/awjreynolds/agentic-satn-compiler | Current implementation is Rust. Exports `network.geojson`, `summary.json` and decision history. Supports mechanical mode, live model decisions and replay. | Import proposed active-travel alignments, community connections, provision status and decision provenance. Distinguish feature kinds. Use retained outputs or mechanical/replay modes for initial integration. Fresh inference is not deterministic. Real-world source cache is not included in a clone. |
+| https://github.com/awjreynolds/agentic-satn-compiler | Pinned main uses Rust. Mechanical mode produces `network.geojson` and `summary.json`. Replay and live use history, `planning.json` and decision-map publication files. The current local branch differs. | Import proposed active-travel alignments, community connections, provision status and decision provenance. Distinguish feature kinds. Use retained outputs or mechanical/replay modes for initial integration. Fresh inference is not deterministic. Real-world source cache is not included in a clone. |
 | https://github.com/awjreynolds/agentic-krn-compiler | Python CLI exports `network.geojson`, `bus-routes.geojson`, `provenance.json`. Four-authority demonstrator uses pinned road/boundary evidence and GTFS service date 2026-08-12. | Import the reviewable road network and dated scheduled-bus evidence. KRN does not run SATN, although its bootstrap reuses pinned source files from a local SATN project. Replace assumed sibling filesystem paths with explicit configuration. |
 | https://github.com/awjreynolds/england-wales-collision-map | Canonical STATS19 ingestion and static React/MapLibre/Web Worker publication, with an England/Wales dataset and West of England preset. | Reuse canonical data/provenance or a bounded export adapter for safety context. The old `weca-collision-map` is a redirect with historical architecture notes. Do not build against its obsolete service assumptions. Corridor joins need explicit design and validation. |
 | https://github.com/awjreynolds/justification | Local-first evidence/claim/decision graph, CLI, runtime and MCP. `why` traces recorded support and `impact` follows declared dependencies. | Pilot as the evidence and change-impact layer before designing another equivalent system. Store public rationale and source links. Do not request or persist private model chain-of-thought. Keep source records authoritative and map IDs explicitly. |
 | https://github.com/awjreynolds/atm-prioritisation | Bath-to-Somer-Valley prototype with route/destination contracts and a map-first review interface. | Reuse suitable presentation and contract ideas. Preserve indicative geometry and hypotheses. It does not establish demand, modal shift or final route priority. |
 | https://github.com/awjreynolds/bristol-wpl | Source registers, claim summaries, appraisal controls and document assembly for a WPL simulation. | Selectively reuse evidence/document patterns. Do not treat simulation results as an approved funding source or import the entire governance workflow. |
 
-Inspected main revisions: local-plan-sequencing `6f209f7f504cb72af5065477289cd4c9b2159bf0`; SATN `287d39b0f38b4ed5aea53b1f2b13e0dd91ee4208`; KRN `2ba7208b5841d747f1c6ee73f3d1f65202dae387`; collision map `1caa05a72c7c1ea947c0653d9e0a66f743cabfd0`; justification `bfc688c07860300af80cff874fc770f84c781e48`. These identify the audit baseline, not a requirement to ignore subsequent improvements.
+The original main revisions were local-plan-sequencing `6f209f7f504cb72af5065477289cd4c9b2159bf0`, SATN `287d39b0f38b4ed5aea53b1f2b13e0dd91ee4208`, KRN `2ba7208b5841d747f1c6ee73f3d1f65202dae387`, collision map `1caa05a72c7c1ea947c0653d9e0a66f743cabfd0`, justification `bfc688c07860300af80cff874fc770f84c781e48`. These identify the audit baseline, not a requirement to ignore subsequent improvements.
 
-Read the Local Plan sequencing `docs/agent-runbook.md`, `docs/rerun.md` and `cases/banes/README.md`. Its current B&NES case covers 58 numbered policies, with 57 mapped polygons and a separate four-point screen for the other policy. Do not carry forward historical 49-allocation assumptions. Its public B&NES snapshot lacks retained originals required for its source-bound gate and has no verified dated capacity periods or occupation phases. Keep the approved engine, restore/review necessary source evidence, and obtain missing inputs before claiming dated delivery results. Its action queue prioritises evidence tasks, not development sites.
+Read the Local Plan sequencing `docs/agent-runbook.md`, `docs/rerun.md` and `cases/banes/README.md`. Its current B&NES case covers 58 numbered policies, with 57 mapped polygons and a separate four-point screen for the other policy. Do not carry forward historical 49-allocation assumptions. The public B&NES snapshot fails the source-bound check for missing case records and evidence metadata and has no verified dated capacity periods or occupation phases. Keep the approved engine, review and register the necessary evidence, and obtain missing inputs before claiming dated delivery results. Its action queue prioritises evidence tasks, not development sites.
 
-Read SATN `rust/README.md` and `rust/src/output.rs`, and KRN `src/krn_compiler/cli.py`. SATN GeoJSON mixes boundaries, source-baseline features, places, schools, community access and route candidates: importing every line as a selected strategic route would be wrong. Retain source identity, decision class, unresolved status and provision status. KRN bus qualification deliberately ignores frequency, and its provisional A37 MRN road-number proxy is not authoritative section-level designation. Neither output establishes safe provision or an adopted network.
+On pinned main, read SATN `rust/README.md` and `rust/src/output.rs`, and KRN `src/krn_compiler/cli.py`. SATN GeoJSON mixes boundaries, source-baseline features, places, schools, community access and route candidates: importing every line as a selected strategic route would be wrong. Retain source identity, decision class, unresolved status and provision status. KRN includes 224 sections carrying Strategic Road Network flags in the inspected output. Preserve the flags and inclusion reasons. Bus qualification ignores frequency, and its provisional A37 MRN road-number proxy is not authoritative section-level designation. Neither output establishes safe provision or an adopted network.
 
-### Broader toolchain assessment
+### Optional tools to assess only against a demonstrated gap
 
 Assess these complementary chains against a concrete WECA question. Make a reuse/integrate/defer decision supported by primary documentation, data access, licences, maintenance, calibration burden, runtime and export support. No platform should displace the approved Local Plan sequencing foundation.
 
 | Chain or tool | Possible role | Integration direction / decision |
 |---|---|---|
 | QGIS Processing + Python GIS + DuckDB Spatial | Boundary reconciliation, overlays, geometry QA, spatial joins and analyst review | Preferred lightweight spatial approach to investigate. GeoPackage/GeoParquet for analytical interchange, CSV/JSON for records and GeoJSON for web publication. Pin projection transformations and measure in metres. Add a server database only when justified. |
-| R5 via r5r; Conveyal as a hosted alternative | Multimodal travel-time matrices and access to jobs/services under alternative networks and timetables | Prioritise a bounded feasibility pilot. Inputs: OSM PBF, GTFS, destinations and optional elevation. Return time-window-specific travel times and opportunity measures. SATN lines require a reviewed conversion into routable scenario edits, not a direct file drop. KRN geometry alone lacks timetable frequencies. |
+| R5 via r5r, with Conveyal as a hosted alternative | Multimodal travel-time matrices and access to jobs/services under alternative networks and timetables | Prioritise a bounded feasibility pilot. Inputs: OSM PBF, GTFS, destinations and optional elevation. Return time-window-specific travel times and opportunity measures. SATN lines require a reviewed conversion into routable scenario edits, not a direct file drop. KRN geometry alone lacks timetable frequencies. |
 | OpenTripPlanner | Passenger journey planning | Defer unless a journey-planner feature is needed. OTP2's own documentation directs regional accessibility analysts towards R5/community wrappers. |
-| WERTM: WECA's SATURN highway model plus VISUM public transport and variable demand models | Regional demand, congestion and scheme/development impacts | Define an external exchange adapter: scenario land-use quantities, zones and intervention assumptions out; documented skims, flows and appraisal results in. Access, model vintage, fees, licences and export formats require confirmation. Do not claim a public API or automatic access. Keep the independent repository useful without it. |
+| WERTM: WECA's SATURN highway model plus VISUM public transport and variable demand models | Regional demand, congestion and scheme/development impacts | Define an external exchange adapter: scenario land-use quantities, zones and intervention assumptions out, documented skims, flows and appraisal results in. Access, model vintage, fees, licences and export formats require confirmation. Do not claim a public API or automatic access. Keep the independent repository useful without it. |
 | AequilibraE | Open-source transport assignment through Python/QGIS | Optional independent modelling pilot if demand matrices, calibration data and expertise exist. Do not imply installing software recreates a validated WERTM. |
-| QUANT and UrbanSim | Land-use/transport interaction and regional spatial scenarios | Investigate later if endogenous population/jobs/development responses are needed. QUANT offers a sketch-planning research approach; UrbanSim offers microsimulation. Verify current access, data, calibration and executable interfaces. Do not assume ready-made WECA models. |
+| QUANT and UrbanSim | Land-use/transport interaction and regional spatial scenarios | Investigate later if endogenous population/jobs/development responses are needed. QUANT offers a sketch-planning research approach. UrbanSim offers microsimulation. Verify current access, data, calibration and executable interfaces. Do not assume ready-made WECA models. |
 | Propensity to Cycle Tool and ActDev | Cycling potential and development-related active-travel analysis | Import appropriate published evidence or methods as scenario inputs, preserving trip-purpose and baseline limitations. Do not treat potential as forecast usage or coverage of all walking/wheeling trips. |
 | DfT TAG suite: AMAT, TEMPro, TUBA, COBALT and relevant carbon tools | Demand reference scenarios and scheme-level economic/safety/carbon appraisal | Design file/export interfaces where applicable. Record appraisal year, prices, counterfactual and demand assumptions. Prevent double counting overlapping health, collision and carbon benefits. TEMPro projections are not statutory housing requirements. |
 | InVEST / Urban InVEST | Scenario impacts on habitat, cooling, stormwater and access to nature | Potential thematic worker consuming reviewed land-cover/environmental inputs and returning spatial indicators. These do not complete HRA, IIA, flood assessment or ecological surveys. |
 | Local Area Energy Planning / Energy Systems Catapult methods | Energy pathways, spatial investment priorities and timing | Import available LAEP and network-provider outputs as constraints/dependencies. These are an evidence/process family, not an assumed public executable API or proof of connection capacity. |
 | Planning Data platform plus authoritative council/environmental sources | Planning constraints and baseline datasets | Build source-specific acquisition adapters with coverage and freshness checks. No result does not establish absence of a constraint. |
 | PlaceMaker and ArcGIS Urban | Commercial site assessment, scenario visualisation and consultation workflows | Useful comparators and optional partner export routes. Do not procure or make either a runtime dependency. Verify contractual data-export/API rights before integration. |
-| DVC or Snakemake | Versioned data and repeatable pipeline execution | Choose one initial execution approach. DVC can track large inputs and pipeline stages; Snakemake can organise dependency-driven workflows. Avoid duplicating orchestration systems. |
+| DVC or Snakemake | Versioned data and repeatable pipeline execution | Start with documented commands. Adopt an orchestrator only after demonstrating a repeatability or scheduling gap. DVC can track large inputs and pipeline stages. Snakemake can organise dependency-driven workflows. Avoid duplicating orchestration systems. |
 
 External primary documentation:
 
@@ -159,7 +164,9 @@ External primary documentation:
 - Snakemake: https://snakemake.readthedocs.io/en/stable/
 - NISMOD, a further cross-sector modelling architecture precedent: https://www.itrc.org.uk/nismod/
 
-### Custom WECA tooling to build around those components
+### Regional capabilities to test against existing tools
+
+These are required functions, not an approved software backlog. For each, record the existing producer, missing capability, smallest extension, acceptance test and maintenance owner.
 
 1. **Regional evidence catalogue:** reconcile four-authority plans, source versions, official codes, settlement roles, geography and plan periods.
 2. **Network integration:** join SATN, KRN, transport corridors, growth areas, service destinations and safety evidence while retaining their different meanings and status.
@@ -167,25 +174,25 @@ External primary documentation:
 4. **Regional infrastructure adapter:** map reviewed growth assumptions into the approved sequencing model. Resolve cross-boundary asset identity so a school, works or project is counted once. Preserve each council's evidence and separate regional scenario assumptions.
 5. **Scenario compiler:** compare consistent housing/jobs distributions, network/service changes, environmental effects and infrastructure dependencies to 2060. Do not represent employment demand as dwelling demand. Add separately reviewed sector-demand methods where required.
 6. **Evidence and decision trace:** connect policies and claims to model runs, assumptions and sources, using Justification if the pilot supports it. Mark affected outputs for review when inputs change.
-7. **Strategy publisher:** generate the independent SDS, strategic maps, alternatives comparison, delivery programme, monitoring framework and consultation export from accepted evidence and decisions.
+7. **Strategy assembly:** combine human-reviewed chapters with consistent maps, alternatives, delivery tables and monitoring measures. Keep any engagement export separate.
 
-Use adapters and pinned CLI/file contracts first. Do not merge the existing repositories, rewrite their engines in one language, couple to private functions, or scrape their presentation HTML as the data interface. Proposed package names such as `adapters/satn`, `adapters/krn`, `adapters/sequencing`, `weca/funding` and `weca/scenarios` describe new work, not existing APIs.
+Prefer documented commands and pinned file formats. Add adapters only for unresolved differences. Do not merge the existing repositories, rewrite their engines in one language, couple to private functions, or scrape their presentation HTML as the data interface. Proposed package names such as `adapters/satn`, `adapters/krn`, `adapters/sequencing`, `weca/funding` and `weca/scenarios` describe new work, not existing APIs.
 
 Every interchange bundle should identify producer repository/revision, schema version, run/scenario ID, source snapshot IDs and hashes, data vintage, geographic scope, coordinate system, units, feature/asset IDs, evidence status, licence and validation results. Namespace IDs by producer and retain explicit crosswalks. Link spatial coincidence to a candidate relationship, not automatically to a confirmed service catchment or network connection.
 
-First integrated proof: choose a bounded B&NES pilot from verified evidence; import its approved sequencing case, SATN candidates and KRN context; link one sourced transport intervention and its funding without double counting; compare existing/committed provision against a clearly labelled alternative. Add accessibility results only after the routing pilot is validated. Produce a traceable strategy extract and unresolved-evidence list. Use fictional capacity data only in a separate labelled fixture. Extend to all four authorities after this contract works.
+First proposed test after scoping and design: select a real shared dependency spanning two councils from the four-council inventory. Verify identity and shares, then compare separate and combined demand under one reference and two changes. Import the existing sequencing case only within its evidence limits. Test one intervention across funding streams and one non-transport constraint. Use SATN and KRN where relevant. Add accessibility results only after validating routing. If no defensible shared link exists, report the gap and use isolated fictional inputs to test arithmetic. A single-council rehearsal never establishes regional coverage.
 
-The research deliverable must identify what to reuse unchanged, what needs an adapter, what needs new WECA code, what requires externally supplied specialist results, and what should be deferred. Design custom WECA tooling without claiming to automate professional judgement or statutory adoption.
+The research deliverable must identify what to reuse unchanged, what needs an adapter, what needs new WECA code, what requires externally supplied specialist results, and what should be deferred. Specify only the gaps left after reuse. Reserve professional judgements and statutory decisions for the responsible people.
 
 ## Core data model
 
 Define versioned entities for Source, Requirement, Geography, Indicator, Need, Capacity, GrowthArea, Scenario, InfrastructureIntervention, Dependency, Assessment, Policy, Decision and MonitoringMeasure.
 
-Every derived claim must link to its source inputs, transformation and assumptions. Source records need stable ID, publisher, title, URL, document date, retrieval date, version/hash when available, locator, licence, geographic scope and review status.
+Also track Claim, SourceVersion, Review, Asset, ServiceLink, FundingEntry, Run and Gap. Every derived claim must link to its source inputs, transformation and assumptions. Bind accepted interpretations to exact claim and source hashes. Mark dependent results stale after changes. Preserve dissent and superseded versions. Source records need stable ID, publisher, title, URL, document date, retrieval date, version/hash when available, locator, licence, geographic scope and review status.
 
 Record units, reference year, price base for costs, coordinate system, missingness, uncertainty and status. Preserve source files where permitted. Keep restricted data out of public exports. Validate every geographic join and document allocation/aggregation rules.
 
-Separate empirical facts, official requirements, modelling assumptions, policy preferences, professional judgements and decisions. An LLM may assist extraction and drafting but must not invent quantitative inputs, silently assign scores or make unrecorded policy choices.
+Separate empirical facts, official requirements, modelling assumptions, policy preferences, professional judgements and decisions. Agents may assist extraction and drafting but must not invent quantitative inputs, silently assign scores or make unrecorded policy choices.
 
 ## Analysis requirements
 
@@ -199,7 +206,9 @@ Separate empirical facts, official requirements, modelling assumptions, policy p
 - Assess cumulative and distributional effects. Show benefits and burdens by area and relevant population group where evidence permits. Include rural access and disability needs. Do not invent granular demographic effects from coarse data.
 - Maintain an IIA evidence crosswalk and separate HRA workstream. Identify professional assessment needs. Automated screening must not be represented as formal assessment completion.
 
-Candidate scenario families include urban regeneration/intensification, existing sustainable transport corridors, growth enabled by new infrastructure, distributed towns/villages and mixed alternatives. These are starting hypotheses. Do not preselect a winner or construct straw-man alternatives.
+Agree which futures merit appraisal and pre-register comparison rules before inspecting scores. Include the evolving reference case. Test the principles used to choose locations, reasonable changes of scale and equal treatment of mitigation. Use the same demand assumptions and financial constraints within each comparison. Show unmet demand explicitly. Rerun a hybrid through the same tests. Return no preference where evidence fails to distinguish the options.
+
+For every future, distinguish assessed need, proposed provision, feasible supply and delivery by authority and period. Include traveller pitches and plots where needed. Test adopted strategic allocations, brownfield potential, broad Green Belt alternatives, local nature recovery priorities, major accident hazards and the consequences of moving growth across boundaries. Keep formal environmental and habitats work distinct from the independent appraisal.
 
 ## Accessibility and infrastructure
 
@@ -226,33 +235,33 @@ Organise around these functions, adapting the folders to the existing project:
 
 Expose documented commands for validating data, building the baseline, running scenarios and publishing a strategy bundle. Choose exact commands after inspecting the implementation environment.
 
-The draft SDS should contain: status and scope; baseline and needs; vision and measurable outcomes; alternatives and selection rationale; regional spatial strategy and key diagram; strategic housing/economic distribution; thematic and place-based strategic policies; infrastructure and phasing; assessment findings; delivery and monitoring.
+The draft SDS should cover status and scope, baseline and needs, vision and measurable outcomes, alternatives and selection rationale, regional spatial strategy and key diagram, strategic housing/economic distribution, thematic and place-based strategic policies, infrastructure and phasing, assessment findings, delivery and monitoring.
 
 Each policy needs an ID, intent, operative wording, geography, justification, evidence references, dependencies, delivery actor, indicator and unresolved issues. Clearly distinguish authorial proposals from official policy.
 
-## First working implementation
+## Later pilot specification
 
-After the research/design milestone, implement a vertical slice covering source registration, a small baseline, two alternative scenarios, a shared infrastructure dependency, comparative assessment and a generated strategy extract.
+Subject to a later implementation decision, test source registration, a small baseline, two alternative scenarios, a shared infrastructure dependency, comparative assessment and a generated strategy extract.
 
-Use verified real data where feasible. Synthetic fixtures must be unmistakably labelled and excluded from real regional conclusions. Do not delay all engineering until every regional dataset is available.
+Use verified real data where feasible. Synthetic fixtures must be unmistakably labelled and excluded from real regional conclusions. Keep any engineering decision separate from approval of the research scope.
 
 Meaningful checks must cover missing inputs, duplicate commitments, geographic overlaps, unit/year consistency, reconciled totals, unfunded-infrastructure treatment, traceability and repeatability. Include a case where a changed policy assumption changes an outcome and a case where missing evidence prevents a conclusion.
 
-Then extend to regional coverage and the full draft. Keep a visible completion matrix for data coverage, methods, topic review, assessment status and remaining policy decisions. Do not claim completion based on generated chapter count.
+Extend a successful test across the four inventories and into the full draft. Keep a visible completion matrix for data coverage, methods, topic review, assessment status and remaining policy decisions. Do not claim completion based on generated chapter count.
 
 ## Definition of success
 
-A reader can inspect each major spatial choice, see the credible alternatives, reproduce its calculations, understand the policy preferences involved and identify the infrastructure and evidence on which delivery depends. The output is a coherent independent draft SDS with clearly stated limitations.
+A reader should be able to inspect each major spatial choice, see the credible alternatives, reproduce its calculations, understand the policy preferences involved and identify the infrastructure and evidence on which delivery depends. The output is a coherent independent draft SDS with clearly stated limitations.
 
-Prepare a short early-engagement export in time for WECA’s verified deadline. Continue the main strategy project beyond that export. Do not submit, email, publish externally or create a remote repository unless authorised.
+The author must choose and explain a preferred strategy before calling the draft complete. Reconcile policy text to the key diagram and legend, authority totals, funding, assessment and annual monitoring. An unresolved strategic choice keeps the document provisional. A future engagement export requires a separate decision and a fresh deadline check. Do not submit, email or publish externally without authorisation.
 
-## Initial primary sources
+## Initial primary sources and research leads
 
 - WECA SDS: https://www.westofengland-ca.gov.uk/about-us/our-strategy/spatial-development-strategy/
 - Draft objectives: https://www.westofengland-ca.gov.uk/about-us/our-strategy/spatial-development-strategy/vision-objectives-priorities/
 - Evidence: https://www.westofengland-ca.gov.uk/about-us/our-strategy/spatial-development-strategy/evidence/
 - IIA: https://www.westofengland-ca.gov.uk/about-us/our-strategy/spatial-development-strategy/iia/
-- New SDS duty and geographies: https://assets.publishing.service.gov.uk/media/6b103030aff8a57535c6963c/Spatial_development_strategies_consultation_response.pdf
+- Government consultation response on geography (check operative instruments separately): https://assets.publishing.service.gov.uk/media/6b103030aff8a57535c6963c/Spatial_development_strategies_consultation_response.pdf
 - London Plan: https://www.london.gov.uk/programmes-strategies/planning/london-plan/the-london-plan-2021-online/chapter-1-good-growth
 - London infrastructure/design: https://www.london.gov.uk/programmes-strategies/planning/london-plan/the-london-plan-2021-online/chapter-3-design
 - London monitoring: https://www.london.gov.uk/programmes-strategies/planning/london-plan/the-london-plan-2021-online/chapter-12-monitoring
@@ -262,9 +271,6 @@ Prepare a short early-engagement export in time for WECA’s verified deadline. 
 - JSP inspectors: https://www.n-somerset.gov.uk/sites/default/files/2022-03/G14%20-%20inspector%E2%80%99s%20letter%20%E2%80%93%20joint%20spatial%20plan.pdf
 - DfT connectivity: https://www.gov.uk/guidance/connectivity-tool
 - DfT application: https://connectivity-tool.dft.gov.uk/help/applying-connectivity-tool
-
-Begin now with the research and specification milestone. Produce concrete files, record the decisions and evidence gaps, and progress to the working vertical slice where the evidence supports it.
-
 
 ## Required regional transport and funding evidence
 
@@ -277,7 +283,7 @@ Include JLTP4, CRSTS, Transport for City Regions (TCR) and the Local Transport D
 | TCR | Successor funding settlement and programme choices. Separate funding already assigned to existing schemes from funding potentially available for additional interventions. |
 | Local Transport Delivery Plan | Reconcile the contemporary delivery programme with the funding settlements and strategic transport policies. |
 
-DfT publishes a £752 million West of England TCR settlement, principally covering 2027/28–2031/32 with some funding brought forward. This is the total settlement, not a measure of uncommitted funding. WECA committee material records more than £140 million of TCR funding for completion of the CRSTS programme. Establish the latest exact amount, approvals and conditions from the underlying decisions before computing available headroom. The November 2026 decision approves submission of the full Local Transport Delivery Plan to DfT. Submission must not be represented as DfT approval.
+DfT Table 1 gives £752m including £12m in 2026/27. WECA committed £140.78m of TCR towards CRSTS completion on 17 October 2025. The [funding review](research/funding-and-powers.md) documents a £25m conflict between the March 2026 narrative and table. No verified balance for new growth follows. Indexed November decision text concerns permission to submit the Local Transport Delivery Plan. Verify the full decision, actual submission, DfT response and scheme approvals independently.
 
 Build a scheme-level and funding-stream-level ledger with stable identifiers, location, scope, policy references, current cost estimate and price base, spend to date, remaining cost, funding source, allocation, grant award/drawdown approval, conditions, capital/revenue split, operating/maintenance costs, delivery date, dependencies and source decision. Keep funding approval and delivery status as separate fields. Track superseded decisions and scope changes without erasing history.
 
@@ -287,10 +293,10 @@ Check funding eligibility and geographic coverage separately from the four-autho
 
 The analytical question is: which growth scenarios can existing and committed investment support, what extra infrastructure do they require, and what funding and timing gaps remain?
 
-Primary sources added on 17 December 2026:
+Original transport leads from 17 December 2026. Review descriptions in parentheses reflect the original handoff.
 
 - Adopted JLTP4: https://travelwest.info/app/uploads/2020/05/JLTP4-Adopted-Joint-Local-Transport-Plan-4.pdf (relevant policy, programme and monitoring passages reviewed).
-- DfT CRSTS delivery plans: https://www.gov.uk/government/publications/city-region-sustainable-transport-settlements-confirmed-delivery-plans-and-funding-allocations (source identified; underlying grant letters to be reviewed).
+- DfT CRSTS delivery plans: https://www.gov.uk/government/publications/city-region-sustainable-transport-settlements-confirmed-delivery-plans-and-funding-allocations (source identified, grant letter review pending).
 - DfT TCR allocations: https://www.gov.uk/government/publications/transport-for-city-regions-funding-allocations/transport-for-city-regions-funding-allocations (allocation table read).
-- WECA January 2026 committee: https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=192&MId=723&Ver=4 (indexed official minutes record TCR funding for CRSTS completion; detailed ledger reconciliation outstanding).
-- Full Local Transport Delivery Plan submission decision: https://westofengland-ca.moderngov.co.uk/ieDecisionDetails.aspx?ID=1548 (indexed official decision text; direct retrieval failed).
+- WECA January 2026 committee: https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=192&MId=723&Ver=4 (indexed official minutes record TCR funding for CRSTS completion, detailed ledger reconciliation outstanding).
+- Full Local Transport Delivery Plan submission decision: https://westofengland-ca.moderngov.co.uk/ieDecisionDetails.aspx?ID=1548 (indexed official decision text, direct retrieval failed).

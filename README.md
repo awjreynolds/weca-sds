@@ -1,0 +1,16 @@
+# West of England Spatial Development Strategy to 2060
+
+The eventual product is an independent draft SDS for Bath and North East Somerset, Bristol, North Somerset and South Gloucestershire. WECA leads the [official process](https://www.westofengland-ca.gov.uk/about-us/our-strategy/spatial-development-strategy/).
+
+**Current stage, scope and planning.** No preferred distribution, policy draft or implementation decision exists. Full regional research takes priority. The engagement draft has no scheduled date.
+
+Start with the [roadmap](ROADMAP.md) and [corrected development brief](SDS_Repository_Development_Prompt.md). The [red-team review](research/REVIEW.md) records what failed, what passed and what needs evidence.
+
+| Decision | Planning material |
+| --- | --- |
+| What changes across the four councils? | [Scope and source leads](SCOPE.md) |
+| Which regional choices deserve a fair test? | [Proposed futures](FUTURES.md) |
+| Where does the existing workflow fall short? | [Sequencing tests and tooling decisions](TOOLING.md) |
+| Who checks evidence and chooses policy? | [Proposed work order](workflow/README.md), [worked example](cases/west-of-england/CASE.md) and [terms](GLOSSARY.md) |
+
+Use the [Wayfinder map](https://github.com/awjreynolds/weca-sds/issues/1) for open decisions and dependencies. The next research package concerns the four councils' overlapping plan periods and commitments.
