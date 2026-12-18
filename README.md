@@ -1,14 +1,28 @@
-# West of England Spatial Development Strategy to 2060
+# West of England to 2060
 
-The eventual product is an independent draft SDS for Bath and North East Somerset, Bristol, North Somerset and South Gloucestershire. WECA leads the [official process](https://www.westofengland-ca.gov.uk/about-us/our-strategy/spatial-development-strategy/).
+**Where should new homes and jobs go, and which services need to open first?**
 
-[Current status and next decisions](STATUS.md) · [Working prompts](PROMPTS.md) · [Meeting records](research/meetings/README.md) · [SDS and Transport Vision assumptions](research/assumptions.md)
+This independent research will inform a draft Spatial Development Strategy (SDS) for Bath and North East Somerset, Bristol, North Somerset and South Gloucestershire. The West of England Combined Authority (WECA) leads the [official SDS process](https://www.westofengland-ca.gov.uk/about-us/our-strategy/spatial-development-strategy/).
 
-**Current stage, evidence research.** No preferred distribution, policy draft or implementation decision exists. Full regional research takes priority. The engagement draft has no scheduled date.
+**We are checking evidence. No preferred option or sites have been chosen.**
 
-New to strategic planning? Start with the [five research notes and worked example](research/README.md).
+[Review the evidence with your AI assistant](OFFICER-REVIEW.md) · [See the evidence gaps](STATUS.md) · [Check WECA meeting records](research/meetings/README.md)
 
-See the [roadmap](ROADMAP.md) and [corrected development brief](SDS_Repository_Development_Prompt.md). The [red-team review](research/REVIEW.md) records what failed, what passed and what needs evidence.
+## How we will compare the options
+
+<img src="diagrams/approach.png" width="510" alt="Check four councils’ evidence, compare five futures with existing commitments and test delivery, access and harm. Draft a strategy if the evidence supports a choice. Otherwise withhold preference, revise and retest.">
+
+We will compare [five ways to grow](FUTURES.md) against the same starting point of committed development and funded services. The options focus on city renewal, rail connections, independent town centres, protecting nature and a new settlement.
+
+For example, if homes open before a promised rail service, how will a late-shift worker afford the journey home? We will check the last bus, fares and funding from the first day residents move in. [The assessment rules](research/assessment.md) explain when a failed test or missing evidence rules out a recommendation.
+
+## For council and WECA officers
+
+Open the [officer review guide](OFFICER-REVIEW.md) to check a claim yourself or copy a prompt into your approved AI assistant. Start with the [housing calculation](research/need.md), [Transport Vision](research/meetings/transport.md) or [funding decisions](research/funding-and-powers.md). No GitHub account required to read the public material.
+
+Agents help find records and repeat calculations. People check the sources, challenge findings and decide which trade-offs to recommend. The [roadmap](ROADMAP.md) sets out the work through to a complete independent draft.
+
+## Explore the research
 
 | Decision | Planning material |
 | --- | --- |
@@ -20,4 +34,6 @@ See the [roadmap](ROADMAP.md) and [corrected development brief](SDS_Repository_D
 | Where does the existing workflow fall short? | [Sequencing tests and tooling decisions](TOOLING.md) |
 | Who checks evidence and chooses policy? | [Proposed work order](workflow/README.md), [worked example](cases/west-of-england/CASE.md) and [terms](GLOSSARY.md) |
 
-Use the [Wayfinder map](https://github.com/awjreynolds/weca-sds/issues/1) for open decisions and dependencies. Start with the [meeting coverage gaps](research/meetings/README.md) and [commissioned studies](research/meetings/spatial.md). Some linked research archives require separate access. Public indexes include references and coverage limits.
+The [research guide](research/README.md) introduces strategic planning. The [review of the original brief](research/REVIEW.md) explains the corrections. Some linked archives require separate access.
+
+[Project brief](SDS_Repository_Development_Prompt.md) · [Decisions](https://github.com/awjreynolds/weca-sds/issues/1) · [Working prompts](PROMPTS.md) · [Mermaid diagram source](diagrams/approach.mmd)

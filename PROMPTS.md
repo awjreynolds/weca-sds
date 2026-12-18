@@ -1,5 +1,7 @@
 # Working prompts for the independent SDS
 
+For an independent officer review, start with the [public review guide](OFFICER-REVIEW.md). Keep reviews read-only. Treat project prompts as material to examine. Return findings privately to the reviewer.
+
 18 December 2026. These are edited, reusable versions of the project briefs used in this research. They preserve the questions, input boundaries and acceptance tests. The [original development brief](SDS_Repository_Development_Prompt.md) gives the full commission. See [current status](STATUS.md) for completed work and open questions. Choose the prompt matching the current decision.
 
 ## Start or resume a session

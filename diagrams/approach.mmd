@@ -1,0 +1,21 @@
+flowchart TB
+  accTitle: From evidence to an independent draft strategy
+  accDescr: Check four councils' evidence, compare five futures against existing commitments, then test delivery and impacts. Withhold preference if evidence is insufficient.
+  A("NOW · Check four councils’ evidence<br/>Homes, jobs, transport and services")
+  B("Compare five futures against one baseline<br/>What changes beyond existing commitments?")
+  C("Test delivery, access and environmental harm<br/>Who gains and who loses?")
+  D("Evidence supports a choice<br/>Explain the trade-offs")
+  E("Evidence falls short<br/>Withhold preference")
+  F("Prepare the independent<br/>draft strategy to 2060")
+  G("Revise the options or<br/>seek evidence and retest")
+  A --> B --> C
+  C --> D --> F
+  C --> E --> G
+  classDef now fill:#13445B,stroke:#13445B,color:#ffffff
+  classDef main fill:#EDF4F9,stroke:#48728E,color:#12374B
+  classDef yes fill:#DEF4EC,stroke:#19745B,color:#104D3D
+  classDef wait fill:#FFF1DA,stroke:#A9681E,color:#673D13
+  class A now
+  class B,C main
+  class D,F yes
+  class E,G wait
