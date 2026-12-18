@@ -4,7 +4,9 @@ The eventual product is an independent draft SDS for Bath and North East Somerse
 
 **Current stage, scope and planning.** No preferred distribution, policy draft or implementation decision exists. Full regional research takes priority. The engagement draft has no scheduled date.
 
-Start with the [roadmap](ROADMAP.md) and [corrected development brief](SDS_Repository_Development_Prompt.md). The [red-team review](research/REVIEW.md) records what failed, what passed and what needs evidence.
+New to strategic planning? Start with the [five research notes and worked example](research/README.md).
+
+See the [roadmap](ROADMAP.md) and [corrected development brief](SDS_Repository_Development_Prompt.md). The [red-team review](research/REVIEW.md) records what failed, what passed and what needs evidence.
 
 | Decision | Planning material |
 | --- | --- |

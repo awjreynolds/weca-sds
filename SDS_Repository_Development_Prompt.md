@@ -14,7 +14,7 @@ Use the [proposed human and agent workflow](workflow/README.md). Agents prepare 
 
 Keep Local Plan sequencing as the approved infrastructure and phasing foundation. Its council workflow needs additional regional checks. Apply the [reuse assessment](TOOLING.md) before proposing software. Favour a shared upstream improvement where more than one project benefits. Require a demonstrated unmet planning need before building a regional tool.
 
-The original research handoff file was absent at review. Start from the [red-team review](research/REVIEW.md), [four-council scope](SCOPE.md) and sources below. Revalidate changing facts and preserve the evidence date of each finding.
+The original research handoff file was absent at review. Start from the [requirements, precedents, failure analysis, contents and assessment framework](research/README.md), the [red-team review](research/REVIEW.md), [four-council scope](SCOPE.md) and sources below. Revalidate changing facts and preserve the evidence date of each finding.
 
 ## Scope
 

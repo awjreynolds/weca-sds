@@ -41,3 +41,11 @@ The author chose [five futures and a common reference](../../FUTURES.md), with a
 | Challenge evidence and calculations | Separate Astra Medium reviewer | Checked the North Somerset and South Gloucestershire workbook totals directly, the jobs tables, Bristol figures and Ofwat dates. Identified the 273-home conflict and limits on inferring travel from jobs. The authors incorporated both. |
 
 No escalation or model fallback. Before scoring, agree minimum outcomes, trade-offs and conditions for withholding preference. Keep the [inventory exceptions](../../research/inventory/exceptions.md) open where the comparisons above show a sensitivity or a missing source.
+
+## Research handover for the examination tests, 18 December 2026
+
+The [research guide](../../research/README.md) records the five outputs and an Avonmouth challenge. Four separate Astra Medium researchers checked the legislation and national framework, four published plans, two examination histories and WECA’s December draft assessment material. Each note links the versions and paragraphs used. The coordinating session wrote the contents and mapped the register to chapters.
+
+A separate Astra Medium reviewer checked section 12D, national policy PM14, the six regional aims and the eight topic groups in WECA’s Table 10-1. The review led to clearer boundaries for companion evidence, later infrastructure assumptions and WECA’s environmental assessment process. No model fallback or escalation. This was a targeted review. Formal legal, ecological and professional findings remain outside the research.
+
+The author has approved the shortlist and the research scope. The next decision concerns essential outcomes and trade-offs. Neither a preferred location nor a scoring rule has approval.
