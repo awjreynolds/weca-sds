@@ -6,7 +6,7 @@ The independent draft should explain where growth belongs, what changes for peop
 
 ## What the committee record changes
 
-Read the [current position](../STATUS.md) and [meeting coverage](meetings/README.md) alongside the five notes. The [regional SDS history](meetings/spatial.md) records programme decisions and study awards. The [transport history](meetings/transport.md) distinguishes permission to publish, submit and spend. The [council evidence](meetings/councils.md) shows why participation does not establish agreement on housing shares. The [study review](studies.md) tracks seven commissions and grants from award to usable evidence. The [assumptions review](assumptions.md) tests whether future residents and future services depend on each other.
+Read the [current position](../STATUS.md) and [meeting coverage](meetings/README.md) alongside the five notes. The [regional SDS history](meetings/spatial.md) records programme decisions and study awards. The [transport history](meetings/transport.md) distinguishes permission to publish, submit and spend. The [council evidence](meetings/councils.md) shows why participation does not establish agreement on housing shares. The [national method calculation](need.md) checks the scale of the housing aim. The [study review](studies.md) tracks seven commissions and grants from award to usable evidence. The [assumptions review](assumptions.md) tests whether future residents and future services depend on each other.
 
 ## Five ways into the research
 

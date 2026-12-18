@@ -1,6 +1,6 @@
 # How to compare the five regional futures
 
-18 December 2026. Proposed research method for the independent SDS. No scores, thresholds or preference agreed.
+18 December 2026. The author agreed the essential tests for the independent SDS. Numerical thresholds, scores and preference remain open.
 
 Would more homes near rail stations improve access to work? A household paying higher rent for a station location might still need a car after the last train. Compare the return journey and money left after housing and travel for the same shift, household and year. Include renters displaced beyond the feeder route. Apply this test to [all five futures and the reference](../FUTURES.md), including places losing investment.
 
@@ -72,7 +72,16 @@ Use one record per future, scenario, place, affected group and period. Keep the 
 
 ## When to return no preference
 
-Before seeing results, the author decides [which outcomes are essential](https://github.com/awjreynolds/weca-sds/issues/6), acceptable losses by group, the weight of early versus later effects and how much downside risk to accept. Record the reasons and any dissent. No default weights, numerical cut-offs or regional averaging rule apply.
+On 18 December 2026 the author agreed the [selection rule](https://github.com/awjreynolds/weca-sds/issues/6) before seeing any option scores. Apply the same tests to every future and any later combination. Report the reference on the same measures.
+
+| Essential test | Evidence needed | Reason to withhold preference |
+| --- | --- | --- |
+| Credible housing delivery | Reconcile net homes, losses, timing, infrastructure, viability and the council responsible for each share. | A necessary phase depends on unverified capacity or uses the same land or funding twice. |
+| Affordable access from first occupation | Demonstrate an affordable outward and return journey to work and essential services, by household and shift. Include walking, wheeling, fares, operating funds and first and last services. | Early residents have to wait for a future link. A funded interim service qualifies only if available from first occupation and adequate until replacement. |
+| Protection from serious environmental harm | Test cumulative and displaced harm, including flood risk, habitats and emissions. Check statutory constraints and independent specialist evidence. | Serious harm persists or avoidance depends on unverified mitigation. A regional gain cannot cancel a local breach. |
+| No unresolved loss for vulnerable groups | Show the change against the reference by group, location and period, including people displaced elsewhere. Test affordability after housing and necessary travel. | An affected group loses access, safety or disposable income without a credible remedy. Later benefits elsewhere do not resolve the loss. |
+
+Record pass, fail or unknown with the reason. Exclude a failing future from preference until revised. Keep a material unknown open and return no preference if resolving it might reverse the choice. A single credible alternative still needs evidence against the reference. A pass gives no automatic preference. Before scoring, set measurable local thresholds with evidence and record remaining value choices. No weights or numerical cut-offs have been agreed.
 
 For each alternative retain the strongest case for selection and rejection. Distinguish measured effects, estimates and professional judgement. Give a range and explain confidence from coverage, source agreement and sensitivity. Ask a different reviewer to test the most consequential claim.
 

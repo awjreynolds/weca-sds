@@ -48,10 +48,10 @@ Price land assembly, utilities, schools and frequent public transport before occ
 
 ## Rules proposed for every case
 
-1. Build a changing reference case without the new strategy. Apply identical legal tests, brownfield consideration, climate assumptions and minimum service questions to every option. Each future changes a primary spatial choice. All four face every constraint.
+1. Build a changing reference case without the new strategy. Apply identical legal tests, brownfield consideration, climate assumptions and minimum service questions to every option. Each future changes a primary spatial choice. Apply every constraint to all five futures across the four councils.
 2. Draw broad locations and show homes, tenure, jobs, land, costs, displaced uses and unplaced demand by council and period. Explain what each area gives up. Reject relabelled versions of the same distribution. Test different scales and excluded alternatives.
 3. Hold regional need, time periods and funding assumptions constant within each comparison. Run each future with the same downside assumptions. For a costly addition, show both the funded counterfactual and the opportunity cost elsewhere.
 4. Compare affordability after travel, access to jobs and services, delivery shortfall, emissions, habitat connectivity, flood exposure, public cost and inequality. Record units, groups, confidence and reversals. An unknown result cannot outrank measured harm.
-5. Before results, the author sets the priority rules and explains unacceptable trade-offs. Retain dissent. A combined option must fit one land, money and capacity budget and face a full rerun. If no option meets the agreed tests, document why and revise the options before recommending one.
+5. Apply the [agreed essential tests](research/assessment.md#when-to-return-no-preference) before weighing trade-offs. Return no preference where a material unknown might reverse the result. Retain dissent. A combined option must fit one land, money and capacity budget and face a full rerun. If no option meets the agreed tests, document why and revise the options before recommending one.
 
 Five alternatives plus the reference give 18 comparisons under central, delayed investment and higher demand assumptions. Testing both jobs distributions across those cases gives 36 comparisons. First reconcile the forecast years and jobs totals. Do not extend the 2043 forecasts to 2060 by assumption. These figures describe workload before combinations, additional sensitivities or a preferred strategy. No modelling has started.

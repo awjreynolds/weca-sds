@@ -43,15 +43,17 @@ These overlapping batches exclude writing, earlier collection, independent revie
 
 ## What to budget for a bounded review
 
-Allow roughly **118 to 348 person-hours** for the work below under explicit planning assumptions. The twelve checks exposed different units of work, from confirming a catalogue code to reconciling a forecast. Each row below prices a different task. The rates are assumptions for sizing, pending a timed human sample.
+Allow roughly **160 to 470 person-hours** for the work below under explicit planning assumptions. The twelve checks exposed different units of work, from confirming a catalogue code to reconciling a forecast. Each row below prices a different task. The rates are assumptions for sizing, pending a timed human sample.
 
 | Task | Visible units | Assumed time per unit | Minutes |
 | --- | --- | --- | ---: |
 | Classify index entries | 1,113 after exact repeats | 1 to 3 minutes | 1,113 to 3,339 |
-| Match housing rows to phases | 139 B&NES + 104 North Somerset survey references + 168 South Gloucestershire large-site rows | 3 to 8 minutes | 1,233 to 3,288 |
+| Match housing rows to phases | 139 B&NES + 760 Bristol + 104 North Somerset survey references + 168 South Gloucestershire large-site rows | 3 to 8 minutes | 3,513 to 9,368 |
 | Match infrastructure rows to providers and flag funding gaps | 199 B&NES + 178 North Somerset | 5 to 15 minutes | 1,885 to 5,655 |
 | Compare employment assumptions | Four councils, two to four variants each | 60 to 120 minutes | 480 to 1,920 |
 
-Direct work totals 4,711 to 14,202 minutes. Add 16 to 32 hours for an initial review by four specialists covering planning, economics, infrastructure and appraisal, plus 16 to 32 hours to reconcile four council returns. Allow 10 to 20 percent of direct work for one refresh. Round the combined total once. Each extra 100 housing rows adds 5 to 13.3 direct hours. Each 100 infrastructure rows adds 8.3 to 25.
+The previous range of 118 to 348 hours excluded Bristol. Recovering [EXA044](../housing.md) adds 760 site rows, including losses and repeated references. Review the entire input before consolidating. This adds 38 to 101.3 direct hours at the same rates. The 12 citywide data rows need a separate aggregate check. They are outside this site matching estimate.
 
-Missing denominators include Bristol site rows, Bristol and South Gloucestershire project schedules, provider catchments, scheme overlap, full land and equality assessment, committee review and new evidence beyond plan ends. No full programme estimate follows. Before scheduling, time human review of ten rows per available council and task, plus one variant per council. Separate clear matches, contested records and blocked items. Repeat the slowest group and replace the assumed rates.
+Direct work totals 6,991 to 20,282 minutes. Add 16 to 32 hours for an initial review by four specialists covering planning, economics, infrastructure and appraisal, plus 16 to 32 hours to reconcile four council returns. Allow 10 to 20 percent of direct work for one refresh. Round the combined total once. Each extra 100 housing rows adds 5 to 13.3 direct hours. Each 100 infrastructure rows adds 8.3 to 25.
+
+Missing denominators include successor-plan changes, Bristol and South Gloucestershire project schedules, provider catchments, scheme overlap, full land and equality assessment, committee review and new evidence beyond plan ends. No full programme estimate follows. Before scheduling, time human review of ten rows per available council and task, plus one variant per council. Separate clear matches, contested records and blocked items. Repeat the slowest group and replace the assumed rates.

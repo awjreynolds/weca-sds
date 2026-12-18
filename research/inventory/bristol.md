@@ -10,7 +10,7 @@ Four BCC examination indexes list 182 distinct document codes in 182 file rows. 
 
 | Topic | BCC entries with passages checked / selected entries | Missing evidence and next check |
 | --- | --- | --- |
-| Homes | 4/5, IN12, IN13, EXA040, EXA045 read in part. EXA044 workbook blocked. | Housing lead to match site phases, completions, affordable homes and specialist needs to the latest monitoring return. |
+| Homes | 5/5, IN12, IN13, EXA040, EXA045 read in part. EXA044 workbook totals and rows checked. | Housing lead to match site phases, completions, affordable homes and specialist needs to the latest monitoring return. |
 | Employment | 2/3, EVEE04 and EXA062 sampled. EXA047 listed. | Economy lead to reconcile permissions against land, sector and jobs assumptions by year. |
 | Land | 1/4, IN12 paras 47 to 51 sampled. EXA065 to EXA067 listed. | Planning lead to trace modified maps, appraisal and habitats findings to each component. |
 | Infrastructure | 2/2, EVEI01 and IN12 sampled. | Infrastructure lead to obtain a dated flood scope, programme and provider capacity evidence. |
@@ -29,8 +29,14 @@ B-E. [Hardisty Jones Associates, EVEE04, paras 2.6 and 2.20, Table 2:2](https://
 
 B-I. [EVEI01, November 2023, PDF p.33, flood phase 1](https://www.bristol.gov.uk/files/documents/7640-evei01-bristol-infrastructure-delivery-plan-november-2023/file#page=33) lists £216m for 2026 to 2035 and an £81m funding gap. The implied £135m difference proves no grant or cash receipt. BCC, Environment Agency and WECA need a common scope including works beyond Bristol. IN12 para 107 links St Philip’s Marsh to flood contributions under FR2. Reconcile the [new programme name Avon Riversides 2100](https://www.bristol.gov.uk/transformational-projects-director) against the former scheme before adding costs. EVEI01 p.34 also names Wessex Water’s North Bristol Relief Sewer. Dated spare capacity remains unknown.
 
+## EXA044 site checks
+
+Bristol issued the workbook on 20 March 2025 using April 2024 permissions. “Full data - site list” rows 2 to 761 include 652 permission rows, 11 regeneration areas, 40 existing allocations, 54 proposed allocations and three Green Belt rows. Columns F to I give grouped periods. Every row sums to column E through March 2040 and column D including later years. Bristol assigns each boundary site to a single ward and strategy area by largest developable share. Neither geography gives a phase boundary.
+
+Keep source row numbers alongside the 734 distinct references. Of 26 repeated pairs, rows 211 and 212 combine +9 and −14 under 18/00305/F. Three pairs match across all fields (598–599, 637–638, 710–711). Removing one of each would lose four homes from the published calculation. Check the underlying decisions before changing any count. The [housing comparison](../housing.md) reconciles the citywide adjustment and Ashton Gate overlap.
+
 ## Audit limits
 
-Eight of nine targeted examination records opened through web retrieval, zero duplicate codes. [EXA044](https://www.bristol.gov.uk/files/documents/9282-exa044-bristol-housing-trajectory-2024-including-site-based-data) failed through web and direct retrieval. Direct downloads of IN12 and IN13 also returned 403. Two extra Wessex Water leads failed direct retrieval outside this denominator. No source bytes retained or hashes claimed. The [2045 page](https://www.bristol.gov.uk/residents/planning-and-building-regulations/planning-policy-and-guidance/local-plan/bristol-local-plan-2045) specifies Open Government Licence for its dataset. Check each document’s reuse terms separately.
+All nine selected records opened, eight PDFs through web retrieval and one workbook through the examination library. No repeated document codes. [EXA044](https://www.bristol.gov.uk/files/documents/9282-exa044-bristol-housing-trajectory-2024-including-site-based-data) opened on retry on 18 December 2026. SHA-256 `2f595bfb4b9e004b6b6cfef5a67644e77201f23b5eb141cc63329e05fc7e80db`. Direct downloads of IN12 and IN13 also returned 403. Two extra Wessex Water leads failed direct retrieval outside this denominator. No original files added. PDF hashes unavailable. The [2045 page](https://www.bristol.gov.uk/residents/planning-and-building-regulations/planning-policy-and-guidance/local-plan/bristol-local-plan-2045) specifies Open Government Licence for its dataset. Check each document’s reuse terms separately.
 
 Observed agent batch, UTC on 18 December. Initial retrieval 05:22:48 to 05:23:45 (57 seconds), reading with additional retrieval to 05:25:24 (99 seconds), self-challenge including EXA062 to 05:26:09 (45 seconds). Excludes writing and independent review. No human labour estimate follows.

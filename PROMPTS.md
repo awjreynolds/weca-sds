@@ -44,6 +44,12 @@ Use the [project model strategy](AGENTS.md#model-selection-for-this-project) for
 >
 > Compare each contract with the dated output, acceptance record, coverage and reuse terms. Trace the 2060 housing and jobs figures and the 2055 Bristol journey figure to their model runs. Check geography, year, unit, day type and service assumptions. Seek an alternative explanation for matching numbers. Ask an independent reader to check the original charts and funding arithmetic. Record what would change the finding. Leave missing inputs open and do not score options.
 
+## Continue until the evidence runs out
+
+> Decide routine research and tooling questions directly. Recheck the publisher’s meeting index, agenda attachments, later minutes and signed accounts when search results or earlier captures are incomplete. Try the ordinary browser download if a direct request fails. Read image tables visually. Preserve previous coverage figures as dated snapshots and link every later result to its original row.
+>
+> Reproduce housing need from Table 125 and ONS 5c. Check the result against the published five-year means. Reconcile Bristol gains, losses and repeated references before counting homes. Distinguish annual grant income from forecast spending. Require a second reader for material calculations. Apply the author’s essential tests to all five futures. Keep the project in planning until separately authorised. Escalate genuine value judgements and decisions about external action.
+
 ## Close the session
 
 > Update STATUS.md, the relevant research, the roadmap where sequencing changed, and the dated case handover. Update this page if the working brief changed. Record who checked what and the remaining uncertainties. Run link, calculation, coverage and public-file checks. Keep restricted originals, private correspondence and temporary data outside Git. Push authorised changes, verify the remote revision and update Wayfinder with the named result and outstanding decisions. Leave value choices to the author.

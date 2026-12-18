@@ -4,6 +4,8 @@ Evidence cut-off 18 December 2026. Independent scoping check. No preferred corri
 
 Should the regional comparison direct early growth towards the proposed mass transit network? The strongest challenge comes from the [four-council employment forecasts](employment.md). Oxford and Cambridge differ by only 4,000 jobs in their rounded regional totals for 2023–43. Oxford places 22,100 more jobs in Bristol and 16,700 fewer in South Gloucestershire. Even similar regional growth might need different routes. Test both distributions against the same service offer before crediting either with enough passengers to sustain a service.
 
+The [four-council national calculation](need.md) independently reproduces the scale of the housing aim. The employment endpoints and transport model still need source tables.
+
 ## Which figures depend on each other?
 
 [WECA’s February 2026 Transport Vision, web v4](https://www.westofengland-ca.gov.uk/wp-content/uploads/2023/07/WE4924-Transport-Vision-for-web_v4.pdf) links from the [publication page](https://www.westofengland-ca.gov.uk/about-us/our-strategy/transport-vision/). Page references below count the cover as PDF page 1. The upload directory predates the publication. Use the February document date. The [four-council Joint Local Transport Plan 4](https://www.westofengland-ca.gov.uk/what-we-do/transport/joint-local-transport-plan/) covers 2020–36. Vision p. 44 describes a further Transport Strategy as the next step. Check subsequent decisions and the approved network separately before carrying any intervention through to 2060.
@@ -54,7 +56,7 @@ A home enters the travel calculation on occupation. The demography lead needs va
 
 ## What pays for the service?
 
-[WECA’s 14 December 2026 announcement](https://www.westofengland-ca.gov.uk/news/mayor-champions-mass-transit-at-investment-summit/) reports £150m for mass transit development and initial delivery over five years within the £752m Transport for City Regions settlement. Further investment is necessary. The [funding reconciliation](funding-and-powers.md) traces £693m capital and £59m revenue, £12m already inside the total in 2026/27, a £140.78m completion commitment and a £25m discrepancy in March’s draft arithmetic. Verify overlaps against the latest scheme schedule before subtraction. Keep investor interest outside committed income.
+[WECA’s 14 December 2026 announcement](https://www.westofengland-ca.gov.uk/news/mayor-champions-mass-transit-at-investment-summit/) reports £150m for mass transit development and initial delivery over five years within the £752m Transport for City Regions settlement. Further investment is necessary. The [October and November reconciliation](funding-and-powers.md#what-changed-between-march-and-november) identifies £232.78m of capital proposals above the settlement. WECA allocated £70m to early mass transit delivery and £80m to further development in its forecast. The [11 December modelling decision](meetings/transport.md) gives a reason to withhold forecast benefits until the model and its limitations are clear. Keep investor interest outside committed income.
 
 For each corridor, the finance lead needs the decision, grant conditions, eligible councils, annual capital spend, maintenance, operator support and renewal costs beyond 2031/32. Test the same growth without further awards. Record stranded households, inaccessible jobs and any subsidy gap by year. An unknown operating budget leaves the service conditional.
 

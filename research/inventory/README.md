@@ -24,7 +24,7 @@ The [catalogue](catalogue.csv) holds 1,126 entries from selected indexes. After 
 | Index coverage | Rows | First-pass entries | Check performed |
 | --- | ---: | ---: | --- |
 | B&NES October portal manifest, current routes only | 118 | 118 | 115 local files matched their recorded hashes. Two files need recovery. One route failed in October. |
-| Bristol core, supporting, examination and inspectors’ indexes | 182 | 182 | Eight files checked in part through the web. EXA044 blocked. Use the document code within each index. |
+| Bristol core, supporting, examination and inspectors’ indexes | 182 | 182 | Eight files checked in part through the web. The recovered EXA044 workbook adds 760 site rows. Use the document code within each index. |
 | North Somerset core and examination indexes | 412 | 402 | 10 repeated URLs. Retrieved 21 linked files, including five retrieval checks only. |
 | South Gloucestershire core, evidence and statements indexes | 414 | 411 | Three repeated URLs. Recorded hashes for 11 linked files. |
 

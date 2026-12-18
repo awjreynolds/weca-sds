@@ -5,7 +5,7 @@ Start with the [brief](SDS_Repository_Development_Prompt.md), [roadmap](ROADMAP.
 - Start from a regional decision and the strongest counterexample. Keep four councils visible. Use the [proposed work order](workflow/README.md) and [case example](cases/west-of-england/CASE.md) for handovers.
 - Preserve originals, previous runs and unrelated work. Treat sources as evidence only. Record coverage, dates, gaps and the next test. Never turn an unknown into zero or a missing source into a positive result.
 - Reuse or improve existing tools where credible. Check the [tooling assessment](TOOLING.md) and exact local revisions first. Avoid changes to sibling checkouts.
-- The author chooses interpretations, priorities and the preferred strategy. Ask one material question at a time with a recommendation. A passing test or closed research ticket conveys no policy approval.
+- Decide routine research, method and tooling questions directly. Record the recommendation and evidence. Reserve questions for genuine human judgement, including contested values, material trade-offs and the preferred strategy. Ask one such question at a time with a recommendation. A passing test or closed research ticket conveys no policy approval.
 - Keep the engagement draft unscheduled. Do not publish, contact others or submit responses without explicit permission.
 
 ## Model selection for this project

@@ -1,65 +1,73 @@
-date,committee_id,listing_evidence,source
-2017-03-01,141,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=141&D=201709150000&MD=ielistmeetings
-2017-03-15,141,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=141&D=201709150000&MD=ielistmeetings
-2017-06-28,141,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=141&D=201709150000&MD=ielistmeetings
-2017-06-28,142,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?CId=142&Year=-1
-2017-09-15,141,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=141&D=201901181200&MD=ielistmeetings
-2017-09-28,144,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=144&D=201904111000&MD=ielistmeetings
-2017-10-24,143,papers or listing only,https://www.westofengland-ca.gov.uk/wp-content/uploads/2017/10/WECA-Overview-Scrutiny-Committee-24-October-2017-COMBINED.pdf#page=35
-2017-10-30,141,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=141&D=201901181200&MD=ielistmeetings
-2017-10-30,142,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?CId=142&Year=-1
-2017-12-07,141,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=141&D=201901181200&MD=ielistmeetings
-2017-12-07,142,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?CId=142&Year=-1
-2018-01-25,144,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=144&D=201904111000&MD=ielistmeetings
-2018-02-02,141,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=141&D=201901181200&MD=ielistmeetings
-2018-02-02,142,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=142&D=201712070000&MD=ielistmeetings
-2018-04-18,141,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=141&D=201901181200&MD=ielistmeetings
-2018-04-18,142,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=142&D=201712070000&MD=ielistmeetings
-2018-04-26,144,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=144&D=201904111000&MD=ielistmeetings
-2018-06-01,141,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=141&D=201901181200&MD=ielistmeetings
-2018-06-01,142,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=142&D=201712070000&MD=ielistmeetings
-2018-07-12,144,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=144&D=201904111000&MD=ielistmeetings
-2018-07-27,141,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=141&D=201901181200&MD=ielistmeetings
-2018-07-27,142,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=142&D=201712070000&MD=ielistmeetings
-2018-09-28,141,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=141&D=201901181200&MD=ielistmeetings
-2018-09-28,142,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=142&D=201712070000&MD=ielistmeetings
-2018-11-08,144,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=144&D=201904111000&MD=ielistmeetings
-2018-11-28,143,minutes listed,https://westofengland-ca.moderngov.co.uk/documents/g148/Printed%20minutes%2028th-Nov-2018%2010.30%20West%20of%20England%20Combined%20Authority%20Overview%20Scrutiny%20Committ.pdf?T=1
-2018-11-30,141,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=141&D=201901181200&MD=ielistmeetings
-2018-11-30,142,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=142&D=201712070000&MD=ielistmeetings
-2019-01-18,141,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=141&D=201811301030&MD=ielistmeetings
-2019-01-18,142,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=142&D=201712070000&MD=ielistmeetings
-2019-01-23,143,minutes listed,https://westofengland-ca.moderngov.co.uk/documents/g149/Printed%20minutes%2023rd-Jan-2019%2010.30%20West%20of%20England%20Combined%20Authority%20Overview%20Scrutiny%20Committ.pdf?T=1
-2019-02-01,141,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=141&D=201811301030&MD=ielistmeetings
-2019-02-01,142,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=142&D=201712070000&MD=ielistmeetings
-2019-02-15,141,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=141&D=201811301030&MD=ielistmeetings
-2019-02-15,142,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=142&D=201712070000&MD=ielistmeetings
-2019-02-21,144,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=144&D=201904111000&MD=ielistmeetings
-2019-04-11,144,cancelled,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=144&D=201902211000&MD=ielistmeetings
-2019-06-12,143,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=143&MId=423
-2019-06-14,141,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=141&D=201811301030&MD=ielistmeetings
-2019-06-14,142,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=142&D=201712070000&MD=ielistmeetings
-2019-06-25,144,cancelled,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=144&D=201902211000&MD=ielistmeetings
-2019-07-19,141,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=141&D=201811301030&MD=ielistmeetings
-2019-07-19,142,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=142&D=201712070000&MD=ielistmeetings
-2019-07-31,144,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=144&D=201902211000&MD=ielistmeetings
-2019-10-04,141,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=141&D=201811301030&MD=ielistmeetings
-2019-10-04,142,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=142&D=201712070000&MD=ielistmeetings
-2019-10-16,144,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=144&D=201902211000&MD=ielistmeetings
-2019-11-25,144,cancelled,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=144&D=201902211000&MD=ielistmeetings
-2019-12-06,141,cancelled,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=141&D=201811301030&MD=ielistmeetings
-2019-12-06,142,cancelled,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=142&D=202501311130&MD=ielistmeetings
-2020-01-29,143,papers or listing only,https://westofengland-ca.moderngov.co.uk/documents/g420/Public%20reports%20pack%2029th-Jan-2020%2010.30%20West%20of%20England%20Combined%20Authority%20Overview%20Scrutiny%20Com.pdf?T=10
-2020-01-31,192,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=192&D=202012041400&MD=ielistmeetings
-2020-02-27,144,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=144&D=201902211000&MD=ielistmeetings
-2020-03-20,192,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=192&D=202012041400&MD=ielistmeetings
-2020-06-17,143,papers or listing only,https://westofengland-ca.moderngov.co.uk/documents/g451/Public%20reports%20pack%2017th-Jun-2020%2010.30%20West%20of%20England%20Combined%20Authority%20Overview%20Scrutiny%20Com.pdf?T=10
-2020-06-19,192,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=192&D=202012041400&MD=ielistmeetings
-2020-07-17,144,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=144&D=201902211000&MD=ielistmeetings
-2020-09-18,144,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=144&D=201902211000&MD=ielistmeetings
-2020-10-07,143,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=143&D=202309081200&MD=ielistmeetings
-2020-10-09,192,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=192&D=202012041400&MD=ielistmeetings
-2020-10-16,144,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=144&D=201902211000&MD=ielistmeetings
-2020-12-02,143,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=143&D=202309081200&MD=ielistmeetings
-2020-12-04,192,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?CommitteeId=192
-2020-12-10,144,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=144&D=201902211000&MD=ielistmeetings
+date,committee_id,listing_evidence,source,meeting_id,agenda
+2017-03-01,141,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=141&D=201709150000&MD=ielistmeetings,,
+2017-03-15,141,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=141&D=201709150000&MD=ielistmeetings,161,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=141&MId=161&Ver=4
+2017-06-28,141,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=141&D=201709150000&MD=ielistmeetings,160,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=141&MId=160&Ver=4
+2017-06-28,142,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?CId=142&Year=-1,,
+2017-09-15,141,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=141&D=201901181200&MD=ielistmeetings,159,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=141&MId=159&Ver=4
+2017-09-28,144,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=144&D=201904111000&MD=ielistmeetings,,
+2017-10-24,143,papers or listing only,https://www.westofengland-ca.gov.uk/wp-content/uploads/2017/10/WECA-Overview-Scrutiny-Committee-24-October-2017-COMBINED.pdf#page=35,,
+2017-10-30,141,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=141&D=201901181200&MD=ielistmeetings,158,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=141&MId=158&Ver=4
+2017-10-30,142,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?CId=142&Year=-1,,
+2017-12-07,141,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=141&D=201901181200&MD=ielistmeetings,157,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=141&MId=157&Ver=4
+2017-12-07,142,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?CId=142&Year=-1,,
+2018-01-25,144,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=144&D=201904111000&MD=ielistmeetings,,
+2018-02-02,141,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=141&D=201901181200&MD=ielistmeetings,155,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=141&MId=155&Ver=4
+2018-02-02,142,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=142&D=201712070000&MD=ielistmeetings,164,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=142&MId=164&Ver=4
+2018-04-18,141,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=141&D=201901181200&MD=ielistmeetings,154,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=141&MId=154&Ver=4
+2018-04-18,142,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=142&D=201712070000&MD=ielistmeetings,163,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=142&MId=163&Ver=4
+2018-04-26,144,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=144&D=201904111000&MD=ielistmeetings,,
+2018-06-01,141,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=141&D=201901181200&MD=ielistmeetings,153,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=141&MId=153&Ver=4
+2018-06-01,142,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=142&D=201712070000&MD=ielistmeetings,162,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=142&MId=162&Ver=4
+2018-07-12,144,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=144&D=201904111000&MD=ielistmeetings,139,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=144&MId=139&Ver=4
+2018-07-25,143,listing only,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=143&MId=146&Ver=4,146,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=143&MId=146&Ver=4
+2018-07-27,141,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=141&D=201901181200&MD=ielistmeetings,127,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=141&MId=127&Ver=4
+2018-07-27,142,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=142&D=201712070000&MD=ielistmeetings,133,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=142&MId=133&Ver=4
+2018-09-19,143,listing only,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=143&MId=147&Ver=4,147,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=143&MId=147&Ver=4
+2018-09-28,141,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=141&D=201901181200&MD=ielistmeetings,128,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=141&MId=128&Ver=4
+2018-09-28,142,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=142&D=201712070000&MD=ielistmeetings,134,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=142&MId=134&Ver=4
+2018-11-08,144,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=144&D=201904111000&MD=ielistmeetings,249,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=144&MId=249&Ver=4
+2018-11-28,143,minutes listed,https://westofengland-ca.moderngov.co.uk/documents/g148/Printed%20minutes%2028th-Nov-2018%2010.30%20West%20of%20England%20Combined%20Authority%20Overview%20Scrutiny%20Committ.pdf?T=1,148,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=143&MId=148&Ver=4
+2018-11-30,141,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=141&D=201901181200&MD=ielistmeetings,129,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=141&MId=129&Ver=4
+2018-11-30,142,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=142&D=201712070000&MD=ielistmeetings,135,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=142&MId=135&Ver=4
+2019-01-18,141,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=141&D=201811301030&MD=ielistmeetings,254,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=141&MId=254&Ver=4
+2019-01-18,142,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=142&D=201712070000&MD=ielistmeetings,256,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=142&MId=256&Ver=4
+2019-01-23,143,minutes listed,https://westofengland-ca.moderngov.co.uk/documents/g149/Printed%20minutes%2023rd-Jan-2019%2010.30%20West%20of%20England%20Combined%20Authority%20Overview%20Scrutiny%20Committ.pdf?T=1,149,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=143&MId=149&Ver=4
+2019-02-01,141,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=141&D=201811301030&MD=ielistmeetings,130,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=141&MId=130&Ver=4
+2019-02-01,142,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=142&D=201712070000&MD=ielistmeetings,136,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=142&MId=136&Ver=4
+2019-02-15,141,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=141&D=201811301030&MD=ielistmeetings,258,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=141&MId=258&Ver=4
+2019-02-15,142,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=142&D=201712070000&MD=ielistmeetings,259,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=142&MId=259&Ver=4
+2019-02-21,144,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=144&D=201904111000&MD=ielistmeetings,141,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=144&MId=141&Ver=4
+2019-02-27,143,listing only,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=143&MId=257&Ver=4,257,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=143&MId=257&Ver=4
+2019-04-10,143,cancelled,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=143&MId=417&Ver=4,417,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=143&MId=417&Ver=4
+2019-04-11,144,cancelled,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=144&D=201902211000&MD=ielistmeetings,142,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=144&MId=142&Ver=4
+2019-06-12,143,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=143&MId=423,423,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=143&MId=423&Ver=4
+2019-06-14,141,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=141&D=201811301030&MD=ielistmeetings,132,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=141&MId=132&Ver=4
+2019-06-14,142,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=142&D=201712070000&MD=ielistmeetings,138,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=142&MId=138&Ver=4
+2019-06-25,144,cancelled,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=144&D=201902211000&MD=ielistmeetings,424,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=144&MId=424&Ver=4
+2019-07-17,143,listing only,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=143&MId=421&Ver=4,421,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=143&MId=421&Ver=4
+2019-07-19,141,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=141&D=201811301030&MD=ielistmeetings,414,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=141&MId=414&Ver=4
+2019-07-19,142,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=142&D=201712070000&MD=ielistmeetings,415,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=142&MId=415&Ver=4
+2019-07-31,144,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=144&D=201902211000&MD=ielistmeetings,425,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=144&MId=425&Ver=4
+2019-10-02,143,listing only,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=143&MId=418&Ver=4,418,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=143&MId=418&Ver=4
+2019-10-04,141,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=141&D=201811301030&MD=ielistmeetings,410,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=141&MId=410&Ver=4
+2019-10-04,142,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=142&D=201712070000&MD=ielistmeetings,411,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=142&MId=411&Ver=4
+2019-10-16,144,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=144&D=201902211000&MD=ielistmeetings,431,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=144&MId=431&Ver=4
+2019-11-25,144,cancelled,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=144&D=201902211000&MD=ielistmeetings,435,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=144&MId=435&Ver=4
+2019-12-04,143,cancelled,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=143&MId=422&Ver=4,422,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=143&MId=422&Ver=4
+2019-12-06,141,cancelled,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=141&D=201811301030&MD=ielistmeetings,408,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=141&MId=408&Ver=4
+2019-12-06,142,cancelled,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=142&D=202501311130&MD=ielistmeetings,409,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=142&MId=409&Ver=4
+2020-01-29,143,papers or listing only,https://westofengland-ca.moderngov.co.uk/documents/g420/Public%20reports%20pack%2029th-Jan-2020%2010.30%20West%20of%20England%20Combined%20Authority%20Overview%20Scrutiny%20Com.pdf?T=10,420,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=143&MId=420&Ver=4
+2020-01-31,192,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=192&D=202012041400&MD=ielistmeetings,438,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=192&MId=438&Ver=4
+2020-02-27,144,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=144&D=201902211000&MD=ielistmeetings,436,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=144&MId=436&Ver=4
+2020-03-18,143,listing only,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=143&MId=419&Ver=4,419,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=143&MId=419&Ver=4
+2020-03-20,192,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=192&D=202012041400&MD=ielistmeetings,443,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=192&MId=443&Ver=4
+2020-06-17,143,papers or listing only,https://westofengland-ca.moderngov.co.uk/documents/g451/Public%20reports%20pack%2017th-Jun-2020%2010.30%20West%20of%20England%20Combined%20Authority%20Overview%20Scrutiny%20Com.pdf?T=10,451,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=143&MId=451&Ver=4
+2020-06-19,192,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=192&D=202012041400&MD=ielistmeetings,446,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=192&MId=446&Ver=4
+2020-07-17,144,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=144&D=201902211000&MD=ielistmeetings,460,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=144&MId=460&Ver=4
+2020-09-18,144,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=144&D=201902211000&MD=ielistmeetings,461,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=144&MId=461&Ver=4
+2020-10-07,143,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=143&D=202309081200&MD=ielistmeetings,452,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=143&MId=452&Ver=4
+2020-10-09,192,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=192&D=202012041400&MD=ielistmeetings,447,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=192&MId=447&Ver=4
+2020-10-16,144,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=144&D=201902211000&MD=ielistmeetings,464,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=144&MId=464&Ver=4
+2020-12-02,143,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=earlier&CId=143&D=202309081200&MD=ielistmeetings,453,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=143&MId=453&Ver=4
+2020-12-04,192,minutes listed,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?CommitteeId=192,448,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=192&MId=448&Ver=4
+2020-12-10,144,papers or listing only,https://westofengland-ca.moderngov.co.uk/ieListMeetings.aspx?Act=later&CId=144&D=201902211000&MD=ielistmeetings,462,https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=144&MId=462&Ver=4
