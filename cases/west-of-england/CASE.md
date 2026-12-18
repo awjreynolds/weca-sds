@@ -28,3 +28,16 @@ A reviewer should challenge the strongest competing interpretation against the o
 The [four council authors](../../research/inventory/README.md) each checked one housing record, one employment case and one dependency against the versions in their council notes. They used inherited settings before the [model strategy](../../AGENTS.md#model-selection-for-this-project) took effect. Individual settings were not separately logged. The [sample timings](../../research/inventory/workload.md) cover self-checks only. Independent review and the author's decision are pending.
 
 The [exceptions register](../../research/inventory/exceptions.md) identifies which calculations need another reader. First test whether the two published Bristol plan cycles double-count commitments. Keep the 2060 totals provisional until the commissioned work explains the base years and assumptions.
+
+## First comparison handover, 18 December 2026
+
+The author chose [five futures and a common reference](../../FUTURES.md), with a separate new settlement alternative. The candidate corridors and thresholds await review. Keep the first shared test limited to evidence reconciliation. No approval to build or score follows.
+
+| Assignment | Model and role | Result and review boundary |
+| --- | --- | --- |
+| Match three trajectories to April 2026 through March 2040 | Luna Max, extraction | [Published rows and cutoffs](../../research/periods.md). The coordinator checked B&NES against the original summary. |
+| Compare the 2023–43 job forecasts with later housing periods | Astra Medium, research | [Employment comparison](../../research/employment.md). Annual inputs to 2060 remain open. |
+| Reconcile Bristol and examine shared investment | Coordinating session | [Bristol monitoring and transfer](../../research/housing.md) and [Avonmouth ledger](../../research/avonmouth.md). No operational capacity claim. |
+| Challenge evidence and calculations | Separate Astra Medium reviewer | Checked the North Somerset and South Gloucestershire workbook totals directly, the jobs tables, Bristol figures and Ofwat dates. Identified the 273-home conflict and limits on inferring travel from jobs. The authors incorporated both. |
+
+No escalation or model fallback. Before scoring, agree minimum outcomes, trade-offs and conditions for withholding preference. Keep the [inventory exceptions](../../research/inventory/exceptions.md) open where the comparisons above show a sensitivity or a missing source.

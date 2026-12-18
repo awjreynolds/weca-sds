@@ -6,13 +6,13 @@ Read the [corrected brief](SDS_Repository_Development_Prompt.md) for the full co
 
 ## 0. Scope review, current
 
-The [red-team findings](research/REVIEW.md), [four-council scope](SCOPE.md), [proposed futures](FUTURES.md), [work order](workflow/README.md) and [reuse assessment](TOOLING.md) define the research questions. The [worked handover](cases/west-of-england/CASE.md) shows the standard of evidence expected. The three preliminary checks cover legal context, funding and local tools. Full research remains open.
+The [red-team findings](research/REVIEW.md), [four-council scope](SCOPE.md), [agreed shortlist](FUTURES.md), [work order](workflow/README.md) and [reuse assessment](TOOLING.md) define the research questions. The [worked handover](cases/west-of-england/CASE.md) shows the standard of evidence expected. The three preliminary checks cover legal context, funding and local tools. Full research remains open.
 
 ## 1. Establish the baseline across four councils
 
 The [four-council inventory](research/inventory/README.md) records the first 12 samples and 24 topic checks for [Establish comparable evidence across four councils](https://github.com/awjreynolds/weca-sds/issues/8). The [workload range](research/inventory/workload.md) covers a bounded review. The regional baseline stays open.
 
-**Next evidence checks.** Trace WECA’s commissioned studies before commissioning substitutes. A coordinator should test a common April 2026 opening balance, match Bristol’s overlapping commitments and check both sides of any transfer. Use the [exceptions register](research/inventory/exceptions.md) to identify which quantities still lack support. Time a human sample before scheduling full research.
+The [housing comparison](research/housing.md) tests an April 2026 opening balance, Bristol plan overlap and a bilateral request. The [employment comparison](research/employment.md) reproduces the earlier forecasts. Recover current regional tables, Bristol monitoring and comparable annual series before scoring options. Use the [exceptions register](research/inventory/exceptions.md) to identify which quantities still lack support. Time a human sample before scheduling full research.
 
 In parallel, the planning lead updates the [legal register](research/legal-basis.md), governance, devolution and timetable. The finance and transport researchers trace decisions from the committee archive and [funding evidence](research/funding-and-powers.md). The appraisal lead compares the London Plan, NPF4, Future Wales, Places for Everyone and the JSP examination. Record transfer limits and measured outcomes. Crosswalk WECA's six aims to the proposed IIA questions, nature recovery, equality and health evidence. Scope separate habitats and specialist work.
 
@@ -20,10 +20,10 @@ In parallel, the planning lead updates the [legal register](research/legal-basis
 
 ## 2. Agree the comparison and identify missing tools
 
-Two decisions follow the common inventory.
+The author chose [five futures and a reference](FUTURES.md) on 18 December 2026. The first [shared infrastructure test](research/avonmouth.md) checks the Avonmouth investment. Both decisions define the scope of later work.
 
-- The author and appraisal lead [choose futures](https://github.com/awjreynolds/weca-sds/issues/5) and [set the rules for preference](https://github.com/awjreynolds/weca-sds/issues/6). Sketch the broad geography, strongest competing explanation, affected groups, alternatives excluded and failure tests. Agree reference dates, demand ranges, budget limits and how to judge uncertainty before seeing scores.
-- The infrastructure lead [selects a real cross-boundary test](https://github.com/awjreynolds/weca-sds/issues/7). Trace the provider evidence, loads, funding and shared identity on paper first. The author and technical lead [decide which gaps justify new tooling](https://github.com/awjreynolds/weca-sds/issues/9). Specify inputs, exports, rights, owners and tests. Prefer existing capability or an upstream fix.
+- Following the [shortlist decision](https://github.com/awjreynolds/weca-sds/issues/5), the author and appraisal lead [set the rules for preference](https://github.com/awjreynolds/weca-sds/issues/6). Sketch the broad geography, strongest competing explanation, affected groups, alternatives excluded and failure tests. Agree reference dates, demand ranges, budget limits and how to judge uncertainty before seeing scores.
+- The infrastructure lead follows the [cross-boundary test decision](https://github.com/awjreynolds/weca-sds/issues/7). Trace the provider evidence, loads, funding and shared identity on paper first. The author and technical lead [decide which gaps justify new tooling](https://github.com/awjreynolds/weca-sds/issues/9). Specify inputs, exports, rights, owners and tests. Prefer existing capability or an upstream fix.
 
 **Exit test.** A reviewer follows one claim from source to decision, reconciles a transferred commitment and detects one double-counted asset. Record what existing tools handle, what remains manual, where specialist work is essential and the cost of each proposed improvement. This is the decision point before implementation.
 
