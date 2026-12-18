@@ -77,3 +77,17 @@ Before seeing results, the author decides [which outcomes are essential](https:/
 For each alternative retain the strongest case for selection and rejection. Distinguish measured effects, estimates and professional judgement. Give a range and explain confidence from coverage, source agreement and sensitivity. Ask a different reviewer to test the most consequential claim.
 
 Return no preference if every option fails an agreed essential test, a material unknown might reverse the choice, or the remaining trade-off needs an author decision. Identify the affected choice, evidence owner and next test. Revise failed alternatives. Test any hybrid afresh against one land, infrastructure and funding budget. Carry the decision record, rejected alternatives, monitoring indicators and triggers into the [draft structure](contents.md).
+
+## A challenge before scoring any corridor
+
+Apply this check to the railway future, the competing town and settlement futures, city renewal, nature-led growth and the reference. The [Transport Vision comparison](assumptions.md) identifies a possible feedback loop. It does not establish an error in a transport model we have yet to inspect.
+
+| Change one assumption | Evidence and decision test |
+| --- | --- |
+| Keep current services and remove unconfirmed investment | Count only journeys possible on the operating timetable. Identify residents losing access to work or a staffed service. Retain the corresponding housing demand as unresolved where delivery depends on the missing link. |
+| Add a service but delay occupation | Compare annual riders, fares and subsidy with operating cost. Separate new riders from those changing route. Seek the underwriting decision for any gap before relying on early operation. |
+| Add homes but delay the service | Measure years of dependence on alternatives, cost to households, car trips and emissions, including households without a car. Recheck the last accessible return journey. |
+| Hold regional jobs fixed and change their location | Separate the effect of concentrating jobs in Bristol from the effect of increasing their number. Repeat with the alternative growth total. Check whether the preferred pattern reverses. |
+| Delay both and remove unsecured mitigation | Test early revenue, displaced households, school and wastewater loads and effects on protected sites together. Identify the first year a service constraint changes delivery. |
+
+Do not subtract a three-council survey share from a four-council ambition. First reconcile mode, purpose, year, sampling, homeworking and geography. Use a comparable resident series or label the gap unknown. Keep the 2055 Bristol peak-hour forecast distinct from all-day regional travel to 2060. The [decision record](meetings/transport.md) explains which assumptions have authority and which remain conditional.

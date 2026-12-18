@@ -4,6 +4,10 @@
 
 The independent draft should explain where growth belongs, what changes for people and who will deliver the necessary improvements. A Local Plan deals with individual sites. WECA leads the [official process](https://www.westofengland-ca.gov.uk/about-us/our-strategy/spatial-development-strategy/). Our research supports a separate proposal.
 
+## What the committee record changes
+
+Read the [current position](../STATUS.md) and [meeting coverage](meetings/README.md) alongside the five notes. The [regional SDS history](meetings/spatial.md) records programme decisions and study awards. The [transport history](meetings/transport.md) distinguishes permission to publish, submit and spend. The [council evidence](meetings/councils.md) shows why participation does not establish agreement on housing shares. The [assumptions review](assumptions.md) tests whether future residents and future services depend on each other.
+
 ## Five ways into the research
 
 | Start here | What to look for |

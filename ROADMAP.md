@@ -4,11 +4,15 @@
 
 Read the [corrected brief](SDS_Repository_Development_Prompt.md) for the full commission. Use the [Wayfinder map](https://github.com/awjreynolds/weca-sds/issues/1) for live decisions, owners and dependencies. The stages below describe work and acceptance tests. They carry no start dates or authority to implement.
 
-## 0. Scope review, current
+## 0. Scope review completed for the first research round
 
 The [red-team findings](research/REVIEW.md), [four-council scope](SCOPE.md), [agreed shortlist](FUTURES.md), [work order](workflow/README.md) and [reuse assessment](TOOLING.md) define the research questions. The [worked handover](cases/west-of-england/CASE.md) shows the standard of evidence expected. The three preliminary checks cover legal context, funding and local tools. Full research remains open.
 
-## 1. Establish the baseline across four councils
+## 1. Establish the baseline across four councils, in progress
+
+The [foundation review](STATUS.md) supports research with explicit limits. The [meeting history](research/meetings/README.md) and [assumptions review](research/assumptions.md) change the next two checks. First [reconcile missing decisions](https://github.com/awjreynolds/weca-sds/issues/13), including the authority behind draft publication and transport delivery. In parallel [match commissioned work to accepted evidence](https://github.com/awjreynolds/weca-sds/issues/14). Check actual terms, data exports, baselines and dates before proposing replacement studies.
+
+Hold option ranking until the four-council series reconcile or the outstanding uncertainty has a defensible bound. A missing record blocks the affected claim. Continue independent investigations. Keep publication of this public research distinct from submitting or adopting a strategy.
 
 The [four-council inventory](research/inventory/README.md) records the first 12 samples and 24 topic checks for [Establish comparable evidence across four councils](https://github.com/awjreynolds/weca-sds/issues/8). The [workload range](research/inventory/workload.md) covers a bounded review. The regional baseline stays open.
 
@@ -43,7 +47,7 @@ Run each credible alternative and the changing reference at equal detail across 
 
 ## 5. Write and challenge the draft SDS
 
-The human author and strategy editor turn the selected pattern into a coherent document. Publish nothing externally as part of this roadmap.
+The human author and strategy editor turn the selected pattern into a coherent document. Keep any formal submission or distribution of the draft subject to the author’s separate decision.
 
 | Draft component | Acceptance test |
 | --- | --- |

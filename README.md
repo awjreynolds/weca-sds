@@ -2,7 +2,9 @@
 
 The eventual product is an independent draft SDS for Bath and North East Somerset, Bristol, North Somerset and South Gloucestershire. WECA leads the [official process](https://www.westofengland-ca.gov.uk/about-us/our-strategy/spatial-development-strategy/).
 
-**Current stage, scope and planning.** No preferred distribution, policy draft or implementation decision exists. Full regional research takes priority. The engagement draft has no scheduled date.
+[Current status and next decisions](STATUS.md) · [Working prompts](PROMPTS.md) · [Meeting records](research/meetings/README.md) · [SDS and Transport Vision assumptions](research/assumptions.md)
+
+**Current stage, evidence research.** No preferred distribution, policy draft or implementation decision exists. Full regional research takes priority. The engagement draft has no scheduled date.
 
 New to strategic planning? Start with the [five research notes and worked example](research/README.md).
 
@@ -18,4 +20,4 @@ See the [roadmap](ROADMAP.md) and [corrected development brief](SDS_Repository_D
 | Where does the existing workflow fall short? | [Sequencing tests and tooling decisions](TOOLING.md) |
 | Who checks evidence and chooses policy? | [Proposed work order](workflow/README.md), [worked example](cases/west-of-england/CASE.md) and [terms](GLOSSARY.md) |
 
-Use the [Wayfinder map](https://github.com/awjreynolds/weca-sds/issues/1) for open decisions and dependencies. The next evidence checks concern Bristol’s annual monitoring, the commissioned regional studies and verified wastewater loads.
+Use the [Wayfinder map](https://github.com/awjreynolds/weca-sds/issues/1) for open decisions and dependencies. Start with the [meeting coverage gaps](research/meetings/README.md) and [commissioned studies](research/meetings/spatial.md). Some linked research archives require separate access. Public indexes include references and coverage limits.

@@ -42,3 +42,16 @@ Use the same demand, periods and public budget against the changing [reference c
 | New settlement | Screen Bristol to Weston and Bristol to Yate separately against a town extension and equal investment in existing towns. Combine slower sales with a connection delayed one funding cycle. | Drop the opening date if early schools, utilities or frequent transport depend on later sales and no named funder covers the gap. |
 
 Next, the appraisal lead should take one shortlisted location and its strongest excluded rival through the same decision record. Give the finance and transport leads a year-by-year schedule of land payments, construction, receipts and service costs to challenge independently. Record the largest cash shortfall, its date and who has agreed to cover the gap. Leave missing evidence open. These historical examinations establish neither current legal requirements nor a preferred West of England location.
+
+## Have later decisions fixed the weaknesses?
+
+A [unanimous recommendation to consult in October 2017](meetings/spatial.md) preceded the inspectors’ criticism. The first SDS then [stopped in 2022](meetings/councils.md) despite funding. Agreement to prepare a plan, agreement on the distribution and a credible delivery route require separate evidence.
+
+| Earlier weakness | Evidence since the restart | What would disprove readiness? |
+| --- | --- | --- |
+| Locations drove the strategy | July and October 2025 established governance. March 2026 confirmed the duration. Our five alternatives start with distinct regional choices. | A growth zone or corridor automatically enters every option without an adopted commitment or a comparison with alternatives. Test smaller dispersed development and explain exclusions. |
+| Employment geography went untested at fixed demand | [Two earlier forecasts](employment.md) shift the concentration of jobs. They also change the regional total. | Comparing them alone confounds location with demand. Hold one regional total fixed and reassign jobs by sector and broad area as an explicit sensitivity before drawing a spatial conclusion. |
+| No agreed pathway for unmet need | [Cooperation records](meetings/councils.md) show the request and an unresolved allocation. | A housing table credits a neighbouring council’s supply margin as a Bristol transfer without matching decisions. Reverse the entry and test whether the strategy still balances. |
+| Early infrastructure depends on later value | [March’s transport draft](funding-and-powers.md) contained more proposals than settlement funding. | The settlement option requires early transport receipts, land value or operating subsidies no party has committed. Compare the cash deficit with equal investment in existing towns and test slower sales. |
+
+No reviewed record settles the final location comparison. The appraisal lead should preserve a dated reason for retaining or excluding each realistic rival before the author chooses a preference. Reopen that decision when a commitment lapses or revised flood evidence changes capacity.

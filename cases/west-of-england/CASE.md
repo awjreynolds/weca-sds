@@ -49,3 +49,18 @@ The [research guide](../../research/README.md) records the five outputs and an A
 A separate Astra Medium reviewer checked section 12D, national policy PM14, the six regional aims and the eight topic groups in WECA’s Table 10-1. The review led to clearer boundaries for companion evidence, later infrastructure assumptions and WECA’s environmental assessment process. No model fallback or escalation. This was a targeted review. Formal legal, ecological and professional findings remain outside the research.
 
 The author has approved the shortlist and the research scope. The next decision concerns essential outcomes and trade-offs. Neither a preferred location nor a scoring rule has approval.
+
+## Foundation audit and public handover, 18 December 2026
+
+The author requested public visibility for this repository. GitHub reported PUBLIC and the anonymous page returned HTTP 200. Sibling archive access stays separate. [Current status](../../STATUS.md) gives readiness by use. [Working prompts](../../PROMPTS.md) record the research assignments in reusable form.
+
+| Assignment and model | Inputs and result | Remaining check |
+| --- | --- | --- |
+| Luna Max extraction | TCR snapshot 773fd814, [event and item reconciliation](../../research/meetings/archive.md). Coordinator reduced the extract to public metadata. | Earlier dates use date and body pairs. Resolve meeting IDs and missing attachments. |
+| Four Astra Medium researchers | [SDS](../../research/meetings/spatial.md), [transport](../../research/meetings/transport.md), [councils](../../research/meetings/councils.md) and [assumptions](../../research/assumptions.md) through 18 December. | Recover originals for indexed extracts and check accepted models, late minutes and decisions. |
+| Sol Medium engineering | [Reuse and repair checks](../../TOOLING.md) at recorded revisions. Sequencing rerun 87 passed and one KMZ-dependent skip. | No new regional compiler or operating service verification. |
+| Coordinator | Extended earlier and later meeting checks, screened 16,355 source hashes, traced study commissions and updated the five research notes. | Treat leads as unreviewed until someone verifies context. |
+| Independent Astra Medium review | Checked original resolutions, the Vision and survey. Corrected November dates, October voting evidence and the distinction between overprogramming and a balance discrepancy. | Review covered selected claims. It gives no general endorsement. |
+| Independent Luna Max verification | Reconciled all archive rows, checked screening outputs against hashes and repeated three text locator checks. | No full-text review of all matching documents or confirmation of every live URL. |
+
+No escalation or model fallback. No one contacted an officer or submitted a response. The next review should challenge whether the same households underpin both the housing case and the forecast justifying future transport services.

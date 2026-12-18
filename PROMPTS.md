@@ -1,0 +1,43 @@
+# Working prompts for the independent SDS
+
+18 December 2026. These are edited, reusable versions of the project briefs used in this research. They preserve the questions, input boundaries and acceptance tests. The [original development brief](SDS_Repository_Development_Prompt.md) gives the full commission. See [current status](STATUS.md) for completed work and open questions. Choose the prompt matching the current decision.
+
+## Start or resume a session
+
+> Read AGENTS.md, STATUS.md, the case handover and the live Wayfinder map. Check the latest repository changes. Identify the open decision, read its evidence and claim the issue before starting. Explain which result would change the next decision. Reuse earlier verified work. Keep the engagement draft unscheduled. Do not build software, select a preferred pattern or submit anything under a research assignment. Record changes to evidence and conclusions as you go.
+
+## Foundation audit used on 18 December
+
+> Act as the research coordinator for an independent West of England Spatial Development Strategy to 2060. Establish whether the government requirements, precedents, failure analysis, proposed contents and assessment framework support detailed research and appraisal. Update those five documents in place. Include Bath and North East Somerset, Bristol, North Somerset and South Gloucestershire. Preserve the five agreed futures and common reference.
+>
+> Reconstruct the spatial and transport decision histories from their predecessors through the review date. Establish the meeting population before making coverage claims. Check original resolutions, amendments, delegated decisions, votes, supporting studies, later changes and available recordings. Separate recommendations, decisions, grants, expenditure and operational delivery. Keep unknowns visible.
+>
+> Reconcile population, homes, jobs, travel, carbon, service and investment assumptions. Check whether each strategy depends on growth or services which the other assumes. Compare withdrawal and examination findings with subsequent decisions. Inspect sibling tools at exact revisions. Prefer reuse and upstream repairs. Ask another reader to disprove material findings. Report readiness by area, missing evidence, owners, next checks and the decisions reserved to the author.
+
+## Working assignments
+
+Use the [project model strategy](AGENTS.md#model-selection-for-this-project) for authorised delegation. Give each worker the evidence date, owned files, known exceptions and scope. Keep other workers’ changes intact.
+
+### Meeting extraction and checks, Luna Max
+
+> Reconcile the event, coverage and agenda registers by committee, meeting ID and date. Retain cancellations, future dates and records with missing items. Check body totals, source hashes, duplicate IDs and excluded rows. Record first text locators for leads, never infer a vote from a phrase match. Publish only safe index fields. A second reader must reproduce the counts and distinguish missing text from no matches.
+
+### Decision research, Astra Medium
+
+> Take one strand, regional spatial decisions, transport decisions or council positions. Trace an original proposal through scrutiny, amendment, resolution, delegated action and delivery. Give dates, voting body, locator, source version, exact scope, objections, money and next evidence. Look for contrary decisions and missing records. A public announcement establishes only what the publisher announced. Record inaccessible originals and alternative evidence.
+
+### Assumption comparison, Astra Medium
+
+> Compare source populations, geography, base and end dates, units, forecasts, prices and service status. Recalculate differences only for comparable quantities. Explain a misleading comparison and what would resolve it. Test delayed growth and delayed infrastructure separately. Identify who holds each missing input and the observation which would overturn the conclusion.
+
+### Engineering review, Sol Medium
+
+> Verify existing tools and revisions with a bounded replay. Preserve sibling changes. Test how the workflow handles missing evidence, a duplicate asset and an unsupported date. Record commands, input versions, expected and observed results, skips and reuse limits. Recommend an upstream change only after demonstrating the gap. Write no production software.
+
+### Independent review, Astra Medium with separate Luna Max arithmetic checks
+
+> Read the original evidence independently of the author. Try to overturn the most consequential claim. Check that the named body had the stated role, dates mean what the text says, reused totals have not been counted twice and each comparison covers the same population. Return precise corrections, sources, calculations and untested scope. Reserve Astra High for a documented unresolved dispute which would change the strategy, funding judgment or legal test.
+
+## Close the session
+
+> Update STATUS.md, the relevant research, the roadmap where sequencing changed, and the dated case handover. Update this page if the working brief changed. Record who checked what and the remaining uncertainties. Run link, calculation, coverage and public-file checks. Keep restricted originals, private correspondence and temporary data outside Git. Push authorised changes, verify the remote revision and update Wayfinder with the named result and outstanding decisions. Leave value choices to the author.

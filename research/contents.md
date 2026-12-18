@@ -52,3 +52,20 @@ Give each strategic policy a short reference. State the intended land-use outcom
 | Delivery and review | Detailed scheme costs and funding, sensitivity tests, monitoring definitions and change history. Include the [precedent review](precedents.md) where a borrowed method needs justification. |
 
 **Release test.** Give a reader one proposed place and one rejected alternative. Ask them to trace both through map, policy, distribution, costs, appraisal and decision record. If the two accounts use different assumptions without reasons, return the comparison for revision. Until the evidence supports a preference, retain the options report and leave chapters 5 to 10 provisional.
+
+## Who prepares and checks each chapter?
+
+These are proposed roles. No public body has accepted a delivery responsibility through this review. The author owns the final interpretation. A separate reader should challenge each chapter against the named evidence.
+
+| Chapter | Lead and first evidence | Independent challenge |
+| --- | --- | --- |
+| 1 | Editor, [governance and procedure](requirements.md) | Verify the title, authority, time period and every summary figure against the body. |
+| 2 | Evidence coordinator, [four-council inventories](inventory/README.md) | Find an overlapping commitment or an unsupported extension beyond a plan end. |
+| 3 | Participation lead, [SDS resolutions](meetings/spatial.md) | Distinguish what members agreed from draft ambitions. Identify missing voices. |
+| 4 | Appraisal lead, [comparison records](assessment.md) | Recreate the rejection of the strongest rival under identical assumptions. |
+| 5 | Spatial lead, [five futures](../FUTURES.md) | Match each broad area with policy, local capacity and a credible alternative without drawing a site boundary. |
+| 6 | Housing and economics leads, [common period](periods.md) and [jobs](employment.md) | Recalculate totals by year. Reject any unmatched transfer or unexplained mix of forecasts. |
+| 7 | Environment lead, [official study awards](meetings/spatial.md) | Check accepted versions, cross-border harm and specialist advice. An award cannot supply a flood finding. |
+| 8 | Transport and provider leads, [network assumptions](assumptions.md) | Remove the largest unsecured service. Trace a shift worker’s return trip and schools or utilities affected. |
+| 9 | Finance lead, [delegated decisions](meetings/transport.md) | Separate approval to submit from funding, construction and opening. Repeat the programme arithmetic. |
+| 10 | Monitoring lead, [delivery precedents](precedents.md) | Reproduce one annual measure and show which policy changes if performance misses the agreed threshold. |

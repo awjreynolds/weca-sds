@@ -22,3 +22,9 @@ Choose by task before delegating. Keep work in the current session when a direct
 Use Astra Medium for normal synthesis. Do not inherit a higher setting across the team. Start with the narrowest job. Use a different reviewer from the author for material conclusions. Escalate only the disputed question after recording both readings, the attempted check and the decision at stake. Missing source data alone calls for evidence, not a larger model.
 
 Check available models and supported efforts before dispatch. Specify the model and effort explicitly when the host permits, with a fresh context and a scoped handover if required. Avoid fixed-model roles which silently override this table. If a requested pairing is unavailable, state the limitation and actual fallback. Prefer work in the active session to silently increasing effort. Log assignments and exceptions as described in the [work order](workflow/README.md). Model choice grants no authority to build, merge or publish.
+
+## Keep the public record current
+
+Read [current status](STATUS.md) and [working prompts](PROMPTS.md) before starting. At a material change or handover, update the date, work in progress, completed decisions, evidence limits, next test and owner. Record prompt changes as reusable project instructions. Keep the [case handover](cases/west-of-england/CASE.md), roadmap and Wayfinder map consistent with the current state. Check GitHub after any authorised push.
+
+This repository is public. Review staged content for personal data, restricted records, unsafe links and accidentally included original files. Link to public originals. Describe access limits on sibling material. Never publish private conversation logs, hidden instructions or raw third-party archives.
