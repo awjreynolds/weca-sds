@@ -1,8 +1,14 @@
 # What to reuse, change and build
 
-Recommendation for scoping, 18 December 2026. Keep the approved sequencing engine for compatible infrastructure questions. Spend the first regional effort on matching records, tracing assumptions and testing alternatives. Decide on software after the [four-council sample](SCOPE.md).
+Recommendation for scoping, 18 December 2026. Keep the approved sequencing engine for compatible infrastructure questions. Spend the first regional effort on matching records, tracing assumptions and testing alternatives. Decide on software after the [four-council sample](research/inventory/README.md) and a shared-provider check.
 
-## Where a local result breaks down
+## What changed upstream
+
+The [merged sequencing repair](https://github.com/awjreynolds/local-plan-sequencing/pull/1) adds checks for retained text excerpts, inconsistent demand rates, possible duplicate assets and incomplete occupation coverage. All 88 local tests passed. The B&NES comparison preserved the original results, including 16 assets, 153 actions and no dated rows. Two exports gained three blank coverage fields. The other six files matched byte for byte.
+
+Use [the repaired version](https://github.com/awjreynolds/local-plan-sequencing/commit/b7d3601def5655d3f49d849e2e274242c008254d) for future checks. A text match does not establish meaning. Different names still need provider identity checks. Missing dates still require evidence.
+
+## Where the earlier version broke down
 
 I ran the [fictional officer example](https://github.com/awjreynolds/local-plan-sequencing/tree/6f209f7f504cb72af5065477289cd4c9b2159bf0/examples/officer-mini-case) with Python 3.15.1. Each test started from a fresh temporary copy named officer-mini-case. I changed one assumption or record relationship at a time, ran the [source check and runner](workflow/README.md), and read dated-sequencing.csv. The shared school starts with 100 places, 80 pupils and no reservations. At the 2032 event, two phases of 15 homes at one pupil each give 100 − 80 − 30 = −10 places. All figures in this section are fictional.
 

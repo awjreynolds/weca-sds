@@ -1,6 +1,6 @@
 # What the three local tools support
 
-Checked 18 December 2026. GitHub main matched all three revisions in the original brief. The links below pin the inspected versions. Local folder names describe this workspace only. Use explicit input paths and record source hashes for each run.
+Checked 18 December 2026. At the time of the original checks, GitHub main matched all three revisions in the brief. The [subsequent sequencing repair and comparison](../TOOLING.md) supersede the earlier validation behaviour. The links below pin the inspected versions. Local folder names describe this workspace only. Use explicit input paths and record source hashes for each run.
 
 ## Local Plan sequencing
 

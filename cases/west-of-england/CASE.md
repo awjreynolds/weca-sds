@@ -22,3 +22,9 @@ Multiplying an assumed annual requirement by 30 might reproduce H1. The [WECA ev
 The housing analyst should trace the calculation behind H1 across the [four plan histories](../../SCOPE.md), including unmet-need agreements and any overlapping completions. The economics analyst should recover the model behind E1. Close each gap when the source, unit, period, overlap rules and four contributions reconcile to the published figure or a documented discrepancy. Until then leave proposed regional and authority figures open.
 
 A reviewer should challenge the strongest competing interpretation against the originals. Record the accepted wording and hashes after review. A revised aim reopens the need table, futures comparison and eventual housing or employment policy.
+
+## Inventory handover, 18 December 2026
+
+The [four council authors](../../research/inventory/README.md) each checked one housing record, one employment case and one dependency against the versions in their council notes. They used inherited settings before the [model strategy](../../AGENTS.md#model-selection-for-this-project) took effect. Individual settings were not separately logged. The [sample timings](../../research/inventory/workload.md) cover self-checks only. Independent review and the author's decision are pending.
+
+The [exceptions register](../../research/inventory/exceptions.md) identifies which calculations need another reader. First test whether the two published Bristol plan cycles double-count commitments. Keep the 2060 totals provisional until the commissioned work explains the base years and assumptions.

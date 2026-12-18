@@ -8,9 +8,10 @@ Start with the [roadmap](ROADMAP.md) and [corrected development brief](SDS_Repos
 
 | Decision | Planning material |
 | --- | --- |
+| What evidence do we hold and how much work follows? | [Four-council inventory](research/inventory/README.md), [workload](research/inventory/workload.md) and [gaps](research/inventory/exceptions.md) |
 | What changes across the four councils? | [Scope and source leads](SCOPE.md) |
 | Which regional choices deserve a fair test? | [Proposed futures](FUTURES.md) |
 | Where does the existing workflow fall short? | [Sequencing tests and tooling decisions](TOOLING.md) |
 | Who checks evidence and chooses policy? | [Proposed work order](workflow/README.md), [worked example](cases/west-of-england/CASE.md) and [terms](GLOSSARY.md) |
 
-Use the [Wayfinder map](https://github.com/awjreynolds/weca-sds/issues/1) for open decisions and dependencies. The next research package concerns the four councils' overlapping plan periods and commitments.
+Use the [Wayfinder map](https://github.com/awjreynolds/weca-sds/issues/1) for open decisions and dependencies. The next evidence check concerns WECA’s commissioned studies and the commitments shared between Bristol’s two plan cycles.

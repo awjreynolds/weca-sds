@@ -10,7 +10,9 @@ The [red-team findings](research/REVIEW.md), [four-council scope](SCOPE.md), [pr
 
 ## 1. Establish the baseline across four councils
 
-**First research package.** Follow [Establish comparable evidence across four councils](https://github.com/awjreynolds/weca-sds/issues/8). A coordinator owns common definitions. Council researchers inventory the same six topic groups, starting with the 12 samples in the scope. Record plan versions, legal status, source dates, access, rights, gaps, work volume and review effort. Compare Bristol's two plan cycles first, then trace unmet need across the council boundary.
+The [four-council inventory](research/inventory/README.md) records the first 12 samples and 24 topic checks for [Establish comparable evidence across four councils](https://github.com/awjreynolds/weca-sds/issues/8). The [workload range](research/inventory/workload.md) covers a bounded review. The regional baseline stays open.
+
+**Next evidence checks.** Trace WECA’s commissioned studies before commissioning substitutes. A coordinator should test a common April 2026 opening balance, match Bristol’s overlapping commitments and check both sides of any transfer. Use the [exceptions register](research/inventory/exceptions.md) to identify which quantities still lack support. Time a human sample before scheduling full research.
 
 In parallel, the planning lead updates the [legal register](research/legal-basis.md), governance, devolution and timetable. The finance and transport researchers trace decisions from the committee archive and [funding evidence](research/funding-and-powers.md). The appraisal lead compares the London Plan, NPF4, Future Wales, Places for Everyone and the JSP examination. Record transfer limits and measured outcomes. Crosswalk WECA's six aims to the proposed IIA questions, nature recovery, equality and health evidence. Scope separate habitats and specialist work.
 

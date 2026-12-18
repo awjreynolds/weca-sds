@@ -1,0 +1,30 @@
+# Evidence gaps before a regional comparison
+
+18 December 2026. Each row names the lead for a future check. The linked council notes identify the records, locators and dates. All rows are open. An unresolved quantity blocks only the stated use. Keep testing other parts of each future.
+
+## Before setting housing or jobs totals
+
+| Evidence and scope | Missing quantity or conflict | Responsible role and evidence needed to close |
+| --- | --- | --- |
+| [WECA and all four councils](../../cases/west-of-england/CASE.md), through 2060 | Opening year, completed homes, tenure, pitches, plots and definition of jobs behind the draft aims. No common series beyond the plans. | Regional evidence lead to trace the [three commissions](north-somerset.md), recover inputs and reproduce totals by authority and year. Publish residual differences and assumptions for later years separately. |
+| [Bristol](bristol.md), 2022–40 and successor to 2045 | EXA044 inaccessible in this check. Unknown surviving commitments and 4,038 difference between earlier trajectory and recommended requirement. | Housing lead to recover the workbook or a dated equivalent, modified text and annual monitoring. Match each phase, replace forecast years with observed completions and separate post-2040 supply. |
+| [Bristol](bristol.md) and all three neighbours | 13,680 at consultation, 13,860 in the schedule and 20,925 from 60,840 less 39,915. Method labels conflict. No verified transfer amount. | Cooperation lead to trace each calculation and method date. Require matching signed origin and destination entries with identical period, quantity and status. A transfer must leave regional need unchanged. |
+| [B&NES](banes.md), 2025–43 | 14,323 versus 14,456 allocations. Student equivalents and five-year assumptions affect comparisons. | Housing lead to tie 139 local rows to submitted changes and the policy table. Reproduce both totals, 649 student equivalents and the 722 versus 760 annual rates. |
+| [North Somerset](north-somerset.md), 2026–41 | Overlap between applications and allocations. Windfall timing and affordable need scenarios affect delivery. | Housing lead to trace 104 survey references and windfall assumptions to monitoring and maps. Demonstrate how the 2,700 proposed homes at Wolvershill sit within the 3,300 allocation. |
+| [South Gloucestershire](south-gloucestershire.md), 2026–41 | Flood evidence and LP7 boundary correction affect an unknown share of supply. | Spatial lead to match changed polygons to the 168 large-site rows and remaining categories. Reconcile the next inspection outcome, revised totals and both five-year windows. |
+| [B&NES](banes.md) and [Bristol](bristol.md), jobs | Labour balance depends on housing and commuting. Bristol forecasts differ by 22,100 jobs. | Economics lead to reconcile workplace jobs, employed residents, double jobs, sectors and journeys. Test both Bristol forecasts under common assumptions before ranking futures. |
+| [North Somerset](north-somerset.md) and [South Gloucestershire](south-gloucestershire.md), jobs | 15,000 less 9,800 gives 5,200 against a reported 5,700. Dates differ by a year. Land supply provides no direct job count. | Economics lead to recover the unrounded series, confirm forecast years and replace estimated completions. Check floorspace, density, occupancy and losses by sector. |
+
+## Before relying on places, services or funding
+
+| Evidence and scope | Decision at risk | Responsible role and evidence needed to close |
+| --- | --- | --- |
+| [Avonmouth](README.md), parts of all four councils | Multiple plans might spend the same treatment headroom. | Water lead to match provider asset and catchment IDs, baseline flows, permits, reservations, network constraints and commissioning. Reproduce one residual balance by date across all contributing areas. |
+| [B&NES and South Bristol](banes.md) | North Whitchurch shows 650 secondary places against five cohorts of 150, each excluding sixth form. | Education lead to obtain the agreed brief, cross-border pupil flows, operating provision and opening trigger before crediting places. |
+| [North Somerset](north-somerset.md) | Wolvershill’s two 420-place schedules conflict with revised forms of entry. | Education lead to match the latest policy, school brief and obligations to occupation phases. Require dated places by cohort. |
+| [Bristol and downstream areas](bristol.md) | A historical £216m flood phase with an £81m gap risks overlap with a renamed programme. | Flood and finance leads to reconcile scope, beneficiaries, price year, funding awards, residual risk and maintenance before including dependent development. |
+| [All four councils](workload.md) | No comparable funded list or dated capacity for health, water, power, transport and other services. | Infrastructure lead to identify missing schedules, service areas and background demand. Finance lead to trace each decision, grant and developer payment to one project and check operating costs against the [funding evidence](../funding-and-powers.md). |
+| [Land, participation and distribution](../../SCOPE.md), all four | Unassessed constraints and missing voices might change which future performs best. | Appraisal lead to recover current maps and assess alternatives against flood, nature, heritage, emissions and access. Equalities lead to compare rural, disabled and low-income groups, tenure and participation gaps. Record dissent and missing coverage separately. |
+| [Source access](workload.md), all four | Missing versions and unverified reuse rights limit reproduction. | Evidence lead to verify all four index snapshots against later publications, recover blocked sources, record permissions and retain permitted copies with hashes. Keep links and limitations for restricted records. |
+
+A second reader should repeat each material calculation against the cited version. The author decides which interpretations enter the [draft SDS workflow](../../workflow/README.md). Reopen a decision when a new version changes the result or its coverage.

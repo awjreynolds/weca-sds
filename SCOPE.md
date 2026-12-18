@@ -2,6 +2,8 @@
 
 Scoping snapshot, 18 December 2026. The question is how to distribute homes, jobs, services and investment through 2060 across the four councils, including effects beyond the boundary. [WECA’s overview and FAQs](https://www.westofengland-ca.gov.uk/about-us/our-strategy/spatial-development-strategy/) identify this geography. Keep the [legal authority](research/legal-basis.md), service areas and funding boundaries separate.
 
+The [first inventory](research/inventory/README.md) covers all 24 council and topic combinations. Read the [workload assumptions](research/inventory/workload.md) and [exceptions register](research/inventory/exceptions.md) alongside the original sampling brief below.
+
 ## Start every council together
 
 These are dated entry points. A published step gives no assurance about later changes. For each authority collect the adopted plan and saved policies, emerging versions, modifications, inspector correspondence, policies map, monitoring, housing and employment trajectories, infrastructure delivery plan, impact assessments and provider responses. Preserve superseded versions.
