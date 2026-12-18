@@ -41,7 +41,7 @@ The [2 December launch](https://www.westofengland-ca.gov.uk/news/public-invited-
 
 ## Which studies already have a decision?
 
-The following decisions come from indexed official records. Check the signed notices, actual deliverables and any contract variations before relying on the results. Do not add these figures to the overall programme budget without checking which costs it already includes.
+The [study review](../studies.md) matches these decisions to contracts, draft outputs and remaining gaps. The following decisions come from indexed official records. Check the signed notices, actual deliverables and any contract variations before relying on the results. Do not add these figures to the overall programme budget without checking which costs it already includes.
 
 | Decision date in 2026 | Decision and publication | What to recover before duplicating work |
 | --- | --- | --- |

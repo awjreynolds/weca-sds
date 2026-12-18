@@ -38,6 +38,12 @@ Use the [project model strategy](AGENTS.md#model-selection-for-this-project) for
 
 > Read the original evidence independently of the author. Try to overturn the most consequential claim. Check that the named body had the stated role, dates mean what the text says, reused totals have not been counted twice and each comparison covers the same population. Return precise corrections, sources, calculations and untested scope. Reserve Astra High for a documented unresolved dispute which would change the strategy, funding judgment or legal test.
 
+## Recover decisions and test forecast sources
+
+> Start from the unresolved meeting rows and the seven commissions. For each missing decision, check the named body, agenda item, signed minute or published notice and later implementation. Record missing attachments separately from missing decisions. Distinguish approval to submit from dispatch, receipt and any required scheme approval.
+>
+> Compare each contract with the dated output, acceptance record, coverage and reuse terms. Trace the 2060 housing and jobs figures and the 2055 Bristol journey figure to their model runs. Check geography, year, unit, day type and service assumptions. Seek an alternative explanation for matching numbers. Ask an independent reader to check the original charts and funding arithmetic. Record what would change the finding. Leave missing inputs open and do not score options.
+
 ## Close the session
 
 > Update STATUS.md, the relevant research, the roadmap where sequencing changed, and the dated case handover. Update this page if the working brief changed. Record who checked what and the remaining uncertainties. Run link, calculation, coverage and public-file checks. Keep restricted originals, private correspondence and temporary data outside Git. Push authorised changes, verify the remote revision and update Wayfinder with the named result and outstanding decisions. Leave value choices to the author.

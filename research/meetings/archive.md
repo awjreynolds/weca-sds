@@ -43,4 +43,4 @@ assert Counter(r["item_classification"] for r in items) == {
 }
 ```
 
-Of the 134 opened pages, three have no joined items. Two were postponed (meetings 672 and 557). [Scrutiny on 9 February 2024](https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=143&MId=628&Ver=4) requires recovery. A [later annual report, appendix 1](https://westofengland-ca.moderngov.co.uk/documents/s8701/OS%20Annual%20Report%20for%20Committee%20Appx.pdf#page=13) refers to a presentation that day. An empty join does not establish an empty agenda.
+Of the 134 opened pages, three have no joined items. Two were postponed (meetings 672 and 557). [Scrutiny on 9 February 2024](https://westofengland-ca.moderngov.co.uk/ieListDocuments.aspx?CId=143&MId=628&Ver=4) was informal. The [annual report, §3.12 and PDF p. 11](https://westofengland-ca.moderngov.co.uk/documents/s8701/OS%20Annual%20Report%20for%20Committee%20Appx.pdf#page=11) records carbon accounting, training and delivery assurance (archive hash prefix `bf0b1ead`). This resolves the meeting type. The original agenda and any informal notes remain missing. The report supplies no formal SDS vote.

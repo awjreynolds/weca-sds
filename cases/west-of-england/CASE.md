@@ -64,3 +64,13 @@ The author requested public visibility for this repository. GitHub reported PUBL
 | Independent Luna Max verification | Reconciled all archive rows, checked screening outputs against hashes and repeated three text locator checks. | No full-text review of all matching documents or confirmation of every live URL. |
 
 No escalation or model fallback. No one contacted an officer or submitted a response. The next review should challenge whether the same households underpin both the housing case and the forecast justifying future transport services.
+
+## Decision and study follow-up, 18 December 2026
+
+Three Astra Medium researchers traced [council decisions](../../research/meetings/councils.md), [transport approvals](../../research/meetings/transport.md) and [seven commissions and grants](../../research/studies.md). Contract signatures and one scoping draft establish progress. No verified set of annual tables links the four councils’ housing and jobs to Bristol peak travel. Keep the 2060 figures as draft aims.
+
+Luna Max reconciled [meeting links](../../research/meetings/attachment-gaps.md) against the later TCR registers. The coordinator independently repeated the match, checked an alternative June 2021 draft and traced the informal February 2024 meeting. Of 552 links, 110 now match. Start the remaining work with the ten minute links and any later amendments. Keep the [six later dates](../../research/meetings/README.md) and delegated decisions separate.
+
+The coordinator checked all three signatures, periods and amounts against Cabinet Office procurement data, screened 1,861 WECA hashes and compared [two publications with the Commission’s original charts](../../research/assumptions.md#does-bristol-need-7000-more-seats). A separate Astra Medium reviewer checked the distinction between passengers and seats, the chart dates and selected funding and council sources. The review corrected the scenario box locator and identified three indicative years in North Somerset’s programme. Neither reader verified the November plan attachments. No model escalation, outreach, option scoring or software build.
+
+Next, the evidence coordinator should verify the authority for December engagement and recover the November transport schedule. The economics and transport leads need a shared model year and geography before testing any service assumption. Keep the [working prompts](../../PROMPTS.md) and [current status](../../STATUS.md) with this handover.

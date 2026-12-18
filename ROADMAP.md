@@ -10,7 +10,7 @@ The [red-team findings](research/REVIEW.md), [four-council scope](SCOPE.md), [ag
 
 ## 1. Establish the baseline across four councils, in progress
 
-The [foundation review](STATUS.md) supports research with explicit limits. The [meeting history](research/meetings/README.md) and [assumptions review](research/assumptions.md) change the next two checks. First [reconcile missing decisions](https://github.com/awjreynolds/weca-sds/issues/13), including the authority behind draft publication and transport delivery. In parallel [match commissioned work to accepted evidence](https://github.com/awjreynolds/weca-sds/issues/14). Check actual terms, data exports, baselines and dates before proposing replacement studies.
+The [foundation review](STATUS.md) supports research with explicit limits. The [meeting history](research/meetings/README.md) and [assumptions review](research/assumptions.md) change the next two checks. First [reconcile missing decisions](https://github.com/awjreynolds/weca-sds/issues/13), including the authority behind draft publication and transport delivery. The [seven commissioned studies and grants](research/studies.md) supply no verified common forecast yet. Recover the accepted housing and employment tables and match their locations and years to the transport model. Test the 2055 Bristol forecast separately from any 2060 extension. Check release terms before proposing replacement studies.
 
 Hold option ranking until the four-council series reconcile or the outstanding uncertainty has a defensible bound. A missing record blocks the affected claim. Continue independent investigations. Keep publication of this public research distinct from submitting or adopting a strategy.
 
