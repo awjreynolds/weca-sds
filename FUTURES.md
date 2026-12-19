@@ -2,6 +2,8 @@
 
 On 18 December 2026 the author chose five futures for comparison against one common reference. The new settlement gets a separate test. Locations, thresholds and the preferred strategy remain open. [WECA’s growth zones](https://www.westofengland-ca.gov.uk/about-us/our-strategy/west-of-england-growth-plan/) give economic context. The ideas carry no official status or site allocations.
 
+[Read the first challenges to each future](research/baseline.md). The evidence review on 19 December changed which claims need testing. All five alternatives stay open.
+
 ## Reference case and the first decision
 
 Start with committed development and funded services as they change over time. Include adopted policy and test each emerging plan separately where status changes the result. Count existing permissions once, allow for lapses and keep delivery without confirmed infrastructure visible as a risk. Compare the same regional demand in every case. Show unmet demand explicitly rather than forcing all homes into available sites.

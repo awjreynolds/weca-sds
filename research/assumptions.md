@@ -1,5 +1,7 @@
 # Which growth assumptions support the transport network?
 
+[19 December model check](bristol-peak.md). The original Steer reports separate new journeys from additional capacity and average from peak days. The employment annex gives 15,968 more city centre jobs. The WECA model selection remains unverified.
+
 Evidence cut-off 18 December 2026. Independent scoping check. No preferred corridor, agreed forecast or new scheme approval.
 
 Should the regional comparison direct early growth towards the proposed mass transit network? The strongest challenge comes from the [four-council employment forecasts](employment.md). Oxford and Cambridge differ by only 4,000 jobs in their rounded regional totals for 2023–43. Oxford places 22,100 more jobs in Bristol and 16,700 fewer in South Gloucestershire. Even similar regional growth might need different routes. Test both distributions against the same service offer before crediting either with enough passengers to sustain a service.
@@ -29,6 +31,8 @@ The National Infrastructure Commission’s [Second National Infrastructure Asses
 The transport lead should match the WECA source table to Steer’s 2023 Urban Transport Capacity, Demand and Cost report and methodology, cited in the Commission’s notes 248 to 252. Check base year, boundary, mode, attendance day and assumed services. If WECA used another model, trace those inputs there. Compare passengers with usable capacity on the same route, direction and hour, including existing loads. Until then, carry neither endpoint into a corridor business case. Match annual origins and destinations to the [commissioned studies](studies.md) before extending beyond 2055.
 
 Search check on 18 December. In the [archive snapshot](meetings/archive.md), select all 1,861 distinct WECA file hashes. Collapse whitespace per extracted page or HTML section. Search case-insensitively for 2055 within 450 characters of 7000, 7,000 or Steer in either order, and separately for the study title through “Cost”. Only the two WECA pages above matched (hash prefixes `367289adc` and `d252275ff`). Three files yielded no text. This screen misses scans, split references and later releases. The Commission PDF copy has SHA-256 `6715217469f39927b34561b4fe22b48ce41dd7f41eacc374cc5826321f44c1f8`.
+
+Read the [dated shift test](first-occupation.md), [fare check](travel-cost.md) and [Census breakdown by tenure](equity.md) before using stop proximity as evidence of access.
 
 ## Where would the journeys start and end?
 

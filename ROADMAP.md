@@ -1,6 +1,6 @@
 # Route to an independent West of England draft SDS
 
-**This review ends at scope.** The eventual deliverable is a single independent draft Spatial Development Strategy to 2060 with a key diagram, policies, evidence, delivery programme and monitoring. The author wants competing regional futures tested before preference. Full research takes priority. No engagement draft is scheduled.
+**Planning and evidence review, 19 December 2026.** The eventual deliverable is a single independent draft Spatial Development Strategy to 2060 with a key diagram, policies, evidence, delivery programme and monitoring. The author wants competing regional futures tested before preference. Full research takes priority. No engagement draft is scheduled.
 
 Read the [corrected brief](SDS_Repository_Development_Prompt.md) for the full commission. Use the [Wayfinder map](https://github.com/awjreynolds/weca-sds/issues/1) for live decisions, owners and dependencies. The stages below describe work and acceptance tests. They carry no start dates or authority to implement.
 
@@ -9,6 +9,8 @@ Read the [corrected brief](SDS_Repository_Development_Prompt.md) for the full co
 The [red-team findings](research/REVIEW.md), [four-council scope](SCOPE.md), [agreed shortlist](FUTURES.md), [work order](workflow/README.md) and [reuse assessment](TOOLING.md) define the research questions. The [worked handover](cases/west-of-england/CASE.md) shows the standard of evidence expected. The three preliminary checks cover legal context, funding and local tools. Full research remains open.
 
 ## 1. Establish the baseline across four councils, in progress
+
+The [first comparison](research/baseline.md) tests claims for each future. Observed housing delivery and workplace jobs now give independent benchmarks. The [overlapping forecasts](research/periods.md#where-the-four-schedules-overlap) change sides against an even pace when student housing treatment changes. The [late shift](research/first-occupation.md) and [flood protection](research/bristol-flood.md) cases identify dates to check with service providers. Reconcile units first, then test delay under the same investment limit.
 
 The [decision review](research/meetings/README.md) recovered all 552 flagged links. Follow the remaining [authority and programme questions](research/meetings/spatial.md) when new records appear. The [national housing calculation](research/need.md) supports the scale of 234,000 homes. It gives no preferred distribution. The [transport forecast](research/funding-and-powers.md#what-changed-between-march-and-november) exceeds the settlement by £232.78m. Allow for projects slipping before assuming new services. The [seven commissioned studies and grants](research/studies.md) supply no verified common forecast yet. Recover the accepted housing and employment tables and match their locations and years to the transport model. Test the 2055 Bristol forecast separately from any 2060 extension. Check release terms before proposing replacement studies.
 

@@ -1,5 +1,7 @@
 # One wastewater works, four councils
 
+[19 December provider check](avonmouth-check.md). One Severnside development listed under Avonmouth had existing connections to Redwick. Verify the transfer and reconcile the growth already included before calculating load.
+
 18 December 2026. Select Avonmouth for the first shared infrastructure test. The evidence supports a real check for duplicate investment and a timing sensitivity. Keep any estimate of remaining homes illustrative until Wessex Water confirms flows, connections and reservations. This choice confers no priority on a growth location.
 
 ## Identify the shared investment

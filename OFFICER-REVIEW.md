@@ -35,10 +35,12 @@ Return the report to me privately for human review.
 
 | Review area | Challenge |
 | --- | --- |
+| [First findings](research/baseline.md) | Try reversing the [five-year comparison](research/periods.md#where-the-four-schedules-overlap) using the original student rows. Which definition should apply to both need and supply? |
 | [Housing need](research/need.md) and [supply](research/housing.md) | Recalculate the four council figures. Does a rounded regional total support a claim about where homes will go? Check Bristol permissions for double counting. |
 | [SDS decisions](research/meetings/spatial.md) and [Transport Vision](research/meetings/transport.md) | Trace a claim to the resolution or delegated notice. Who decided what, on which date, and subject to which conditions? |
 | [Transport funding](research/funding-and-powers.md) | Reconcile proposed spending with the available budget. Would removing an unfunded service change access for the first residents? |
-| [Five futures](FUTURES.md) and [assessment](research/assessment.md) | Apply the same evidence standard to each council. Identify any alternative favoured by missing data. Test the journey home for a late-shift worker. |
+| [Flood exposure](research/environment-check.md) and [Bristol Avon](research/bristol-flood.md) | Check the risk source and year, the construction decision and any transfer of risk upstream. Could a different opening date reverse a claim? |
+| [Five futures](FUTURES.md) and [assessment](research/assessment.md) | Apply the same evidence standard to each council. Identify any alternative favoured by missing data. Test the [journey home](research/first-occupation.md) and [fares](research/travel-cost.md) for a late-shift worker. Look for a workable alternative before concluding a return fails. |
 
 For a quick manual check, start with the [housing calculation](research/need.md). Compare the Bristol example with the original workbook cells and repeat the arithmetic. A matching number verifies the calculation alone. Establishing WECA’s own method needs a dated source from WECA.
 

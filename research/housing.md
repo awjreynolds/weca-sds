@@ -1,5 +1,9 @@
 # Which homes enter the regional comparison?
 
+19 December update. The [national series](delivery.md) shows the pace of delivery and imputed returns. Read the [Bristol monitoring check](bristol-monitoring.md), [Wolvershill phasing dispute](wolvershill.md) and [South Gloucestershire flood review](south-glos-flood.md) before using the published plans below. The sensitivity tests leave original schedules intact.
+
+The [two common forecast periods](periods.md#where-the-four-schedules-overlap) expose a counting problem. In 2029/30 to 2033/34 the apparent margin over an illustrative five-year pace changes from 741 above to 115 below when two explicit student categories are set aside. The [B&NES allocation check](banes-allocations.md) traces a separate difference of 133 to a possible geography mismatch.
+
 18 December 2026. Use 1 April 2026 to 31 March 2040 as a test window. All four emerging plans cover these 14 financial years. Keep the regional base date open. The [three neighbouring trajectories](periods.md) test the same cut. The [employment comparison](employment.md) checks whether jobs follow the same assumptions.
 
 | Council | Scheduled homes in the 14 years | Outside the window |
@@ -15,7 +19,7 @@ Use the [four-council calculation of housing need](need.md) for the separate 30-
 
 ## Bristol exposes the risk of counting a home twice
 
-The [2045 consultation background, pages 6 and 19](https://www.bristol.gov.uk/files/ask-bristol/12297-bristol-local-plan-2026-proposed-content-evidence-consultation-background-document-2026/file#page=19) starts with the 2022–40 plan and lists a March 2025 trajectory using 2024 data. Bristol proposes aligning site records and reviewing the trajectory after the call for sites. Carry each existing permission forward under one site and phase identity. Require a new decision, revised boundary or changed dwelling count before recording any increment.
+The [2045 consultation background, pages 6 and 19](https://www.bristol.gov.uk/files/ask-bristol/12297-bristol-local-plan-2026-proposed-content-evidence-consultation-background-document-2026/file#page=19) starts with the 2022–40 plan and lists a March 2025 trajectory using 2024 data. Bristol proposes aligning site records and reviewing the trajectory after the call for sites. Carry each existing permission forward under one site and phase identity. A decision or boundary change should trigger review. Require evidence of extra net homes before recording an increment. The [Ashton Gate check](bristol-monitoring.md) shows why a larger area alone fails.
 
 | Period or stock | Calculation | Treatment |
 | --- | --- | --- |

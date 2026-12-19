@@ -1,5 +1,7 @@
 # North Somerset evidence inventory
 
+[19 December follow-up](../pill.md). Compare all five Pill and Easton-in-Gordano rows with the station programme, [estuary mitigation](../severn-habitats.md) and later decisions. Use the separate [Wolvershill review](../wolvershill.md) for the housing and school timing dispute.
+
 18 December 2026. North Somerset Council (NSC) has an auditable annual housing series. Employment uses another period. The school schedules conflict with proposed policy changes. Keep the three records separate until the council and providers reconcile them.
 
 ## Plan status and evidence volume

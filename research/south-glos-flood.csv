@@ -1,0 +1,22 @@
+allocation_code,HD19b_pdf_page,ST08b_row,HD19b_capacity,2026_27_to_2030_31,2031_32_to_2039_40,2040_41,plan_period,beyond_plan,review
+EF5,40,67,160,98,62,0,160,0,profile only
+NF8,12,77,77,77,0,0,77,0,profile only
+CH1,20,79,250,196,54,0,250,0,profile only
+CH2,32,80,525,67,458,0,525,0,profile only
+EF3,8,92,393,0,330,55,385,8,profile only
+BV13,18,101,950,67,603,67,737,213,profile only
+NF7,38,108,400,0,343,49,392,8,profile only
+TH2,6,111,100,0,100,0,100,0,profile only
+YA1,46,112,200,0,150,50,200,0,profile only
+YA2,14,114,170,0,170,0,170,0,profile only
+THO2,34,118,15,15,0,0,15,0,avoidance challenged
+THO3,36,119,40,40,0,0,40,0,profile only
+BOC7,10,124,59,0,40,19,59,0,50 conditional on alternative access
+BV12,16,130,2050,0,1200,150,1350,700,profile only
+BV14,24,131,41,41,0,0,41,0,avoidance challenged
+FC3,44,136,1900,0,990,110,1100,800,profile only
+PSB1,26,138,230,0,230,0,230,0,access and defences disputed
+PW1,2,141,50,0,50,0,50,0,profile only
+SV10,42,147,90,20,70,0,90,0,profile only
+SV13,28,148,170,0,170,0,170,0,profile only
+FC4,22,157,130,0,130,0,130,0,126 excluding inaccessible areas

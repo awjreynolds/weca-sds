@@ -1,12 +1,36 @@
-# Reproducing the three housing trajectories
+# Comparing the housing schedules on common dates
 
 18 December 2026. The [four-council comparison](housing.md) uses the 14 financial years 2026/27 through 2039/40. Retain the sources’ earlier and later years for reconciliation. The [inventory](inventory/README.md) links to versions and file hashes. The sums check published schedules only. Delivery, status and duplicate sites require separate review.
+
+## Where the four schedules overlap
+
+19 December 2026. Bristol reports blocks of five and six years. Reading the other councils on those dates tests a tempting claim. Taken at face value the first block keeps up with a simple 7,800 homes a year. A change in how two councils count student housing reverses the comparison. No annual interpolation, agreed regional start date or council share is needed to see the risk.
+
+| Published forecast and locator | April 2029 to March 2034, five years | April 2034 to March 2040, six years |
+| --- | ---: | ---: |
+| B&NES, housing paper p. 25, Total Supply | 6,820 | 9,190 |
+| [Bristol EXA044](https://www.bristol.gov.uk/files/documents/9282-exa044-bristol-housing-trajectory-2024-including-site-based-data), Summary D18 and E18 | 11,939 | 6,295 |
+| North Somerset, PS2b, Plan period supply R107 to V107 and W107 to AB107 | 11,377 | 8,434 |
+| South Gloucestershire, ST/08b, Commitments and LP Allocations V175 to Z175 and AA175 to AF175 | 9,605 | 8,617 |
+| Sum if all four schedules hold | 39,741 | 32,536 |
+| Average per year, rounded | 7,948 | 5,423 |
+
+Use the sources below for the three neighbouring councils. [Bristol’s 2024 forecast](housing.md#how-much-of-bristols-forecast-falls-inside-the-window) predates the 2026 schedules. Its labels use the end year. Check each block against site and citywide components, 10,155 + 1,784 and 4,154 + 2,141. Retain the published rounding. As a cross-check, the two columns give 72,277. Adding the other three councils’ 2026/27 to 2028/29 figures of 1,964, 3,523 and 4,183 reproduces their [14-year figures and Bristol’s 11-year figure](housing.md). Bristol’s missing three years stay unknown.
+
+- In the first block, five years at the [illustrative pace](delivery.md) gives 39,000. The apparent excess of 741 disappears if 742 scheduled homes slip beyond March 2034.
+- Even with no delay, set aside only the explicit student equivalents in B&NES (240 + 129 + 203) and Bristol (151 + 133 in citywide rows 10 to 13). The result falls to 38,885, or 115 below 39,000. The second block contains another 182 + 159 such equivalents in Bristol. This sensitivity neither removes every student scheme nor establishes which units count towards need.
+- Two South Gloucestershire student rows add 96 studios in V88 and 175 equivalents for 421 beds in X56. Setting these aside as well lowers the first block to 38,614. Row 68’s 790 lie in S and T, before both blocks. Check the different methods in row 183 and Bristol citywide row 17. Changing Bristol’s 2.5 beds per dwelling to 2.4 would add only about 12 to 284 on unchanged implied beds. A ratio change and exclusion of an entire category answer different questions.
+- The second block lasts a year longer yet schedules 7,205 fewer homes. Bristol alone contributes 5,644 of the drop. A shorter pipeline of identified sites in later years offers a rival explanation to a real decline in building. Check successor plans and new permissions before forecasting either trend.
+
+Even with every student row retained, extending the comparison to all 11 complete years changes the result. The schedules fall 13,523 below 11 × 7,800 = 85,800. A gap in the later pipeline might reflect incomplete plans.
+
+These sums test the schedules against each other. They mix different plan stages, windfalls, counting rules and assumptions about infrastructure. Use neither column as deliverable regional supply or as proof of a shortfall. For each future request the same dated schedule of net completions, losses and communal accommodation, then move phases with delayed services into later years once only. Compare the revised pace with [observed delivery](delivery.md).
 
 ## Bath and North East Somerset
 
 Use the [Housing Supply Topic Paper, PDF page 25](https://haveyoursay.bathnes.gov.uk/localplan/documents/Housing%20Supply%20Topic%20Paper.pdf#page=25). Sum the Total Supply row from 26/27 through 39/40. The full 22,214 less the opening 772 and the final 1,077 + 1,182 + 1,209 leaves 17,974. The purpose-built student accommodation row contributes 240 + 129 + 203 = 572 in this window. Excluding those equivalents gives 17,402.
 
-The [local extraction](inventory/workload.md) reconciles by area excluding student equivalents. Bath 4,239 + Keynsham 5,370 + Somer Valley 4,226 + Rural 2,401 + Whitchurch 1,166 = 17,402. Avoid adding printed subtotals to their components. [Policy 1.2 and the trajectory](inventory/banes.md) still differ by 133 over the full period. Do not allocate the discrepancy to a year without evidence.
+The [local extraction](inventory/workload.md) reconciles by area excluding student equivalents. Bath 4,239 + Keynsham 5,370 + Somer Valley 4,226 + Rural 2,401 + Whitchurch 1,166 = 17,402. Avoid adding printed subtotals to their components. [Policy 1.2 and the trajectory](inventory/banes.md) still differ by 133 over the full period. The [Whitchurch comparison](banes-allocations.md) reproduces the difference arithmetically. The two boundaries and site lists still need matching before assigning any change to a year.
 
 ### Which supply did the council appraise?
 
@@ -44,6 +68,6 @@ Wolvershill row 71 shows 3,100 in the window and 200 in 2040/41. The [three appl
 
 ## South Gloucestershire
 
-Use [July ST/08b](https://hosted.southglos.gov.uk/ExaminationLibrary/SGCHousingTrajectory_UpdateJuly2026_protected.xlsx), sheet Commitments and LP Allocations. Sum columns S to AF. Row 173 gives 19,185 large-site homes and row 174 gives 3,220 small-site homes. Cross-check against rows 5 to 172 for large sites. The first five years give 6,618 + 1,150 = 7,768. The next nine give 12,567 + 2,070 = 14,637.
+Use [July ST/08b](https://hosted.southglos.gov.uk/ExaminationLibrary/SGCHousingTrajectory_UpdateJuly2026_protected.xlsx), sheet Commitments and LP Allocations. Sum columns S to AF. Row 173 gives 19,185 large-site homes and row 174 gives 3,220 small-site homes. Use the [corrected 230 a year](inventory/south-gloucestershire.md) in the cells despite the stale label of 210. Cross-check against rows 5 to 172 for large sites. The first five years give 6,618 + 1,150 = 7,768. The next nine give 12,567 + 2,070 = 14,637.
 
 The two periods total 22,405. Adding AG175 of 1,499 reproduces 23,904. Exclude the prior year in R and keep AH173, 3,089 large-site homes beyond the plan, separate. Recheck the [flood and boundary revisions](inventory/south-gloucestershire.md) before using individual phases.

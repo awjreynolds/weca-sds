@@ -1,5 +1,7 @@
 # Jobs and homes across four councils
 
+[19 December historical check](jobs-baseline.md). ONS estimates show a gain of 41,000 workplace jobs from 2019 to 2024. Both the regional pace and the apparent distribution depend on the years selected.
+
 18 December 2026. Use the shared 2023 to 2043 forecasts to test where growth might occur. Two forecasts differ by only 4,000 jobs across the region. Oxford puts 22,100 more jobs in Bristol than Cambridge and 16,700 fewer in South Gloucestershire. The forecasts place jobs in different locations. Commuting and homeworking assumptions determine the travel effect.
 
 ## Reproducing the earlier comparison

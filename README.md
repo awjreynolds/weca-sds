@@ -6,7 +6,7 @@ This independent research will inform a draft Spatial Development Strategy (SDS)
 
 **We are checking evidence. No preferred option or sites have been chosen.**
 
-[Review the evidence with your AI assistant](OFFICER-REVIEW.md) · [See the evidence gaps](STATUS.md) · [Check WECA meeting records](research/meetings/README.md)
+[Read the first findings for all five options](research/baseline.md) · [Review the evidence with your AI assistant](OFFICER-REVIEW.md) · [See the evidence gaps](STATUS.md) · [Check WECA meeting records](research/meetings/README.md)
 
 ## How we will compare the options
 
@@ -14,7 +14,7 @@ This independent research will inform a draft Spatial Development Strategy (SDS)
 
 We will compare [five ways to grow](FUTURES.md) against the same starting point of committed development and funded services. The options focus on city renewal, rail connections, independent town centres, protecting nature and a new settlement.
 
-For example, if homes open before a promised rail service, how will a late-shift worker afford the journey home? We will check the last bus, fares and funding from the first day residents move in. [The assessment rules](research/assessment.md) explain when a failed test or missing evidence rules out a recommendation.
+A worker finishing in Bristol at 23:50 had five minutes to spare for the [last X4 to Portishead](research/first-occupation.md) on the Monday we tested, assuming a ten-minute walk to stand 12 at Bristol Bus Station. Six minutes of overtime would cost the worker the connection. Each option needs an affordable way home from the day residents move in. [The assessment rules](research/assessment.md) explain when a failed test or missing evidence rules out a recommendation.
 
 ## For council and WECA officers
 
@@ -28,8 +28,8 @@ Agents help find records and repeat calculations. People check the sources, chal
 | --- | --- |
 | What evidence do we hold and how much work follows? | [Four-council inventory](research/inventory/README.md), [workload](research/inventory/workload.md) and [gaps](research/inventory/exceptions.md) |
 | What changes across the four councils? | [Scope and source leads](SCOPE.md) |
-| Where do the council numbers agree? | [Housing periods](research/housing.md), [trajectory calculations](research/periods.md) and [employment forecasts](research/employment.md) |
-| Which shared investment should we test first? | [Avonmouth wastewater works](research/avonmouth.md) |
+| Where do the council numbers agree? | [Past delivery](research/delivery.md), [housing schedules](research/periods.md), [workplace jobs](research/jobs-baseline.md) and [employment forecasts](research/employment.md) |
+| Which investments matter before residents move in? | [Pill station and local services](research/pill.md), [Avonmouth wastewater works](research/avonmouth.md) and [Bristol Avon flood protection](research/bristol-flood.md) |
 | Which regional choices deserve a fair test? | [Five futures and a reference](FUTURES.md) |
 | Where does the existing workflow fall short? | [Sequencing tests and tooling decisions](TOOLING.md) |
 | Who checks evidence and chooses policy? | [Proposed work order](workflow/README.md), [worked example](cases/west-of-england/CASE.md) and [terms](GLOSSARY.md) |

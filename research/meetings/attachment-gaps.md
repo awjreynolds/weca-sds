@@ -1,5 +1,7 @@
 # Attachment link gap reconciliation
 
+[19 December follow-up](passage-review.md). Use the page index and its coverage limits to distinguish submissions from decisions.
+
 Prepared 18 December 2026 from the 3 October 2026 WECA item-disposition extract. This file covers its 552 meeting-page links labelled `linked_but_no_matching_retained_source_or_failure_record`, across 107 meetings, keyed by event, body and meeting ID. It does not include item-level link rows.
 
 ## Archive reconciliation

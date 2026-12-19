@@ -1,0 +1,34 @@
+# What would change the choice of where to grow?
+
+19 December 2026. **Keep all five alternatives in the comparison. Withhold preference.** The first checks found a housing margin which changes sign, a last bus missed after six extra minutes at work and flood protection whose timing affects more than one council. These are reasons to test a proposal differently. None selects a place to build.
+
+This independent review covers Bath and North East Somerset, Bristol, North Somerset and South Gloucestershire. The [legal review](legal-basis.md) explains why a four-council study area alone gives no authority to adopt a joint strategy.
+
+## Start with the same region in each case
+
+Use adopted policy, surviving commitments and funded services as they change through time. Test emerging plans separately. Hold regional demand, the investment available and assumptions about work patterns constant across alternatives. Show people and jobs displaced elsewhere, and any demand left unmet. Never assume all schemes in a programme open on schedule.
+
+| Question | Evidence already checked | What would change the answer? |
+| --- | --- | --- |
+| How much housing? | [Assessed need](need.md) gives 233,772 over 30 years. WECA proposes at least 234,000. At an even pace this implies 7,800 a year. The [highest recorded annual increase](delivery.md) across the four councils was 5,677 in 25 years. | A dated programme showing who builds the extra homes, with funded dependencies, losses and tenure. A different base year changes the pace. Past delivery sets no ceiling. |
+| Do the plans meet this pace? | [April 2029 to March 2034](periods.md#where-the-four-schedules-overlap) show 39,741 against an illustrative 39,000. Setting aside 856 explicit student equivalents brings the schedules to 38,885. | Reconcile the unit of account and timing before combining plans. Neither sum shows deliverable supply. Bristol’s [local and national counts](bristol-monitoring.md) differ by 339 over two years. |
+| Where will people work? | [Workplace jobs](jobs-baseline.md) grew by 8,200 a year from 2019 to 2024. Stopping a year earlier gives 6,000. Two [forecasts](employment.md) differ by 22,100 jobs in Bristol. | Obtain the common base year, employment definition and destinations. Repeat each complete forecast before moving jobs between areas. |
+| Which journeys need more space? | [Steer’s Bristol recovery case](bristol-peak.md) finds a gap of 5,400 people on an average morning and about 7,000 on a busier day. | Match WECA’s run, attendance day, existing spare capacity and route. No specific rail or bus seat requirement follows from the chart. |
+
+## One challenge for each future
+
+**City renewal.** Homes near jobs might remove the need to commute. But count the people who leave as well as those who move in. [Ashton Gate](bristol-monitoring.md) already counts the same 125 homes once. A boundary change alone justifies no increase or deduction. Among [Bristol social renters](equity.md), 48.9% of households had no car or van in 2021, compared with 26.2% citywide. For a redevelopment phase, follow displaced tenants and workshops through temporary and permanent moves. Compare net homes by tenure and [access after relocation](equity.md). Where protection depends on [Bristol Avon works](bristol-flood.md), move occupation to the safe date and repeat the comparison.
+
+**Railway network.** Include the [funded Portishead line](pill.md) in every case. At Pill the railway and 65 completions share a forecast year. A start on 1 April 2030 would follow 355 scheduled completions. Test existing services before attributing a gain to extra trains. For a hypothetical Bristol shift ending at 23:50 on one Monday, the [last X4 to Portishead](first-occupation.md) allows five minutes after a ten-minute walk. A six-minute overrun loses the bus. Bath retains a return. The tested Yate buses leave too early. Two direct rides on the tested Portishead or Bath journeys [cost about £6](travel-cost.md). Check other boarding points, accessible routes, household budgets and the journey from the stop. Repeat with the largest proposed upgrade delayed and with an interim service priced from first occupation.
+
+**Independent centres.** Jobs in Weston, the Somer Valley or Yate might shorten journeys. A relocated employer might also lengthen them for existing staff. Remove the largest new employer and measure which residents still reach suitable work and services within their household budget. Use [Easter Compton](severnside.md) to test the service assumption. Of 320 scheduled homes, 65 precede April 2031 and 134 precede April 2032. Test service 12 during and after four years of proposed bus support. This example supplies no evidence of local job retention.
+
+**Nature-led growth.** Compare lower-risk locations with funded protection in existing places. [25,002 residential properties](environment-check.md) fall in the high surface water likelihood band. This counts exposure, not available land. In [South Gloucestershire](south-glos-flood.md) two avoidance tests question 56 planned homes. Check revised boundaries before deducting any. Test downstream and upstream effects, including [increased flood depths as far as Swineford](bristol-flood.md). Trace [wastewater diversions](avonmouth-check.md) once at the receiving works. Check [estuary recreation](severn-habitats.md), carbon and other serious harms separately.
+
+**New settlement.** Give an extension to an existing town the same investment and compare the first occupied years. At [Wolvershill](wolvershill.md), an extension used here to test timing, the council schedules 3,300 homes and promoters question delivery above 2,800 by 2042. The promoters’ earlier school model reaches 300 homes by March 2030 against the council’s 150, then 2,650 by March 2041 against 3,300. Earlier demand for places and lower eventual delivery go together here. Test the new settlement separately with a delayed funding cycle. Show the early school, utility and transport offer, its cost and the investment forgone elsewhere. No settlement site has been selected.
+
+## What would justify a recommendation?
+
+Apply the [agreed tests](assessment.md#when-to-return-no-preference) to every alternative and any later combination. Require credible delivery, affordable access from the first homes, protection against serious environmental harm and a remedy for losses to vulnerable groups. Keep missing evidence separate from a demonstrated failure. Withhold preference if new evidence might reverse the choice.
+
+The next comparison needs [accepted forecasts](studies.md), the [council and provider records](inventory/exceptions.md) and the [decisions on powers and spending](meetings/README.md). An independent reader should repeat a calculation and try to reverse the conclusion before a person weighs the trade-offs. [Review one claim](../OFFICER-REVIEW.md) or [see the work still open](../STATUS.md).

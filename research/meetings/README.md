@@ -1,6 +1,6 @@
 # How far back do the decisions go?
 
-Checked 18 December 2026. Start with the [SDS decisions](spatial.md), [Transport Vision decisions](transport.md) and [four councils’ positions](councils.md). Compare their assumptions in the [regional review](../assumptions.md). Decisions, recommendations and proposed dates carry different weight. This is a targeted history. No complete register of every relevant discussion exists here.
+Register checked 18 December 2026. The [19 December passage review](passage-review.md) links the topic hits to specific pages. The [October 2023 and January 2024 minutes](transport.md#earlier-decisions-behind-the-network) explain why three votes in favour gave no spending approval. Start with the [SDS decisions](spatial.md), [Transport Vision decisions](transport.md) and [four councils’ positions](councils.md). Compare their assumptions in the [regional review](../assumptions.md). Decisions, recommendations and proposed dates carry different weight. This is a targeted history. No complete register of every relevant discussion exists here.
 
 ## Meeting coverage
 

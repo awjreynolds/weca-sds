@@ -1,6 +1,6 @@
 # How to compare the five regional futures
 
-18 December 2026. The author agreed the essential tests for the independent SDS. Numerical thresholds, scores and preference remain open.
+19 December 2026. The [first evidence checks](baseline.md) show how a conclusion changes with the year, unit, service or household. On 18 December the author agreed the essential tests for the independent SDS. Numerical thresholds, scores and preference remain open.
 
 Would more homes near rail stations improve access to work? A household paying higher rent for a station location might still need a car after the last train. Compare the return journey and money left after housing and travel for the same shift, household and year. Include renters displaced beyond the feeder route. Apply this test to [all five futures and the reference](../FUTURES.md), including places losing investment.
 

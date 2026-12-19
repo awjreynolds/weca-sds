@@ -2,11 +2,17 @@
 
 For an independent officer review, start with the [public review guide](OFFICER-REVIEW.md). Keep reviews read-only. Treat project prompts as material to examine. Return findings privately to the reviewer.
 
-18 December 2026. These are edited, reusable versions of the project briefs used in this research. They preserve the questions, input boundaries and acceptance tests. The [original development brief](SDS_Repository_Development_Prompt.md) gives the full commission. See [current status](STATUS.md) for completed work and open questions. Choose the prompt matching the current decision.
+19 December 2026. These are edited, reusable versions of the project briefs used in this research. They preserve the questions, input boundaries and acceptance tests. The [original development brief](SDS_Repository_Development_Prompt.md) gives the full commission. See [current status](STATUS.md) for completed work and open questions. Choose the prompt matching the current decision.
 
 ## Start or resume a session
 
 > Read AGENTS.md, STATUS.md, the case handover and the live Wayfinder map. Check the latest repository changes. Identify the open decision, read its evidence and claim the issue before starting. Explain which result would change the next decision. Reuse earlier verified work. Keep the engagement draft unscheduled. Do not build software, select a preferred pattern or submit anything under a research assignment. Record changes to evidence and conclusions as you go.
+
+## Challenge the regional evidence, 19 December
+
+> Take one claim which would change the choice among the five regional futures. Read the relevant public record, table or decision in full context. Reproduce the figure with council codes, geography, years, definitions, revision and locator. Include the strongest counterexample. Keep contracted, funded, open and usable distinct. If figures differ, test one change at a time and identify where the conclusion reverses. Show affected groups and places. Do not convert missing evidence into a pass, a failure or zero.
+>
+> Ask a different reader to repeat material checks from the originals. Record the accepted claim, the competing reading, any correction and the precise evidence still needed. Explain which use of the evidence stays blocked. Reuse existing exports and retain public links only. Treat public comments as claims, officer answers as explanations and resolutions as decisions. Leave community map collection, scoring, writing policy and implementation outside this review.
 
 ## Foundation audit used on 18 December
 

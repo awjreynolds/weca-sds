@@ -1,8 +1,10 @@
 # How to judge a draft West of England strategy
 
-18 December 2026. Start with a practical question. If the region puts more homes along a railway, will people living there reach work, afford their journeys and have the services they need? Compare the same investment in existing towns. Both proposals need a fair hearing, including the strongest reason each might fail.
+19 December 2026. Read [the first results for the five alternatives](baseline.md) and [the unresolved evidence](inventory/exceptions.md). If the region puts more homes along a railway, will people living there reach work, afford their journeys and have the services they need? Compare the same investment in existing towns. Both proposals need a fair hearing, including the strongest reason each might fail.
 
 The independent draft should explain where growth belongs, what changes for people and who will deliver the necessary improvements. A Local Plan deals with individual sites. WECA leads the [official process](https://www.westofengland-ca.gov.uk/about-us/our-strategy/spatial-development-strategy/). Our research supports a separate proposal.
+
+For a worked case read [Pill and the Portishead line](pill.md). A single forecast year brings together new homes, a railway milestone, routes to school and [habitat protection](severn-habitats.md). Each needs its own evidence.
 
 ## What the committee record changes
 
