@@ -118,3 +118,7 @@ Astra Medium reviewed the pilot notice and found a local permission example. The
 The coordinator reproduced the [2019 employment access comparison](../../research/job-access.md) across 678 neighbourhoods. An independent Astra Medium reviewer repeated the council calculation. The next transport check needs WECA’s actual baseline specification. A longer time limit cannot evidence progress against the published ambition.
 
 Astra Medium examined the [affordable range](../../research/housing-objectives.md). Luna Max extracted pitch and plot evidence. The coordinator checked the original assessment updates, including the marked South Gloucestershire change and public B&NES copies located through the [sequencing revision](https://github.com/awjreynolds/local-plan-sequencing/commit/b7d3601def5655d3f49d849e2e274242c008254d). The 21-pitch district figure has a one-pitch timing discrepancy. The housing lead should reconcile the dated regional calculation. No local totals were combined and no preference follows.
+
+## Avonmouth permit check, 19 December 2026
+
+The coordinator repeated the [register check](../../research/avonmouth-check.md#repeat-the-register-check), read the issued variation and searched the linked compliance reports. The [capacity prompt](../../PROMPTS.md#check-wastewater-capacity-19-december) separates permit conditions from physical capacity. The water lead should verify subsequent written changes and reconcile observed and reserved loads across all four councils before assigning any additional homes.

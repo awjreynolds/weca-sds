@@ -29,9 +29,29 @@ The council leads should match the provider’s dated model inputs to permission
 
 [Wessex Water’s PR19 Appendix 4, pp. 128–130, Table B-3](https://corporate.wessexwater.co.uk/media/zvvddlwp/appendix-4-protecting-and-enhancing-the-environment-response-to-iap.pdf#page=130) reports a historical dry-weather limit of 179,867 cubic metres a day. Multiplying by 1,000 and dividing by 86,400 gives 2,081.79 litres a second. The separate minimum flow to full treatment before spill was 3,472 litres a second. The report envisaged 4,700 by March 2025. The [September 2026 account, p. 22](https://002.corporate.wessexwater.co.uk/media/xlgfkt3r/wessex-water-sustainable-finance-allocation-and-impact-report-september-2026.pdf#page=22) still gives 3,472 and targets 5,700 by March 2028. Verify the delivered stage before using any target year.
 
-[WSX16, Tables 54–55, pp. 165–166](https://corporate.wessexwater.co.uk/media/1yspyz1w/wsx16-wastewater-networks-plus-strategy-and-investment.pdf#page=165) repeats the historical values and tests different treatment flows depending on outlier treatment. The [Environment Agency register](https://www.data.gov.uk/dataset/55b8eaa8-60df-48a8-929a-060891b7a109/consented-discharges-to-controlled-waters-with-conditions1) download contained an Access database. The text extract did not reliably retain field boundaries or dates. The operative permit schedule remains unverified. ZIP SHA-256 `6efcacf35325586d38bdcc61a25f1219cbd84d03957ffd97343a8dc989636f83`.
+[WSX16, Tables 54–55, pp. 165–166](https://corporate.wessexwater.co.uk/media/1yspyz1w/wsx16-wastewater-networks-plus-strategy-and-investment.pdf#page=165) repeats the historical values and tests different treatment flows depending on outlier treatment.
 
-Repeated limits across discharge entries give no basis to multiply either value. [WSX16, section 6.5.3, pp 164–169](https://corporate.wessexwater.co.uk/media/1yspyz1w/wsx16-wastewater-networks-plus-strategy-and-investment.pdf#page=164) forecast dry-weather permit pressure around the end of 2025–30 and proposed combining improvements. The forecast proves no breach. The provider lead needs the operative variations and dates, measured dry-weather and peak flows, biological loading, local sewer constraints and committed loads on the same basis before calculating a residual.
+## Check the issued permit before counting capacity
+
+On 19 December we checked [permit 102107 in the public register](https://environment.data.gov.uk/public-register/water-discharges/registration?number-search=102107) against the [issued variation and consolidated permit](https://environment.data.gov.uk/public-register/documents/water-discharge/permits/SW_102107_009/Permit%20Variation%20V002%20Issued%20102107%20-%2009052025.pdf). The variation explains a temporary change to the storm overflow setting. A higher minimum flow before a spill gives no measure of spare treatment capacity. Do not credit the increase to new homes or infer a loss of physical capacity when the setting changes again.
+
+| Question for the water lead | Where to check in the issued PDF | How to use the answer |
+| --- | --- | --- |
+| When does the storm overflow setting change? | Introductory note and notice, pp 2–3. Condition 2.3.2, p 6. Tables S3.3a and S3.3b, p 22. | Check written changes to the dates. Keep the setting separate from commissioning and the provider’s expansion target. |
+| When do monitoring requirements change? | Condition 2.4.3, p 7. Tables S3.1a to S3.1c, pp 14–21. | Match the relevant period and activity. A monitoring change alone gives no extra capacity. |
+| Does an unusually high daily flow establish failure? | Condition 3.1.5, p 8. | Apply the annual test to valid daily readings and check the preceding years. A single day gives no answer. |
+
+We searched the eight compliance reports linked from the [variation record](https://environment.data.gov.uk/public-register/water-discharges/registration/SW-102107-009) for flow and capacity evidence. They did not establish an unreserved balance. Check for later variations or written agreements before applying the schedule to a development phase.
+
+### Repeat the register check
+
+The [Environment Agency quarterly download](https://www.data.gov.uk/dataset/55b8eaa8-60df-48a8-929a-060891b7a109/consented-discharges-to-controlled-waters-with-conditions1) dated 18 September 2026 matched the earlier ZIP byte for byte. SHA-256 `6efcacf35325586d38bdcc61a25f1219cbd84d03957ffd97343a8dc989636f83`. The catalogue restricts publication and limits use to one year. Keep extracts private. The download omits written conditions.
+
+1. Read the Access tables with MDB Tools. Select the works by permit number and region. Check the operator and receiving water. Exclude separate site drainage permits.
+2. Compare the active records with the full history and the live register. Sort by effective date. Check end dates separately and retain blanks as unknown.
+3. Match consent, effluent and limit records on region, permit, version, outlet and effluent. Check for duplicates by parameter and month range. Compare dry-weather values across tables. Separate daily volumes from minimum flow rates and check each against the written schedule.
+
+Repeated limits across discharge entries give no basis to multiply either value. [WSX16, section 6.5.3, pp 164–169](https://corporate.wessexwater.co.uk/media/1yspyz1w/wsx16-wastewater-networks-plus-strategy-and-investment.pdf#page=164) forecast dry-weather permit pressure around the end of 2025–30 and proposed combining improvements. The forecast proves no breach. The provider lead needs any later written changes, measured dry-weather and peak flows, biological loading, local sewer constraints and committed loads on the same basis before calculating a residual.
 
 ## Regulatory follow-through
 
