@@ -16,6 +16,8 @@ We will compare [five ways to grow](FUTURES.md) against the same starting point 
 
 A worker finishing in Bristol at 23:50 had five minutes to spare for the [last X4 to Portishead](research/first-occupation.md) on the Monday we tested, assuming a ten-minute walk to stand 12 at Bristol Bus Station. Six minutes of overtime would cost the worker the connection. Each option needs an affordable way home from the day residents move in. [The assessment rules](research/assessment.md) explain when a failed test or missing evidence rules out a recommendation.
 
+[Check all 25 draft objectives](research/smart.md). A worked example shows how changing a 30-minute journey to 45 minutes makes a historical result round to 80% without improving a single service.
+
 ## For council and WECA officers
 
 Open the [officer review guide](OFFICER-REVIEW.md) to check a claim yourself or copy a prompt into your approved AI assistant. Start with the [housing calculation](research/need.md), [Transport Vision](research/meetings/transport.md) or [funding decisions](research/funding-and-powers.md). No GitHub account required to read the public material.

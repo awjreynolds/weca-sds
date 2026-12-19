@@ -26,6 +26,8 @@ In parallel, the planning lead updates the [legal register](research/legal-basis
 
 **Exit test.** Produce a dated research summary, source and coverage registers, powers and funding history, precedent matrix, proposed indicators and a workload range. Distinguish need, commitments and remaining capacity by period. Record each discrepancy with an owner and test. Unresolved totals block their use in numerical comparison. Unrelated work continues.
 
+The [SMART review](research/smart.md) now covers all 25 draft objectives. Before comparing options, reproduce the [jobs access baseline](research/job-access.md), reconcile [specialist and affordable housing figures](research/housing-objectives.md) and identify any thresholds needing a human decision. Test each measure against a false success before accepting it.
+
 ## 2. Agree the comparison and identify missing tools
 
 The author chose [five futures and a reference](FUTURES.md) on 18 December 2026. The first [shared infrastructure test](research/avonmouth.md) checks the Avonmouth investment. Both decisions define the scope of later work.

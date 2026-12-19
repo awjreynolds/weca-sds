@@ -8,6 +8,8 @@ For a worked case read [Pill and the Portishead line](pill.md). A single forecas
 
 [Park Farm](park-farm.md) shows how the same 374 homes changed application number. [The housing series](delivery.md) separates net supply from affordable construction. [GP access](service-access.md) shows the effect of choosing a 15 or 30 minute journey limit.
 
+[Test the six aims](smart.md) against all 25 objectives. Start with [employment access](job-access.md) or the [housing commitments](housing-objectives.md).
+
 ## What the committee record changes
 
 Read the [current position](../STATUS.md) and [meeting coverage](meetings/README.md) alongside the five notes. The [regional SDS history](meetings/spatial.md) records programme decisions and study awards. The [transport history](meetings/transport.md) distinguishes permission to publish, submit and spend. The [council evidence](meetings/councils.md) shows why participation does not establish agreement on housing shares. The [national method calculation](need.md) checks the scale of the housing aim. The [study review](studies.md) tracks seven commissions and grants from award to usable evidence. The [assumptions review](assumptions.md) tests whether future residents and future services depend on each other.

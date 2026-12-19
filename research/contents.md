@@ -8,7 +8,7 @@ A resident opening the finished strategy should find their area on a map, see wh
 
 The ten chapters describe the independent reader’s edition. [Section 12D, especially subsection 12](https://www.legislation.gov.uk/ukpga/2025/34/section/58/enacted) restricts what an official strategy includes. Check every item against a permitted or required purpose. Keep the period, strategic land-use policies, their reasons, diagram, strategic infrastructure and housing distribution in the core. Include the reasoning behind the choice, with short explanations from chapters 2 to 4 where needed to justify policies.
 
-Put full alternatives appraisals, accounts, consultation records and detailed monitoring schedules in the supporting documents. Chapters 9 and 10 should explain delivery and review only as far as needed to support strategic policies. Cross-reference the detailed evidence. Keep the public authority’s process record separate.
+Use the [objective checks](smart.md) to link each proposed policy to an outcome, review point and response. Put full alternatives appraisals, accounts, consultation records and detailed monitoring schedules in the supporting documents. Chapters 9 and 10 should explain delivery and review only as far as needed to support strategic policies. Cross-reference the detailed evidence. Keep the public authority’s process record separate.
 
 ## Proposed contents
 

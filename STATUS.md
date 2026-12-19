@@ -4,6 +4,12 @@
 
 [Read the first findings for all five futures](research/baseline.md) or [challenge a claim with your own assistant](OFFICER-REVIEW.md).
 
+## Where to resume
+
+The [SMART review](research/smart.md) covers all 25 objectives in WECA’s six draft aims. The [review task](https://github.com/awjreynolds/weca-sds/issues/18) records the evidence and limits. **Next, reproduce WECA’s 30-minute jobs baseline.** The transport lead needs the original centre list, year, population, boundary, timetable and target date. Preserve the [historical four-council comparison](research/job-access.md) separately. The housing lead needs the [affordable range and pitch calculations](research/housing-objectives.md). Keep North Somerset in every regional comparison.
+
+The research is paused at this handover. No background work is running. All five futures remain open. No policy drafting, implementation or engagement collection has started.
+
 ## What changed on 19 December
 
 - The [four councils’ best year](research/delivery.md) added 5,677 net homes. An even 30-year pace for WECA’s proposed minimum would need 7,800. The [first complete shared block](research/periods.md#where-the-four-schedules-overlap), April 2029 to March 2034, appears 741 above pace. Setting aside two explicit student categories puts them 115 below. Verify definitions before claiming supply.
@@ -31,7 +37,7 @@ The [March replies](research/meetings/passage-review.md) explicitly include Nort
 
 ## Current work and ownership
 
-The foundation review has finished. The [regional baseline review](https://github.com/awjreynolds/weca-sds/issues/15) and [meeting and travel checks](https://github.com/awjreynolds/weca-sds/issues/16) tested claims against the original records. Open work below carries no unattended jobs or deadlines. [Wayfinder](https://github.com/awjreynolds/weca-sds/issues/1) records assignments and decisions. The [roadmap](ROADMAP.md) describes the steps through a complete draft.
+The initial foundation review has finished. The [regional baseline review](https://github.com/awjreynolds/weca-sds/issues/15) and [meeting and travel checks](https://github.com/awjreynolds/weca-sds/issues/16) tested claims against the original records. Open work below carries no unattended jobs or deadlines. [Wayfinder](https://github.com/awjreynolds/weca-sds/issues/1) records assignments and decisions. The [roadmap](ROADMAP.md) describes the steps through a complete draft.
 
 | Open work | Lead | Completion test |
 | --- | --- | --- |

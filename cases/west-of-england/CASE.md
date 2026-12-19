@@ -1,6 +1,6 @@
 # Worked handover for a regional housing question
 
-Start with the [regional baseline](CASE.md#regional-baseline-review-19-december-2026), [meeting and travel checks](CASE.md#meeting-and-travel-checks-19-december-2026) and [housing and services](CASE.md#housing-and-services-19-december-2026). The original example below tests the proposed workflow at scope review on 18 December 2026. No human sign-off or model run has occurred for these figures.
+Start with the [latest objective checks](CASE.md#smart-review-19-december-2026). Earlier handovers cover the [regional baseline](CASE.md#regional-baseline-review-19-december-2026), [meeting and travel checks](CASE.md#meeting-and-travel-checks-19-december-2026) and [housing and services](CASE.md#housing-and-services-19-december-2026). The original example below tests the proposed workflow at scope review on 18 December 2026. No human sign-off or model run has occurred for these figures.
 
 ## Source WECA-AIMS-2026-12
 
@@ -110,3 +110,11 @@ The [four-council check](https://github.com/awjreynolds/weca-sds/issues/17) foll
 Luna Max extracted [affordable delivery and all new construction](../../research/delivery.md#what-share-of-new-construction-was-affordable) from the December and November 2026 returns and the [DfT indicators](../../research/service-access.md) from the 2019 and 2025 workbooks. The coordinator checked 40 new-build pairs, 120 historical service fields and 48 connectivity fields against source rows. Missing local returns, changed service definitions and provider capacity prevent a current assessment.
 
 Astra Medium reviewed the pilot notice and found a local permission example. The coordinator linked the 2016 and 2017 returns to the January decision and the 2019, 2020 and 2023 monitoring reports. A different Astra Medium reviewer reproduced the [Park Farm results](../../research/park-farm.md). The analyst should repeat the test with two permitted pilot exports. No live export or time saving was verified.
+
+## SMART review, 19 December 2026
+
+[Research task](https://github.com/awjreynolds/weca-sds/issues/18) and [working prompt](../../PROMPTS.md#make-a-promise-testable-19-december). The coordinator mapped [six aims and 25 objectives](../../research/smart.md) to proposed checks. Astra Medium reviewed the distinction between appraisal guidance, monitoring duties and policy. Luna Max checked School Streets listings across the four authorities. No dated register establishing the opening count or common unit was verified.
+
+The coordinator reproduced the [2019 employment access comparison](../../research/job-access.md) across 678 neighbourhoods. An independent Astra Medium reviewer repeated the council calculation. The next transport check needs WECA’s actual baseline specification. A longer time limit cannot evidence progress against the published ambition.
+
+Astra Medium examined the [affordable range](../../research/housing-objectives.md). Luna Max extracted pitch and plot evidence. The coordinator checked the original assessment updates, including the marked South Gloucestershire change and public B&NES copies located through the [sequencing revision](https://github.com/awjreynolds/local-plan-sequencing/commit/b7d3601def5655d3f49d849e2e274242c008254d). The 21-pitch district figure has a one-pitch timing discrepancy. The housing lead should reconcile the dated regional calculation. No local totals were combined and no preference follows.

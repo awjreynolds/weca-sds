@@ -35,6 +35,7 @@ Return the report to me privately for human review.
 
 | Review area | Challenge |
 | --- | --- |
+| [SMART objectives](research/smart.md) | Repeat the [30-minute employment check](research/job-access.md) from DfT’s revised tables. Does the conclusion survive the original time limit, all four councils and a fixed definition of a centre? |
 | [First findings](research/baseline.md) | Try reversing the [five-year comparison](research/periods.md#where-the-four-schedules-overlap) using the original student rows. Which definition should apply to both need and supply? |
 | [Housing need](research/need.md) and [supply](research/housing.md) | Recalculate the four council figures. Does a rounded regional total support a claim about where homes will go? Check Bristol permissions for double counting. |
 | [SDS decisions](research/meetings/spatial.md) and [Transport Vision](research/meetings/transport.md) | Trace a claim to the resolution or delegated notice. Who decided what, on which date, and subject to which conditions? |

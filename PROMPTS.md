@@ -8,6 +8,12 @@ For an independent officer review, start with the [public review guide](OFFICER-
 
 > Read AGENTS.md, STATUS.md, the case handover and the live Wayfinder map. Check the latest repository changes. Identify the open decision, read its evidence and claim the issue before starting. Explain which result would change the next decision. Reuse earlier verified work. Keep the engagement draft unscheduled. Do not build software, select a preferred pattern or submit anything under a research assignment. Record changes to evidence and conclusions as you go.
 
+## Make a promise testable, 19 December
+
+> Choose one of WECA’s [25 draft objectives](research/smart.md). State the outcome a resident should experience, the location, affected group and date. Record the original wording and status. Separate the baseline, ambition, implementation milestone and safeguard. Fix geography, population, units and time limit before comparing the five futures. Include North Somerset in the four-council test. Reproduce any narrower official measure separately.
+>
+> Identify the evidence for delivery, accountable role, earliest failure signal, review date and action. Repeat the calculation from the primary record. Change one assumption and look for a false success. Flag unresolved facts and value judgements. Withhold preference where missing evidence might reverse the result. Do not invent thresholds or imply approval.
+
 ## Check homes and services over time, 19 December
 
 > Find two council returns for the same development. Resolve outline, detailed approval, amendments, lapses, demolition and completed phases. Preserve each forecast. Verify the link using a decision record. Compare annual completions against the earlier forecast, including the largest cumulative lead. Keep completion, occupation and demand distinct. Repeat one count independently.
