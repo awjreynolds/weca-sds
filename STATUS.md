@@ -12,6 +12,8 @@
 - [Late buses](research/first-occupation.md), [fare caps](research/travel-cost.md) and [car availability by tenure](research/equity.md) give ways to check whether a household loses access. [Severnside](research/severnside.md) shows why an expected network surplus gives no guarantee for one service.
 - [Existing flood exposure](research/environment-check.md), [Avon protection funding](research/bristol-flood.md) and [Avonmouth wastewater routes](research/avonmouth-check.md) need separate checks. Approval to investigate or design works gives no safe occupation date.
 
+The [March replies](research/meetings/passage-review.md) explicitly include North Somerset in the 7,750 annual housing figure. A public statement on the proposed £500m transport split was mislabelled as a reply in the first index. The corrected entry links the separate officer answers. The [workplace counts](research/commuting.md) show why external destinations matter. The [emissions check](research/carbon.md) finds a 1,310 ktCO₂e discrepancy in the economic audit’s council totals. Hold the North Somerset total and derived rates open.
+
 ## What is ready?
 
 | Area | Assessment | What follows |
@@ -19,15 +21,15 @@
 | Independent commission and five futures | Ready | Use the [agreed shortlist](FUTURES.md) and compare each alternative with the same changing reference. No preference yet. |
 | [Government register](research/requirements.md) and [draft contents](research/contents.md) | Ready with limitations | Use the checks and chapter briefs. Confirm the legal boundary, timetable, notices and specialist assessment duties before making formal claims. |
 | [Precedents](research/precedents.md) and [failure analysis](research/failures.md) | Ready with limitations | Apply the lessons on fair alternatives and delivery. Local evidence must support any transferred assumption. |
-| Meeting coverage | Ready with limitations | The [attachment check](research/meetings/attachment-gaps.md) found 166 link rows with topic matches. The [page index](research/meetings/passage-review.md) covers 57 meetings. Researchers checked all flagged pages on 32 rows and selected pages on four. A further 130 await review. A complete historical or delegated decision census remains unverified. The [coverage note](research/meetings/README.md) lists earlier and later exceptions. |
+| Meeting coverage | Ready with limitations | The [attachment check](research/meetings/attachment-gaps.md) found 166 link rows with topic matches. The [page index](research/meetings/passage-review.md) covers 57 meetings. The text review now covers all 679 matched file and page combinations. Sixty pairs repeat the same sequence of matched texts. A complete historical or delegated decision census remains unverified. The [coverage note](research/meetings/README.md) lists earlier and later exceptions. |
 | Common housing and employment baseline | Blocked for totals | Match Bristol completions and the successor plan, reconcile the B&NES discrepancy and recover annual regional study tables. Use only dated comparisons meanwhile. |
-| Transport delivery and service capacity | Blocked for dated claims | Verify routes, permissions, provider capacity, funding and operating costs. Check the four-council travel baseline and the demand model. |
+| Transport delivery and service capacity | Blocked for dated claims | Verify routes, permissions, provider capacity, funding and operating costs. Match the [Census flows](research/commuting.md) to current attendance, the demand model and local service records. |
 | [Assessment method](research/assessment.md) | Ready with limitations | Apply the agreed minimum outcomes. Confirm measurable thresholds and independent checks before viewing results. |
 | [Existing tools](TOOLING.md) | Ready with limitations | Reuse evidence and compatible arithmetic. The sequencing rerun supplied no dated B&NES capacity. Investigate existing digital land assessment exports before any new build. |
 
 ## Current work and ownership
 
-The foundation review has finished. The [regional baseline review](https://github.com/awjreynolds/weca-sds/issues/15) tests which claims survive challenge. Open work below carries no unattended jobs or deadlines. [Wayfinder](https://github.com/awjreynolds/weca-sds/issues/1) records assignments and decisions. The [roadmap](ROADMAP.md) describes the steps through a complete draft.
+The foundation review has finished. The [regional baseline review](https://github.com/awjreynolds/weca-sds/issues/15) and [meeting and travel checks](https://github.com/awjreynolds/weca-sds/issues/16) tested claims against the original records. Open work below carries no unattended jobs or deadlines. [Wayfinder](https://github.com/awjreynolds/weca-sds/issues/1) records assignments and decisions. The [roadmap](ROADMAP.md) describes the steps through a complete draft.
 
 | Open work | Lead | Completion test |
 | --- | --- | --- |

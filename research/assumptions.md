@@ -2,11 +2,13 @@
 
 [19 December model check](bristol-peak.md). The original Steer reports separate new journeys from additional capacity and average from peak days. The employment annex gives 15,968 more city centre jobs. The WECA model selection remains unverified.
 
-Evidence cut-off 18 December 2026. Independent scoping check. No preferred corridor, agreed forecast or new scheme approval.
+Initial evidence cut-off 18 December 2026. Travel and emissions checked on 19 December. Independent scoping check. No preferred corridor, agreed forecast or new scheme approval.
 
 Should the regional comparison direct early growth towards the proposed mass transit network? The strongest challenge comes from the [four-council employment forecasts](employment.md). Oxford and Cambridge differ by only 4,000 jobs in their rounded regional totals for 2023–43. Oxford places 22,100 more jobs in Bristol and 16,700 fewer in South Gloucestershire. Even similar regional growth might need different routes. Test both distributions against the same service offer before crediting either with enough passengers to sustain a service.
 
 The [four-council national calculation](need.md) independently reproduces the scale of the housing aim. The employment endpoints and transport model still need source tables.
+
+The [27 March answers](meetings/passage-review.md#four-councils-and-a-housing-figure) include North Somerset in the annual figure of 7,750. The [Census check](commuting.md) reproduces all 16 home and workplace pairs in the A4 business case. Keep the 23,886 residents working elsewhere in the UK when measuring reliance on outside jobs. The [emissions check](carbon.md) keeps through traffic, airport journeys and outbound flights separate. These are checks on scope. No future route demand follows.
 
 ## Which figures depend on each other?
 

@@ -10,6 +10,8 @@ Start with committed development and funded services as they change over time. I
 
 The [housing comparison](research/housing.md) exposes the risk of counting Bristol’s commitments twice. The [employment comparison](research/employment.md) shows why each future needs two job distributions. The forecasts place 22,100 more jobs in Bristol and 16,700 fewer in South Gloucestershire under Oxford than under Cambridge. Test each complete forecast first. Separate a shift in total jobs from a shift in location before attributing effects to a spatial choice.
 
+Two further checks apply across the region. Include [work beyond the four councils](research/commuting.md) when comparing local job access. Keep [airport journeys and flights](research/carbon.md) separate in the emissions comparison.
+
 | Alternative | Who risks losing out? | Comparison which might reverse the case |
 | --- | --- | --- |
 | City renewal | Renters, workshops and families displaced by redevelopment | Compare net affordable homes and retained workspace after demolition and relocation. |

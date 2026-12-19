@@ -8,6 +8,12 @@ For an independent officer review, start with the [public review guide](OFFICER-
 
 > Read AGENTS.md, STATUS.md, the case handover and the live Wayfinder map. Check the latest repository changes. Identify the open decision, read its evidence and claim the issue before starting. Explain which result would change the next decision. Reuse earlier verified work. Keep the engagement draft unscheduled. Do not build software, select a preferred pattern or submit anything under a research assignment. Record changes to evidence and conclusions as you go.
 
+## Check a public answer and its numbers, 19 December
+
+> Locate the question, reply, report and decision separately. Record the meeting, document ID and PDF page. Match standalone papers to repeated agenda pages without losing either locator. Check who made the claim. Count a repeated answer once for its substance. Preserve the different questions. Trace any deadline, budget or intended area to the record with authority to decide.
+>
+> Rebuild a material number from the original release for Bath and North East Somerset, Bristol, North Somerset and South Gloucestershire. Change only the destination boundary, accounting rule or release date. Show which conclusions reverse. Have a different reader repeat the calculation. State what would disprove the explanation. Record unresolved inputs and the next test.
+
 ## Challenge the regional evidence, 19 December
 
 > Take one claim which would change the choice among the five regional futures. Read the relevant public record, table or decision in full context. Reproduce the figure with council codes, geography, years, definitions, revision and locator. Include the strongest counterexample. Keep contracted, funded, open and usable distinct. If figures differ, test one change at a time and identify where the conclusion reverses. Show affected groups and places. Do not convert missing evidence into a pass, a failure or zero.

@@ -1,6 +1,6 @@
 # Worked handover for a regional housing question
 
-Start with the [19 December handover](CASE.md#regional-baseline-review-19-december-2026). The original example below tests the proposed workflow at scope review on 18 December 2026. No human sign-off or model run has occurred for these figures.
+Start with the [regional baseline](CASE.md#regional-baseline-review-19-december-2026) and [meeting and travel checks](CASE.md#meeting-and-travel-checks-19-december-2026). The original example below tests the proposed workflow at scope review on 18 December 2026. No human sign-off or model run has occurred for these figures.
 
 ## Source WECA-AIMS-2026-12
 
@@ -96,3 +96,9 @@ The [workload estimate](../../research/inventory/workload.md) covers one evidenc
 | Astra Medium governance review, Luna Max passage extraction and coordinator | [Powers](../../research/legal-basis.md), [council record](../../research/meetings/councils.md), [meeting pages](../../research/meetings/passage-review.md) and October 2023 votes. A majority of members voting in favour failed the applicable voting rule. | Check remaining delegations, legal instruments, dates and later changes. A public statement does not evidence a vote. |
 
 An independent Astra Medium reviewer challenged every future. The review corrected the early Wolvershill comparison and added an upstream test through Swineford. A second check of [Pill](../../research/pill.md) confirmed the outline permission for 186 already scheduled homes. The [habitats review](../../research/severn-habitats.md) used a separate Astra Medium reader. The coordinator reconciled the mitigation denominator, checked all 166 meeting source hashes and repeated selected arithmetic and checked primary locators, including the Bristol peak chart and the three fare distances. Different readers checked the four-council housing and South Gloucestershire calculations. No specialist assurance or approval of policy follows. Keep the [working prompt](../../PROMPTS.md#challenge-the-regional-evidence-19-december) and [open records](../../research/inventory/exceptions.md) with the next handover.
+
+## Meeting and travel checks, 19 December 2026
+
+For the [follow-up](https://github.com/awjreynolds/weca-sds/issues/16) Luna Max reviewed 110 outstanding records for 2021 to 2025, covering 328 matched pages. The coordinator covered the remaining 24 records for 2026, with 274 matches, and compared text across all 166 records. These counts include repeated pages. An Astra Medium reviewer separately checked the March responses. The [corrected index](../../research/meetings/passage-review.md) distinguishes a public challenge on 1 June from the officer answers. Check the underlying programme and departmental receipt before inferring delivery.
+
+Luna Max extracted the [workplace matrix](../../research/commuting.md). The coordinator checked the original Census counts including destinations beyond the four councils. A separate review checked the [emissions evidence](../../research/carbon.md). The coordinator compared three government releases and reconciled the aviation estimate with the regional tables. The transport lead needs later attendance and operating evidence. The climate lead needs the original audit workbook before using the disputed North Somerset total. Use the [verification prompt](../../PROMPTS.md#check-a-public-answer-and-its-numbers-19-december).

@@ -4,6 +4,8 @@
 
 Would more homes near rail stations improve access to work? A household paying higher rent for a station location might still need a car after the last train. Compare the return journey and money left after housing and travel for the same shift, household and year. Include renters displaced beyond the feeder route. Apply this test to [all five futures and the reference](../FUTURES.md), including places losing investment.
 
+Use the same geographic boundary in each comparison. Keep [workplaces outside the four councils](commuting.md) in the reference and alternative. For Bristol Airport, test [surface access and outbound flights](carbon.md) separately. First hold passenger demand constant. Then change demand and trace new journeys, displaced trips and additional emissions before attributing any gain.
+
 ## Keep four separate judgements
 
 Use [NPPF PM14, paragraphs 1 to 3](https://www.gov.uk/guidance/national-planning-policy-framework-chapter-2-plan-making-policies-pm1-17#examining-plans) to challenge each alternative. Record supporting evidence, the strongest objection and any unresolved point for each test. Check procedure separately against the [requirements](requirements.md) and [legal register](legal-basis.md). The Secretary of State has power to direct that no examination takes place. Where examination proceeds, the examiner assesses soundness. For infrastructure late in the plan period, PM14(3) accepts reasonable assumptions grounded in adequate engagement with relevant providers. Record the evidence for each assumption. Keep it separate from funded or operational capacity.

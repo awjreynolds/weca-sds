@@ -20,6 +20,8 @@
 
 | Evidence and scope | Decision at risk | Responsible role and evidence needed to close |
 | --- | --- | --- |
+| [Work destinations](../commuting.md), all four | 23,886 residents worked outside the four councils under the 2021 UK workplace filter. Home and mobile workers share a different category. | Transport lead to verify current attendance by workplace, shift, mode and origin before inferring service demand. |
+| [Airport and road emissions](../carbon.md), North Somerset and the region | The four totals in the economic audit exceed the regional figure by 1,310 ktCO₂e. | Climate lead to check the original workbook, aviation boundary and release year before using the North Somerset rates. |
 | [Avonmouth](README.md), parts of all four councils | [Connection evidence](../avonmouth-check.md) shows a proposed transfer from Redwick. No current headroom verified. | Water lead to match provider asset and catchment IDs, baseline flows, permits, reservations, network constraints and commissioning. Reproduce one residual balance by date across all contributing areas. |
 | [B&NES and South Bristol](banes.md) | North Whitchurch shows 650 secondary places against five cohorts of 150, each excluding sixth form. | Education lead to obtain the agreed brief, cross-border pupil flows, operating provision and opening trigger before crediting places. |
 | [North Somerset](north-somerset.md) | [Wolvershill](../wolvershill.md) has 840 places in the cost schedule versus 1,260 proposed. The promoters dispute the build rate. | Education lead to match the latest policy, school brief and obligations to occupation phases. Require dated places by cohort. |

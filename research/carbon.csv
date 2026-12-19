@@ -1,0 +1,26 @@
+geography,local_authority_code,local_authority,calendar_year,total_territorial_ghg_ktco2e,transport_territorial_ghg_ktco2e,domestic_territorial_ghg_ktco2e,transport_share_of_net_total_pct
+local_authority,E06000022,Bath and North East Somerset,2005,1256.59,306.77,444.82,24.41
+local_authority,E06000022,Bath and North East Somerset,2015,928.56,274.77,318.74,29.59
+local_authority,E06000022,Bath and North East Somerset,2022,723.02,241.98,233.81,33.47
+local_authority,E06000022,Bath and North East Somerset,2023,686.37,239.25,217.52,34.86
+local_authority,E06000022,Bath and North East Somerset,2024,689.58,237.87,217.74,34.49
+local_authority,E06000023,"Bristol, City of",2005,3280.89,716.47,949.90,21.84
+local_authority,E06000023,"Bristol, City of",2015,2143.70,603.70,663.71,28.16
+local_authority,E06000023,"Bristol, City of",2022,1613.03,531.67,471.28,32.96
+local_authority,E06000023,"Bristol, City of",2023,1492.81,526.02,434.23,35.24
+local_authority,E06000023,"Bristol, City of",2024,1490.50,525.86,430.48,35.28
+local_authority,E06000024,North Somerset,2005,1711.89,587.58,496.21,34.32
+local_authority,E06000024,North Somerset,2015,1376.01,551.16,358.71,40.05
+local_authority,E06000024,North Somerset,2022,1151.83,518.83,256.67,45.04
+local_authority,E06000024,North Somerset,2023,1166.86,514.14,241.08,44.06
+local_authority,E06000024,North Somerset,2024,1073.95,513.14,238.50,47.78
+local_authority,E06000025,South Gloucestershire,2005,3806.20,964.78,602.12,25.35
+local_authority,E06000025,South Gloucestershire,2015,2031.74,902.45,433.58,44.42
+local_authority,E06000025,South Gloucestershire,2022,1644.99,857.90,319.88,52.15
+local_authority,E06000025,South Gloucestershire,2023,1590.73,848.04,301.23,53.31
+local_authority,E06000025,South Gloucestershire,2024,1569.51,838.30,300.84,53.41
+four_council_total,E06000022+E06000023+E06000024+E06000025,Four councils,2005,10055.56,2575.59,2493.05,25.61
+four_council_total,E06000022+E06000023+E06000024+E06000025,Four councils,2015,6480.02,2332.08,1774.74,35.99
+four_council_total,E06000022+E06000023+E06000024+E06000025,Four councils,2022,5132.87,2150.39,1281.64,41.89
+four_council_total,E06000022+E06000023+E06000024+E06000025,Four councils,2023,4936.77,2127.45,1194.06,43.09
+four_council_total,E06000022+E06000023+E06000024+E06000025,Four councils,2024,4823.54,2115.17,1187.57,43.85
