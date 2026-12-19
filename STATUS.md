@@ -14,6 +14,8 @@
 
 The [March replies](research/meetings/passage-review.md) explicitly include North Somerset in the 7,750 annual housing figure. A public statement on the proposed £500m transport split was mislabelled as a reply in the first index. The corrected entry links the separate officer answers. The [workplace counts](research/commuting.md) show why external destinations matter. The [emissions check](research/carbon.md) finds a 1,310 ktCO₂e discrepancy in the economic audit’s council totals. Hold the North Somerset total and derived rates open.
 
+[Housing and local service checks](https://github.com/awjreynolds/weca-sds/issues/17) found three [possible calculations](research/need.md#why-7750-appears-in-the-earlier-papers) behind 7,750. We checked [new construction](research/delivery.md#what-share-of-new-construction-was-affordable) for 40 council-years. Two recent returns use estimates. At [Park Farm](research/park-farm.md) the total stayed at 500 homes but completions ran 152 ahead of forecast by March 2021. The historical [GP access check](research/service-access.md) shows why a single time threshold misses unequal access.
+
 ## What is ready?
 
 | Area | Assessment | What follows |
@@ -36,7 +38,7 @@ The foundation review has finished. The [regional baseline review](https://githu
 | [Verify outstanding decisions](research/meetings/README.md) | Evidence coordinator | Trace Bristol’s authorisation for withdrawal, the December release instruction, any new statutory instrument and the transport plan receipt. Keep unresolved events separate. |
 | [Recover accepted tables and the travel model](research/studies.md) | Housing and transport researchers | Match years, geography, services and underlying assumptions. Check the next mass transit case against the December modelling decision. |
 | [Resolve timing and identities](research/inventory/exceptions.md) | Council and provider leads | Verify Bristol’s annual split, B&NES allocation changes, site revisions and provider capacity before assigning homes. |
-| [Test existing exports](TOOLING.md) | Regional analyst | Obtain permitted pilot records. Compare two releases for duplicate homes, losses, amendments and time spent correcting errors. |
+| [Test existing exports](TOOLING.md) | Regional analyst | Verify each council’s pilot coverage and reuse terms. Repeat the [permission and forecast check](research/park-farm.md) on two permitted exports and record correction time. |
 | [Prepare appraisal thresholds](research/assessment.md) | Appraisal lead | Identify locally supported access, affordability and harm tests. Bring material trade-offs to the author before ranking. |
 
 For a new session read the [working prompts](PROMPTS.md), [research guide](research/README.md) and [latest handover](cases/west-of-england/CASE.md). The engagement draft stays unscheduled.

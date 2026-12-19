@@ -17,6 +17,8 @@ Use adopted policy, surviving commitments and funded services as they change thr
 
 Two boundary choices change the evidence. [Census workplace counts](commuting.md) put B&NES ahead of Bristol for the share working locally if only four destinations count. Including UK workplaces beyond the four councils reverses the order. For [transport emissions](carbon.md), including outbound flights changes a 2022 share from 42% to 54%. Check the geographic boundary and count flights once before comparing locations.
 
+[Park Farm](park-farm.md) tests early delivery as well as slippage. By March 2021, 492 homes had been completed against 340 forecast. In every future, bring a phase forward and hold school and bus dates fixed. Check whether existing residents would lose a place or service. A regional [affordable construction ratio](delivery.md#what-share-of-new-construction-was-affordable) and a [30-minute GP catchment](service-access.md) both hide important differences.
+
 ## One challenge for each future
 
 **City renewal.** Homes near jobs might remove the need to commute. But count the people who leave as well as those who move in. [Ashton Gate](bristol-monitoring.md) already counts the same 125 homes once. A boundary change alone justifies no increase or deduction. Among [Bristol social renters](equity.md), 48.9% of households had no car or van in 2021, compared with 26.2% citywide. For a redevelopment phase, follow displaced tenants and workshops through temporary and permanent moves. Compare net homes by tenure and [access after relocation](equity.md). Where protection depends on [Bristol Avon works](bristol-flood.md), move occupation to the safe date and repeat the comparison.

@@ -1,6 +1,6 @@
 # Does the national method explain 234,000 homes?
 
-18 December 2026. The four councils’ current figures give **233,772 homes over 30 years** before rounding to thousands. This independently supports the scale of [WECA’s draft minimum, aim 1](https://www.westofengland-ca.gov.uk/wp-content/uploads/2026/12/2026.11.30-FINAL-Aims-and-Objectives.pdf#page=5). The difference is about 228 homes over the whole period. No source reviewed confirms WECA used these inputs or this rounding rule. Keep the published floor of 234,000 for testing.
+19 December 2026. The four councils’ current figures give **233,772 homes over 30 years** before rounding to thousands. This independently supports the scale of [WECA’s draft minimum, aim 1](https://www.westofengland-ca.gov.uk/wp-content/uploads/2026/12/2026.11.30-FINAL-Aims-and-Objectives.pdf#page=5). The difference is about 228 homes over the whole period. No source reviewed confirms WECA used these inputs or this rounding rule. Keep the published floor of 234,000 for testing.
 
 ## Reproduce the calculation
 
@@ -15,7 +15,30 @@ Use [NPPF Annex D, paragraphs 2 to 7](https://www.gov.uk/guidance/national-plann
 
 For Bristol, 209,460 × 0.008 × (1 + 0.95 × (9.042 − 5) ÷ 5) gives 2,962.5687264. Across all four, 7,792.40579072 × 30 gives 233,772.17. The [Joint Committee](meetings/spatial.md) approved a 30-year period. Applying a fixed annual need illustrates the scale across that period. These figures predict neither annual completions nor the future path of prices and earnings.
 
-An independent second calculation checked both workbooks. Rounding each council to a whole home first gives 7,793 a year and 233,790 over 30 years. Using the published two-decimal ONS averages instead gives 7,791.19 a year and 233,736 over 30 years before council rounding. Each result rounds to 234,000 to the nearest thousand. This precision check does not explain the [earlier Growth Strategy’s 7,750](assumptions.md). Recover the original dated inputs for each strategy before attributing the difference to a change in need.
+An independent second calculation checked both workbooks. Rounding each council to a whole home first gives 7,793 a year and 233,790 over 30 years. Using the published two-decimal ONS averages instead gives 7,791.19 a year and 233,736 over 30 years before council rounding. Each result rounds to 234,000 to the nearest thousand. Compare [the earlier 7,750](assumptions.md) with the dated inputs below before attributing the difference to a change in need.
+
+## Why 7,750 appears in the earlier papers
+
+The [September 2025 Growth Strategy, pp. 64–66](https://www.westofengland-ca.gov.uk/wp-content/uploads/2025/09/Growth-Strategy-Web.pdf#page=64) and the [27 March 2026 reply to question 92](meetings/passage-review.md#four-councils-and-a-housing-figure) refer to 7,750 homes a year. The reply explicitly includes North Somerset. Several sets of inputs give this headline if rounded to the nearest 50. Neither record gives that rule. A single rounded number cannot identify the source calculation.
+
+The ministry published [indicative results in December 2024](https://www.gov.uk/government/consultations/proposed-reforms-to-the-national-planning-policy-framework-and-other-changes-to-the-planning-system). In the [original workbook](https://assets.publishing.service.gov.uk/media/675aaeca9f669f2e28ce2b91/lhn-outcome-of-the-new-method.ods), take sheet LHN_(values), column E, rows 32, 47, 162 and 203. Rows 15–19 describe the limitations and display precision. These are the new method results for the four councils in the order above.
+
+| Input years | B&NES | Bristol | North Somerset | South Gloucestershire | Regional sum before display rounding |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Government’s December 2024 table | 1,471.25 | 2,986.33 | 1,592.79 | 1,701.88 | 7,752.25 |
+| 2024 stock and 2020–24 ratios | 1,500.81 | 2,961.77 | 1,579.60 | 1,700.40 | 7,742.57 |
+| 2024 stock and 2021–25 ratios | 1,509.94 | 2,944.68 | 1,567.74 | 1,706.60 | 7,728.95 |
+| 2025 stock and 2021–25 ratios | 1,518.31 | 2,962.57 | 1,580.95 | 1,730.58 | 7,792.41 |
+
+Only the first line comes directly from a national results table. The other three are independent calculations using the formula above. The ministry’s displayed whole figures add to 7,752. Its underlying cells give 7,752.24881968. Between the first and last lines the regional sum rises by 40.16 a year even as Bristol and North Somerset fall by 23.76 and 11.84 respectively. Fixing council shares to an earlier year would conceal these changes.
+
+- Use the [ONS version history](https://www.ons.gov.uk/peoplepopulationandcommunity/housing/datasets/ratioofhousepricetoworkplacebasedearningslowerquartileandmedian/current). Dates beside old downloads show when newer files replaced them. For the December 2024 check use the file superseded on 24 March 2025, sheet 5c, AA272 to AE275, with 2023 stock of 85,151, 206,828, 101,923 and 125,958. All four results reproduce the ministry cells to six decimal places.
+- For September 2025 use the 2020–24 ratios in AB272 to AF275 in the file superseded on 10 October 2025. The means are 11.242, 9.096, 9.858 and 8.508. The successor file superseded on 26 March 2026 gives the same inputs. Use 2024 stock of 85,820, 208,195, 102,677 and 127,541. Substituting the published two-decimal means gives 7,744.27. [North Somerset’s September 2025 assessment, figures 1 and 6, pp. 5 and 12](https://n-somerset.gov.uk/sites/default/files/2025-10/Local%20Housing%20Needs%20Assessment%20-%20Sept%202025.pdf#page=5) independently records 102,677, 9.86 and 1,580 a year.
+- The 2025 ratios appeared one day before the 27 March 2026 meeting. The 2025 stock came later, on 21 May. Holding the ratios constant, the stock update alone adds 63.45 homes a year. Never assign May inputs to the March reply. The older ministry download now redirects to the latest file. We used Z, AA and AB on rows 377 to 380 of the May 2026 table for historical stocks. Revisions to earlier stock figures would change the reconstructions.
+
+The evidence lead should compare the dated input files, price ratio precision, area and rounding in WECA’s own calculation. If a different method or uplift explains the published figure, replace this explanation. Keep the four council totals as a check on scale pending the commissioned assessment.
+
+SHA-256 for the December 2024 workbook is `e05b05e5695fa82affcf2c4da2edc158b43d4eedb15ff91e7f27503a0ef5e5bb`. For ONS files in order of supersession the hashes are `9de7736f620bba0896216ca5954ae7b6cc50d80edbb2100367cd91496266b832`, `eac72019687de1bba9897d7fb600a8347430570c1dc8543815f03e121042dcfd` and `116608f918ca675fadfdcad9625ac371882be47100388b7c46c5550de8a099b2`.
 
 ## How to use the result
 

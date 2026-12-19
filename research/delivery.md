@@ -47,6 +47,24 @@ The [affordable supply technical notes](https://www.gov.uk/government/statistics
 
 For each future the housing lead should show losses by tenure, displaced households, replacement timing, accessible homes and the rent or purchase cost alongside earnings and necessary travel. Obtain comparable annual need by tenure and type from the [commissioned assessment](studies.md). Check pitches and plots separately. Leave any missing component open.
 
+## What share of new construction was affordable?
+
+For a closer comparison, put affordable **new build** over all **new build** for the same year. [The four-council extract](new-build.csv) keeps both counts and flags missing council returns. The separate national collections do not identify the same individual dwellings. Use the ratio to check the scale of construction, never as a verified share for a development or evidence of net gains by tenure.
+
+| Period | Affordable new build | All new build | Ratio | Coverage |
+| --- | ---: | ---: | ---: | --- |
+| 2021/22 to 2023/24 | 4,566 | 12,696 | 36.0% | Three shared years without the two recent imputations |
+| 2023/24 | 1,540 | 3,882 | 39.7% | Last year with all four returns in this comparison |
+| 2024/25 | 1,410 | 4,047 | 34.8% | Includes an estimate for North Somerset in the denominator |
+| 2025/26 | 1,671 | 3,694 | 45.2% | Includes an estimate for Bristol in the denominator |
+| 2021/22 to 2025/26 | 7,647 | 20,437 | 37.4% | Includes both estimates |
+
+In 2025/26 the mismatched division 1,680 ÷ 4,086 gives 41.1%. Exclude nine acquisitions and replace net additions with the new-build component. The result rises to 45.2%. Social rent completions still fell. A rising share alone gives no assurance about the number or tenures needed. Check the [draft housing aim](../cases/west-of-england/CASE.md#proposed-readings) against a matched definition and base year.
+
+A check without either imputed return also changes the reading. In B&NES and South Gloucestershire together, affordable new builds rose by nine from 713 to 722 between the last two years. All new builds fell from 2,128 to 2,017. These two authorities alone cannot stand for the region. Keep the two missing returns open. Do not report an imputed component as an observed local result.
+
+For every financial year use column E on the corresponding Table 123 sheet. Match council codes to the affordable data, Type NB. In 2025/26 cells E28 to E31 contain 602, 952, 725 and 1,415. Across all 40 council-years no new-build numerator exceeds its denominator, even if every unknown type is added. This rules out one arithmetic failure only. Identical combinations of reporting fields do not prove repeated dwellings. Preserve the ministry’s counts unless a record-level check establishes a duplicate. Table 123 SHA-256 is `ba08bdc627dbc876cc28534d29534fc1fdf18a6e19ec69ff3418c965c3681c24`.
+
 ## Reproduce the comparison
 
 - [MHCLG net additions, 26 November 2026](https://www.gov.uk/government/statistical-data-sets/live-tables-on-net-supply-of-housing). Take [Table 122](https://assets.publishing.service.gov.uk/media/6b06e9b9091d49d03c56c009/Live_Table_122.ods), LT_122, columns F to AD, rows 8, 16, 42 and 56. Check notes 18 and 19 and LT122_b row 58. Sum four displayed values per year before taking the maximum. Sum each consecutive five-year window, including both endpoints. Underlying cells contain fractions for some early years. The three displayed council rows sum to one less than the combined row in each year through 2010/11 due to rounding.

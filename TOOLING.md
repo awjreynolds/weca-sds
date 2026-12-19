@@ -1,6 +1,6 @@
 # What to reuse, change and build
 
-Recommendation for scoping, 18 December 2026. Keep the approved sequencing engine for compatible infrastructure questions. Spend the first regional effort on matching records, tracing assumptions and testing alternatives. Decide on software after the [four-council sample](research/inventory/README.md) and a shared-provider check.
+Recommendation for scoping, updated 19 December 2026. Keep the approved sequencing engine for compatible infrastructure questions. Spend the first regional effort on matching records, tracing assumptions and testing alternatives. Decide on software after the [four-council sample](research/inventory/README.md) and a shared-provider check.
 
 ## What changed upstream
 
@@ -61,6 +61,12 @@ I checked the [public schema v2.1](https://www.london.gov.uk/sites/default/files
 The [Bristol workbook](research/housing.md) supplies a repeatable import test. In Full data - site list, sum E2 to E761. All 760 rows give 28,920. Keeping the first row for each of 734 references gives 28,926. Discarding 54 negative entries gives 29,044. Rows 211 and 212 alone contribute +9 and −14 against 18/00305/F. Preserve both rows, keep the source version and review their relationship. An exact duplicate flag should prompt review before removal. At Ashton Gate the workbook already assigns zero to the allocation and 125 to the permission. A regional join must preserve this result.
 
 Require a recurring failure after the export test before proposing a regional adapter. Compare staff time and correction counts over two releases, including mapping changes, independent review and reruns. Reject a time saving if a duplicate, unsupported capacity or incomplete year passes. No West of England export, measured maintenance hours or agreed spending threshold has been supplied.
+
+### Test a real change of permission
+
+The [Park Farm check](research/park-farm.md) now traces two surveys, a decision and three later monitoring reports. An outline balance of 374 became a detailed consent for 374. Carrying both forward turns 500 homes into 874. The site also reached 492 completions by March 2021 against 340 forecast. An export must preserve the earlier forecast as well as the corrected balance. Test the lapse and duplicated lists at Sandpits Lane alongside Ashton Gate.
+
+A separate [London database release](https://data.london.gov.uk/dataset/planning-permissions-on-the-london-development-database-ldd-2jxq0) explains why history matters. Its unit approvals file omits approvals superseded in the same financial year. The permissions file retains superseded or lapsed records under its own coverage rules. These are historical London files. The grant notice and the catalogue give no evidence of a West of England export, participating councils or reuse terms. Verify coverage separately for all four, including North Somerset. The historical test establishes expected results for a comparison, without demonstrating a defect in any live tool.
 
 ## Where human review might fail
 

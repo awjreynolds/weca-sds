@@ -1,6 +1,6 @@
 # Worked handover for a regional housing question
 
-Start with the [regional baseline](CASE.md#regional-baseline-review-19-december-2026) and [meeting and travel checks](CASE.md#meeting-and-travel-checks-19-december-2026). The original example below tests the proposed workflow at scope review on 18 December 2026. No human sign-off or model run has occurred for these figures.
+Start with the [regional baseline](CASE.md#regional-baseline-review-19-december-2026), [meeting and travel checks](CASE.md#meeting-and-travel-checks-19-december-2026) and [housing and services](CASE.md#housing-and-services-19-december-2026). The original example below tests the proposed workflow at scope review on 18 December 2026. No human sign-off or model run has occurred for these figures.
 
 ## Source WECA-AIMS-2026-12
 
@@ -102,3 +102,11 @@ An independent Astra Medium reviewer challenged every future. The review correct
 For the [follow-up](https://github.com/awjreynolds/weca-sds/issues/16) Luna Max reviewed 110 outstanding records for 2021 to 2025, covering 328 matched pages. The coordinator covered the remaining 24 records for 2026, with 274 matches, and compared text across all 166 records. These counts include repeated pages. An Astra Medium reviewer separately checked the March responses. The [corrected index](../../research/meetings/passage-review.md) distinguishes a public challenge on 1 June from the officer answers. Check the underlying programme and departmental receipt before inferring delivery.
 
 Luna Max extracted the [workplace matrix](../../research/commuting.md). The coordinator checked the original Census counts including destinations beyond the four councils. A separate review checked the [emissions evidence](../../research/carbon.md). The coordinator compared three government releases and reconciled the aviation estimate with the regional tables. The transport lead needs later attendance and operating evidence. The climate lead needs the original audit workbook before using the disputed North Somerset total. Use the [verification prompt](../../PROMPTS.md#check-a-public-answer-and-its-numbers-19-december).
+
+## Housing and services, 19 December 2026
+
+The [four-council check](https://github.com/awjreynolds/weca-sds/issues/17) followed the [dated comparison prompt](../../PROMPTS.md#check-homes-and-services-over-time-19-december). A separate reader and the coordinator reproduced the [December 2024 national table](../../research/need.md#why-7750-appears-in-the-earlier-papers). The source of WECA’s rounding stays open. The older stock download now supplies the revised edition. The housing lead needs the original regional calculation.
+
+Luna Max extracted [affordable delivery and all new construction](../../research/delivery.md#what-share-of-new-construction-was-affordable) from the December and November 2026 returns and the [DfT indicators](../../research/service-access.md) from the 2019 and 2025 workbooks. The coordinator checked 40 new-build pairs, 120 historical service fields and 48 connectivity fields against source rows. Missing local returns, changed service definitions and provider capacity prevent a current assessment.
+
+Astra Medium reviewed the pilot notice and found a local permission example. The coordinator linked the 2016 and 2017 returns to the January decision and the 2019, 2020 and 2023 monitoring reports. A different Astra Medium reviewer reproduced the [Park Farm results](../../research/park-farm.md). The analyst should repeat the test with two permitted pilot exports. No live export or time saving was verified.

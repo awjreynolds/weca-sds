@@ -8,6 +8,12 @@ For an independent officer review, start with the [public review guide](OFFICER-
 
 > Read AGENTS.md, STATUS.md, the case handover and the live Wayfinder map. Check the latest repository changes. Identify the open decision, read its evidence and claim the issue before starting. Explain which result would change the next decision. Reuse earlier verified work. Keep the engagement draft unscheduled. Do not build software, select a preferred pattern or submit anything under a research assignment. Record changes to evidence and conclusions as you go.
 
+## Check homes and services over time, 19 December
+
+> Find two council returns for the same development. Resolve outline, detailed approval, amendments, lapses, demolition and completed phases. Preserve each forecast. Verify the link using a decision record. Compare annual completions against the earlier forecast, including the largest cumulative lead. Keep completion, occupation and demand distinct. Repeat one count independently.
+>
+> Match tenure and type to the correct denominator. Flag imputed council returns. Test access to the same service with two journey limits, retaining the population, year, mode and service capacity. Check the newer source still measures the same thing. Record what would change the conclusion.
+
 ## Check a public answer and its numbers, 19 December
 
 > Locate the question, reply, report and decision separately. Record the meeting, document ID and PDF page. Match standalone papers to repeated agenda pages without losing either locator. Check who made the claim. Count a repeated answer once for its substance. Preserve the different questions. Trace any deadline, budget or intended area to the record with authority to decide.

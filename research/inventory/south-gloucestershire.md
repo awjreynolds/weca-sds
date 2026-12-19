@@ -2,6 +2,8 @@
 
 18 December 2026. Treat the July trajectory as a working supply estimate under examination. Leave Bristol transfers and wastewater headroom uncredited.
 
+[19 December historical check](../park-farm.md). Two approvals for the same 374 homes show why the regional analyst needs a history of permissions. Later monitoring also shows how supply arrived sooner than the 2019 forecast. Keep this completed scheme outside future supply.
+
 ## Version and volume
 
 The council lists the [2013 Core Strategy to 2027, 2017 Policies, Sites and Places Plan, joint 2011 Waste Core Strategy and adopted map](https://www.southglos.gov.uk/planning-development/planning-policy/adopted-plans/development-plan). The [new plan](https://www.southglos.gov.uk/planning-development/planning-policy/plans-preparation/south-gloucestershire-new-local-plan) went to examination on 24 October 2025. Track the February 2025 publication text and map, replacement policy schedule CSD/01b and proposed April 2026 changes CSD/07–09 separately. CSD/05 is superseded. Check each carried-forward policy against the final modifications.

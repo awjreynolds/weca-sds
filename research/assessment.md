@@ -34,6 +34,8 @@ The numbers follow [WECA’s December draft aims, pages 5 to 8](https://www.west
 
 Keep WECA’s draft quantities separate from verified need, funded capacity and author choices. The [housing](housing.md) and [employment](employment.md) checks explain why the current series do not support a regional score through 2060.
 
+[A GP access check](service-access.md) shows a gap of 42.2 percentage points between car and public transport or walking at 15 minutes in North Somerset, but only 6.9 points at 30 minutes. The figures describe a 2019 model. Report the distribution of journey times before choosing an acceptable limit. Verify capacity separately.
+
 ## Test every supporting question
 
 Use [Table 10-1, printed pages 109 to 113](https://www.westofengland-ca.gov.uk/wp-content/uploads/2026/12/WECA-SDS-IIA-Scoping-Report-01122026-v2.0.pdf#page=120). The eight rows cover 49 bullets in print order, numbered separately within each topic. The last people bullet asks about both belonging and skills. Record separate answers. Check chapters 2 to 9 against any revised table before use. The measures, suggested evidence holders and review triggers below are independent proposals. No provider commitment follows from inclusion.
@@ -96,6 +98,7 @@ Apply this check to the railway future, the competing town and settlement future
 | Change one assumption | Evidence and decision test |
 | --- | --- |
 | Keep current services and remove unconfirmed investment | Count only journeys possible on the operating timetable. Identify residents losing access to work or a staffed service. Retain the corresponding housing demand as unresolved where delivery depends on the missing link. |
+| Bring occupation forward without moving services | [Park Farm](park-farm.md) reached 492 completions against 340 forecast by March 2021. Use each location’s own plausible faster phasing. Identify the first service shortfall or confirm adequate provision with the provider. |
 | Add a service but delay occupation | Compare annual riders, fares and subsidy with operating cost. Separate new riders from those changing route. Seek the underwriting decision for any gap before relying on early operation. |
 | Add homes but delay the service | Measure years of dependence on alternatives, cost to households, car trips and emissions, including households without a car. Recheck the last accessible return journey. |
 | Hold regional jobs fixed and change their location | Separate the effect of concentrating jobs in Bristol from the effect of increasing their number. Repeat with the alternative growth total. Check whether the preferred pattern reverses. |
